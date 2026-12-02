@@ -1,6 +1,6 @@
 // The operator confirmed the photographed works as WEIERYANG production on
-// 2026-10-22. This does not establish original authorship, reproduction rights,
-// material grades, physical dimensions, client/site identity or completed delivery.
+// 2026-10-22. Verify authorship, rights, alloy, dimensions, client, location and delivery
+// independently before attributing those details to a specific commission.
 // File geometry describes the web image pixels, not the physical sculpture.
 export const applicationMediaGeometry = [
   { id: 'goldAbstract', categoryId: 'hospitality', file: 'application-gold-abstract-workshop.webp', width: 1600, height: 1200 },
@@ -24,7 +24,7 @@ const mediaCopy = {
       ['Gold-coloured portrait sculpture with illuminated details inside a workshop', 'Workshop view of a decorative portrait and illuminated details. Record approved artwork, colour areas and electrical interfaces before fabrication.'],
       ['Face-form sculpture with leaf-like projections, green detailing and butterflies in a workshop', 'Leaf-like forms and butterfly details surround the face. Review motif drawings, painted texture and colour samples for the new project.'],
       ['Layered horse-form sculpture with reflective surfaces and a base inside a workshop', 'Workshop view of the horse silhouette and visible layers. Review approved profiles, layer relationships, base connections and transport requirements.'],
-      ['Reflective rearing horse sculpture on a lawn with trees and buildings behind it', 'Outdoor view of a reflective horse form. Use the base and surrounding sightlines to discuss placement; the photograph does not define a new project’s installation scope.'],
+      ['Reflective rearing horse sculpture on a lawn with trees and buildings behind it', 'Outdoor view of a reflective horse form. Use the base and sightlines to plan the position and clear route around the work.'],
     ],
   },
   zh: {

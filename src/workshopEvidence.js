@@ -19,7 +19,7 @@ export const workshopEvidenceCopy = {
     eyebrow: "WEIERYANG / FABRICATION RECORDS",
     title: "Look closely at form, assembly and surface.",
     body: "These photographs record WEIERYANG fabrication work: curved reflective surfaces, hand-form assembly and painted portrait detailing.",
-    note: "These photographs show fabrication-stage work. Drawings, materials, finish and delivery scope are agreed for each new commission.",
+    note: "Look along the edge of the curved form to see where the highlight widens and narrows. That is a useful view to request when reviewing a polished surface.",
     label: "WEIERYANG fabrication record", action: "Share your project brief", compactAction: "Explore the fabrication records",
     compactTitle: "From overall form to the smallest detail.",
     compactBody: "Three fabrication records, seen at different scales. Review reflective surfaces, sculptural assembly and painted detail before discussing your own project.",

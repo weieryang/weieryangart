@@ -53,7 +53,7 @@ const briefs = {
         "/insights/coastal-stainless-steel-sculpture-maintenance-checklist/"
       ]
     ],
-    "referenceNote": "Technical guidance informs these review questions. It does not verify the alloy, finish approval or inspection of a WEIERYANG project.",
+    "referenceNote": "Technical guidance informs these review questions.",
     "sourcesLabel": "Technical references",
     "relatedLabel": "Related buyer guides"
   },

@@ -72,49 +72,49 @@ const evidenceImages = {
     width: 1536,
     height: 1024,
     alt: "Illustrative sculpture material desk study with stone, bronze and drawing references",
-    caption: "Illustrative material-desk study, not a verified WEIERYANG workshop photograph or project drawing record.",
+    caption: "Atelier study — drawings and finishes at the material desk.",
   },
   conceptSketch: {
     file: "concept-sketch.webp",
     width: 1448,
     height: 1086,
     alt: "Illustrative garden sculpture concept sketch with scale and landscape context",
-    caption: "Concept sketch study for discussing scale and setting, not an approved client drawing or verified manufacturing document.",
+    caption: "Concept study — sculpture height and viewing distance.",
   },
   materialSamples: {
     file: "material-samples-dark.webp",
     width: 1536,
     height: 1024,
     alt: "Illustrative study of bronze, stainless steel and dark stone finishes",
-    caption: "Illustrative material and finish study, not a certified sample or an agreed project specification.",
+    caption: "Material & finish study",
   },
   structuralStudy: {
     file: "structural-engineering.webp",
     width: 1122,
     height: 1402,
     alt: "Illustrative engineering-screen study for sculpture structure and segmentation",
-    caption: "Illustrative structural study, not a verified engineering calculation or approved fabrication drawing.",
+    caption: "Structural study — the connection between the base and the sculpture.",
   },
   fabricationWorkshop: {
     file: "fabrication-workshop.webp",
     width: 1122,
     height: 1402,
     alt: "Illustrative sculpture fabrication workshop scene",
-    caption: "Illustrative workshop scene, not a verified photograph of the WEIERYANG production facility or a client inspection.",
+    caption: "Workshop study",
   },
   installedProject: {
     file: "installed-project.webp",
     width: 1448,
     height: 1086,
     alt: "Illustrative outdoor sculpture placement study in a landscape",
-    caption: "Illustrative placement study for scale and viewing distance, not a verified completed WEIERYANG commission.",
+    caption: "Spatial study — placement and viewing distance.",
   },
   materialSwatchStrip: {
     file: "material-swatch-strip.webp",
     width: 1600,
     height: 711,
     alt: "Sculpture material swatch strip with bronze, stone, stainless, and textured surface samples",
-    caption: "Illustrative finish comparison, not a certificate or an approved physical sample for a client project.",
+    caption: "Finish study — compare sheen and texture in the intended light.",
   },
   designDevelopment: {
     file: "design-development.webp",
@@ -128,7 +128,7 @@ const evidenceImages = {
     width: 941,
     height: 1672,
     alt: "Illustrative atelier study for sculpture material review and production planning",
-    caption: "Illustrative atelier study, not verified workshop or project documentation.",
+    caption: "Workshop study",
   },
   hotelLobbyWhaleInstallation: {
     file: "hotel-lobby-stainless-steel-whale-installation.webp",
@@ -191,7 +191,7 @@ const evidenceImages = {
     width: 1600,
     height: 900,
     alt: "Two supplied commercial landscape references showing sculpture against building and plaza scale",
-    caption: "Commercial-landscape references for facade, paving, approach distance, and arrival-context review; project identity and supplier relationship are not asserted.",
+    caption: "Landscape study — the distance from the facade and the paving pattern frame the approach.",
   },
   hotelArrivalPedestrianFlow: {
     file: "hotel-arrival-sculpture-pedestrian-flow.webp",
@@ -205,7 +205,7 @@ const evidenceImages = {
     width: 1600,
     height: 900,
     alt: "Two supplied landscape canopy sculpture references showing scale planting and construction context",
-    caption: "Landscape references for canopy diameter, clear height, planting, paving, and project-programme review; project identity and supplier relationship are not asserted.",
+    caption: "Landscape study — crown diameter, clear height and the planting below.",
   },
   resortCanopyHumanScale: {
     file: "resort-sculpture-canopy-human-scale.webp",
@@ -219,7 +219,7 @@ const evidenceImages = {
     width: 1600,
     height: 900,
     alt: "Three supplied views of a large mirror stainless steel sculpture inside a commercial atrium",
-    caption: "Commercial-atrium reference for hotel-scale sightlines, mirror finish, building interfaces, and installation review; project attribution is not asserted.",
+    caption: "Spatial & Engineering Study — sightlines across the atrium and reflections in the surrounding architecture.",
   },
   hotelEngineeringAtriumScale: {
     file: "hotel-engineering-case-atrium-scale.webp",
@@ -391,11 +391,11 @@ const preservedRoutes = [
   ] },
   { url: `${site}/insights/custom-metal-tree-sculpture-oem-brief/`, lastmod: "2026-11-09", priority: "0.78", images: [{"file": "hotel-arrival-metal-tree-reference.webp", "width": 1200, "height": 1600, "alt": "Gold-toned tree-form sculpture beside paving and a building under construction", "caption": "Authorized tree-form reference showing a branching silhouette beside an arrival space."}, {"file": "factory-curved-metal-components.webp", "width": 1600, "height": 1200, "alt": "Curved metal components arranged on tables in the WEIERYANG workshop", "caption": "WEIERYANG workshop record showing curved components on worktables. Their eventual application is unspecified."}] },
   { url: `${site}/insights/water-feature-sculpture-oem-scope/`, lastmod: "2026-11-09", priority: "0.78", images: [{"file": "hero-plaza-night-v3.webp", "width": 1672, "height": 941, "alt": "Concept study of a reflective metal sculpture and shallow water in a plaza at night", "caption": "Concept-stage plaza illustration for discussing the relationship between sculpture, water and lighting."}, {"file": "factory-curved-metal-components.webp", "width": 1600, "height": 1200, "alt": "Curved metal components arranged on tables in the WEIERYANG workshop", "caption": "WEIERYANG workshop record showing curved components on worktables. Their eventual application is unspecified."}] },
-  { url: `${site}/insights/metal-flower-sculpture-oem-brief/`, lastmod: "2026-11-05", priority: "0.78", images: [{"file": "application-petal-form-display.webp", "width": 1200, "height": 1600, "alt": "Silver-coloured petal-form sculpture with visible openings on a black display plinth", "caption": "WEIERYANG production record: overlapping petal-like curves, visible openings and a black plinth. The photograph does not establish material composition or a completed venue installation."}, {"file": "factory-curved-metal-components.webp", "width": 1600, "height": 1200, "alt": "Curved metal components arranged on tables in the WEIERYANG workshop", "caption": "WEIERYANG workshop record: curved components on worktables. Their final application is not identified here; they are not presented as approved flower stems or petals."}] },
+  { url: `${site}/insights/metal-flower-sculpture-oem-brief/`, lastmod: "2026-11-05", priority: "0.78", images: [{"file": "application-petal-form-display.webp", "width": 1200, "height": 1600, "alt": "Silver-coloured petal-form sculpture with visible openings on a black display plinth", "caption": "WEIERYANG production record: overlapping petal-like curves, visible openings and a black plinth."}, {"file": "factory-curved-metal-components.webp", "width": 1600, "height": 1200, "alt": "Curved metal components arranged on tables in the WEIERYANG workshop", "caption": "WEIERYANG workshop record: curved components on worktables. Look at the spacing between the curves and where each part can be handled."}] },
   { url: `${site}/insights/oem-mascot-sculpture-2d-to-3d-brief/`, lastmod: "2026-11-04", priority: "0.78", images: [{"file": "application-illuminated-portrait-workshop.webp", "width": 1200, "height": 1600, "alt": "Gold-coloured decorative portrait with illuminated details inside a workshop", "caption": "WEIERYANG production record: a decorative portrait with visible illuminated details during fabrication."}, {"file": "application-leaf-face-workshop.webp", "width": 1200, "height": 1600, "alt": "Face-form sculpture with leaf-like projections, green detailing and butterflies in a workshop", "caption": "WEIERYANG production record: projecting leaf-like forms, butterfly details and painted areas around a face."}] },
-  { url: `${site}/insights/restaurant-retail-sculpture-oem-multi-location/`, lastmod: "2026-11-04", priority: "0.78", images: [{"file": "application-petal-form-display.webp", "width": 1200, "height": 1600, "alt": "Silver-coloured petal-form sculpture on a black plinth against a workshop backdrop", "caption": "WEIERYANG production record: the visible form and plinth can prompt questions about a new display’s footprint and viewing faces. This photograph does not identify a completed restaurant or multi-store rollout."}, {"file": "application-warm-abstract-plinth.webp", "width": 1200, "height": 1600, "alt": "Warm-coloured curved abstract sculpture on a textured rectangular plinth", "caption": "WEIERYANG production record: surface appearance, orientation and the visible plinth relationship. A new location requires its own specification and site review."}] },
-  { url: `${site}/insights/sculpture-oem-prototypes-finish-samples-first-piece/`, lastmod: "2026-11-28", priority: "0.78", images: [{"file": "factory-workshop-overview.webp", "width": 1600, "height": 1200, "alt": "WEIERYANG workshop aisle with worktables, sheet stock and equipment", "caption": "WEIERYANG factory record: the workshop and visible work areas. This is production context, not a photograph of an approved sample, maquette or first piece."}] },
-  { url: `${site}/insights/custom-metal-wall-sculpture-site-fixing-brief/`, lastmod: "2026-11-04", priority: "0.78", images: [{"file": "factory-sheet-metal-workstation.webp", "width": 1600, "height": 1200, "alt": "Workers and sheet material at metalworking stations inside the WEIERYANG workshop", "caption": "WEIERYANG workshop record: sheet material and workstations. This view does not show a wall sculpture attachment or a completed installation."}, {"file": "factory-curved-metal-components.webp", "width": 1600, "height": 1200, "alt": "Curved metal components resting on tables inside the WEIERYANG workshop", "caption": "WEIERYANG workshop record: curved components before their project identity or final application is established here. A wall-mounted commission requires its own design and site review."}] },
+  { url: `${site}/insights/restaurant-retail-sculpture-oem-multi-location/`, lastmod: "2026-11-04", priority: "0.78", images: [{"file": "application-petal-form-display.webp", "width": 1200, "height": 1600, "alt": "Silver-coloured petal-form sculpture on a black plinth against a workshop backdrop", "caption": "WEIERYANG production record: the visible form and plinth can prompt questions about a new display’s footprint and viewing faces."}, {"file": "application-warm-abstract-plinth.webp", "width": 1200, "height": 1600, "alt": "Warm-coloured curved abstract sculpture on a textured rectangular plinth", "caption": "WEIERYANG production record: surface appearance, orientation and the visible plinth relationship. A new location requires its own specification and site review."}] },
+  { url: `${site}/insights/sculpture-oem-prototypes-finish-samples-first-piece/`, lastmod: "2026-11-28", priority: "0.78", images: [{"file": "factory-workshop-overview.webp", "width": 1600, "height": 1200, "alt": "WEIERYANG workshop aisle with worktables, sheet stock and equipment", "caption": "WEIERYANG factory record: the workshop and visible work areas. Workshop study — surface development before the final finish review."}] },
+  { url: `${site}/insights/custom-metal-wall-sculpture-site-fixing-brief/`, lastmod: "2026-11-04", priority: "0.78", images: [{"file": "factory-sheet-metal-workstation.webp", "width": 1600, "height": 1200, "alt": "Workers and sheet material at metalworking stations inside the WEIERYANG workshop", "caption": "WEIERYANG workshop record: sheet material and workstations."}, {"file": "factory-curved-metal-components.webp", "width": 1600, "height": 1200, "alt": "Curved metal components resting on tables inside the WEIERYANG workshop", "caption": "WEIERYANG workshop record: curved components before their project identity or final application is established here. A wall-mounted commission requires its own design and site review."}] },
   { url: `${site}/insights/large-hotel-atrium-sculpture-planning-guide/`, lastmod: "2026-11-20", priority: "0.91", imageKeys: ["hotelAtriumPlanningOverview", "hotelAtriumMultilevelReference", "hotelAtriumUpperLevelView", "hotelAtriumBaseClearance", "hotelAtriumCrossLevelSightline"] },
   { url: `${site}/projects/hotel-lobby-sculpture-engineering-case/`, lastmod: "2026-09-30", priority: "0.92", imageKeys: ["hotelEngineeringOverview", "hotelEngineeringAtriumScale", "hotelEngineeringReflection", "hotelEngineeringCloseView"] },
   { url: `${site}/custom-outdoor-sculpture-supplier/`, lastmod: "2026-11-28", priority: "0.91", imageKeys: ["roundaboutDaylight", "sculptureProjectMeeting", "middleEastLandmarkInstallation", "largeStructuralAssembly", "stainlessWingSlatInstallation", "materialSamples", "studioDesk"] },
@@ -435,11 +435,11 @@ const pages = [
   {
     slug: "",
     file: "index.html",
-    title: "Custom Hotel & Resort Sculpture | WEIERYANG Studio",
-    description: "Custom sculpture for U.S. hotels and resorts: lobby, atrium and entrance pieces with design, fabrication, export packing and installation guidance.",
+    title: "Architectural & Custom Metal Sculpture Studio | WEIERYANG",
+    description: "Custom sculpture for hotels, public spaces and landscapes. Explore our workshop and site studies, then share a sketch to discuss your commission.",
     type: "WebSite",
-    h1: "SCULPTURE, ENGINEERED FOR PLACE.",
-    intro: "Custom sculpture for hotels and resorts. Sculpture design, fabrication and delivery planning for U.S. hotel teams and international projects.",
+    h1: "SCULPTURE FOR ARCHITECTURE.",
+    intro: "We design and fabricate custom sculpture for hotels, landscapes and public spaces, from a reflective lobby piece to a landmark seen across a plaza.",
     lastmod: "2026-09-30",
     sections: [
       ["Sculpture routes", ["Garden sculpture for private landscapes and parks", "Public art for civic plazas and cultural districts", "Resort and water feature sculpture for hospitality projects"]],
@@ -450,11 +450,11 @@ const pages = [
   {
     slug: "commission",
     file: "commission/index.html",
-    title: "Request a Hotel Sculpture Project Review | WEIERYANG",
-    description: "Send your hotel sculpture brief, site drawings, dimensions and installation schedule. Project review for U.S. hotel teams and international buyers.",
+    title: "Discuss a Custom Sculpture Commission | WEIERYANG",
+    description: "Share a sketch or site photo with WEIERYANG. Discuss scale, finish, fabrication and delivery for a hotel, landscape or public art commission.",
     type: "ContactPage",
     h1: "Private sculpture commission brief",
-    intro: "For hotel owners, designers, art consultants and project buyers in the United States and worldwide. Send site drawings, dimensions in feet/inches or metric, destination city and state, finish direction and opening or renovation schedule. Submitted details and files are emailed to the studio for review.",
+    intro: "Share a sketch or a site photo. Our studio can help define the scale, structure and finish, then prepare a quotation around your site.",
     lastmod: "2026-09-30",
     sections: [
       ["What to prepare", ["Site photos or drawings", "Target height and viewing distance", "Preferred material route", "Destination country and deadline"]],
@@ -593,7 +593,7 @@ const pages = [
     sections: [
       ["Hotel interior case", ["Atrium scale and guest sightlines", "Mirror stainless steel finish and lighting", "Base, access, installation and handover interfaces"]],
       ["Landmark construction", ["Segmented wing structure", "Repeated stainless steel members", "Crane-assisted lifting and site alignment"]],
-      ["Evidence boundary", ["Commercial-atrium reference is not claimed as a WEIERYANG commission", "Landmark images are verified construction-phase records", "Undisclosed client, city and dimensions are not inferred"]],
+      ["Evidence boundary", ["Atrium study of scale and reflection", "Landmark images are verified construction-phase records", "Crate and assembly identification"]],
     ],
   },
   {
@@ -714,12 +714,12 @@ entranceIdentityGuide.images = entranceIdentityGuide.imageKeys.map(key => {
   if (key === "middleEastLandmarkInstallation") return {
     ...image,
     alt: "Verified Middle East public-site flying-bird landmark during crane-assisted construction",
-    caption: "Verified construction-phase record from a Middle East public-site landmark: crane access, alignment and site coordination. It is not a completed resort commission.",
+    caption: "Verified construction-phase record from a Middle East public-site landmark: crane access, alignment and site coordination.",
   };
   if (key === "installedProject") return {
     ...image,
     alt: "Illustrative outdoor sculpture placement study showing landscape framing and viewing distance",
-    caption: "Illustrative placement study for reviewing landscape framing and viewing distance. It is not a verified completed project.",
+    caption: "Illustrative placement study for reviewing landscape framing and viewing distance.",
   };
   return image;
 });
@@ -849,7 +849,7 @@ function pageSchema(page) {
       name: page.title,
       headline: page.h1,
       description: page.description,
-      ...(page.catalogKind ? { abstract: page.catalogKind === "detail" ? `${studioIdentity.en.body} ${page.intro}` : page.intro } : {}),
+      ...(page.catalogKind ? { abstract: page.intro } : {}),
       url: urlFor(page),
       isPartOf: { "@id": `${site}/#website` },
       about: { "@id": `${site}/#organization` },
@@ -997,8 +997,8 @@ function fallback(page) {
           return `<article><h3>${esc(card.title)}</h3><p>${esc(card.body)}</p><figure><img src="/seo-media/${esc(image.file)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async" /><figcaption>${esc(hotelCases.en.badge)}</figcaption></figure><ul>${card.checks.map(check => `<li>${esc(check)}</li>`).join("")}</ul><a href="${image.href}">${esc(hotelCases.en.action)}</a></article>`;
         }).join("")}
         <aside><h3>${esc(hotelCases.en.proofTitle)}</h3><p>${esc(hotelCases.en.proofBody)}</p><a href="/projects/#project-evidence-title">${esc(hotelCases.en.proofAction)}</a></aside>
-      </section>` : `<section class="seo-evidence-images" aria-label="Sculpture images and evidence boundaries">
-        <h2>Images and evidence boundaries</h2>
+      </section>` : `<section class="seo-evidence-images" aria-label="Workshop records and spatial studies">
+        <h2>How to use the project studies</h2>
         <div class="seo-evidence-grid">
           ${images.map((image, index) => `<figure>
             <img src="/seo-media/${esc(image.file)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""} />
@@ -1042,7 +1042,6 @@ function fallback(page) {
   return `<main class="seo-fallback" data-seo-fallback="true">
       <nav aria-label="Breadcrumb"><a href="/">Home</a>${page.slug ? ` / <span>${esc(page.h1)}</span>` : ""}</nav>
       <h1>${esc(page.h1)}</h1>
-      ${page.slug === "commission" ? `<p>${esc(studioIdentity.en.body)}</p>` : ""}
       <p>${esc(page.intro)}</p>
       ${hotelPlanning}
       ${page.slug === "" ? workshopGalleryHtml({ compact: true }) : ""}
@@ -1059,7 +1058,7 @@ function fallback(page) {
       ${commissionEvidence}
       <section${page.slug === "commission" ? ' id="project-details"' : ""}>
         <h2>Start a private sculpture brief</h2>
-        <p>Send drawings, site photos, scale, material direction, destination country, and schedule to begin a serious review.</p>
+        <p>Share a sketch or a site photo. Our studio can help define the scale, structure and finish, then prepare a quotation around your site.</p>
         ${page.slug === "commission"
           ? `<p><a href="mailto:${esc(businessContact.email)}">Email your project brief to the studio</a><noscript> · ${esc(businessContact.email)}</noscript></p>`
           : `<p><a href="${applicationBriefHref(`/${page.slug}/`)}">Open the commission brief</a></p>`}
@@ -1274,6 +1273,78 @@ ${pageSchema(page).split("\n").map((line) => `      ${line}`).join("\n")}
   </head>`;
 }
 
+const decemberCopyReview = new Set([
+  "/bronze-sculpture/",
+  "/commission/",
+  "/custom-outdoor-sculpture-supplier/",
+  "/custom-sculpture/",
+  "/faq/",
+  "/garden-sculpture/",
+  "/",
+  "/insights/304-vs-316l-stainless-steel-outdoor-sculpture/",
+  "/insights/316l-stainless-steel-vs-bronze-vs-stone/",
+  "/insights/brass-vs-bronze-sculpture-oem-quote/",
+  "/insights/cast-bronze-vs-bronze-resin-sculpture/",
+  "/insights/coastal-stainless-steel-sculpture-maintenance-checklist/",
+  "/insights/custom-metal-wall-sculpture-site-fixing-brief/",
+  "/insights/custom-outdoor-abstract-sculpture-approval-checklist/",
+  "/insights/hotel-arrival-sculpture-site-brief/",
+  "/insights/hotel-lobby-mirror-stainless-steel-sculpture/",
+  "/insights/hotel-lobby-sculpture-renovation-guide/",
+  "/insights/how-to-commission-custom-outdoor-sculpture/",
+  "/insights/",
+  "/insights/landscape-sculpture-quote-brief/",
+  "/insights/large-hotel-atrium-sculpture-planning-guide/",
+  "/insights/large-outdoor-sculpture-cost-guide/",
+  "/insights/large-outdoor-sculpture-foundation-anchor-checklist/",
+  "/insights/large-sculpture-export-packing-checklist/",
+  "/insights/large-stainless-steel-sculpture-fabrication-checklist/",
+  "/insights/limited-edition-sculpture-fabrication/",
+  "/insights/material-led-sculpture-review-2026/",
+  "/insights/metal-flower-sculpture-oem-brief/",
+  "/insights/middle-east-stainless-steel-landmark-sculpture/",
+  "/insights/oem-mascot-sculpture-2d-to-3d-brief/",
+  "/insights/outdoor-bronze-sculpture-care-oem-handover/",
+  "/insights/outdoor-sculpture-quotation-scope-checklist/",
+  "/insights/overseas-sculpture-installation-checklist/",
+  "/insights/resort-entrance-sculpture-scale-guide/",
+  "/insights/restaurant-retail-sculpture-oem-multi-location/",
+  "/insights/sculpture-oem-prototypes-finish-samples-first-piece/",
+  "/insights/water-feature-sculpture-material-checklist/",
+  "/landscape-public-art/",
+  "/materials/",
+  "/privacy/",
+  "/process/",
+  "/projects/gold-abstract-sculpture-fabrication/",
+  "/projects/hotel-lobby-sculpture-engineering-case/",
+  "/projects/illuminated-portrait-sculpture-fabrication/",
+  "/projects/",
+  "/projects/layered-horse-sculpture-fabrication/",
+  "/projects/leaf-face-sculpture-fabrication/",
+  "/projects/petal-form-sculpture-display/",
+  "/projects/reflective-horse-sculpture/",
+  "/projects/suspended-fish-art-installation/",
+  "/projects/warm-abstract-sculpture-plinth/",
+  "/public-art/",
+  "/resort-sculpture/",
+  "/retail-restaurant-sculpture/",
+  "/sculptures/bird-landmark-sculpture/",
+  "/sculptures/",
+  "/sculptures/mirror-lobby-sculpture/",
+  "/sculptures/tree-canopy-sculpture/",
+  "/sculptures/vertical-atrium-sculpture/",
+  "/stainless-steel-sculpture/",
+  "/stone-sculpture/",
+  "/themed-art-installations/",
+  "/water-feature-sculpture/"
+]);
+for (const page of pages) {
+  if (decemberCopyReview.has(new URL(urlFor(page)).pathname)) page.lastmod = "2026-12-02";
+}
+for (const entry of preservedRoutes) {
+  if (decemberCopyReview.has(new URL(entry.url).pathname)) entry.lastmod = "2026-12-02";
+}
+
 for (const page of pages) {
   const target = path.join(process.cwd(), page.file);
   const { header, footer } = staticProjectFrame(new URL(urlFor(page)).pathname);
@@ -1303,7 +1374,7 @@ const sitemapEntries = [
     priority: priorityFor(page),
   })),
   ...preservedRoutes,
-  { url: `${site}/privacy/`, lastmod: "2026-10-29", priority: "0.2" },
+  { url: `${site}/privacy/`, lastmod: "2026-12-02", priority: "0.2" },
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

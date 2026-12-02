@@ -50,7 +50,7 @@ export function WorkArticle({ slug, language = "en" }) {
     </div>
     {article.images.length > 1 && <div className="work-article-angles">{article.images.slice(1).map(image => <ArticleFigure image={image} key={image.file} />)}</div>}
     <div className="work-article-reading">
-      <section className="work-article-preparation" aria-labelledby="work-brief-title"><h2 id="work-brief-title">{ui.briefHeading}</h2><ul>{article.brief.map(item => <li key={item}>{item}</li>)}</ul><p className="work-article-scope-note">{ui.scopeNote}</p><a className="hero-cta" href="/commission/">{ui.briefAction}<ArrowRight size={20} aria-hidden="true" /></a></section>
+      <section className="work-article-preparation" aria-labelledby="work-brief-title"><h2 id="work-brief-title">{ui.briefHeading}</h2><ul>{article.brief.map(item => <li key={item}>{item}</li>)}</ul><a className="hero-cta" href="/commission/">{ui.briefAction}<ArrowRight size={20} aria-hidden="true" /></a></section>
       <section className="work-article-faq" aria-labelledby="work-faq-title"><h2 id="work-faq-title">{ui.faqHeading}</h2>{article.faq.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</section>
       <section className="work-article-resources" aria-labelledby="work-resources-title"><h2 id="work-resources-title">{ui.relatedHeading}</h2><nav aria-label={ui.relatedHeading}>
         {category && <a href={category.path}>{ui.backToCategory}<span>{category.name}</span><ArrowUpRight size={18} aria-hidden="true" /></a>}

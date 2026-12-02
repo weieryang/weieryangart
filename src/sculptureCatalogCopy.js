@@ -16,7 +16,7 @@ export const catalogUi = {
   },
   zh: {
     nav: '雕塑系列', eyebrow: '定制雕塑方向', indexTitle: '找到方向，让它属于您的场地。',
-    indexIntro: `${studioIdentity.zh.body} 四个定制雕塑起点。选择空间方向、查看证据，再告诉我们您的场地条件。设计、尺寸、饰面与交付范围均按项目确定。`,
+    indexIntro: `四个定制雕塑起点。选择空间方向、查看证据，再告诉我们您的场地条件。设计、尺寸、饰面与交付范围均按项目确定。`,
     view: '查看这一方向', request: '讨论这一方向', back: '返回雕塑系列', referenceLabel: '获授权的视觉参考', constructionLabel: '已核实的施工记录',
     designHeading: '设计与项目参数', reviewHeading: '与项目团队共同评估', faqHeading: '委托前的问题', relatedHeading: '相关规划指南', moreHeading: '探索其他方向',
     scopeHeading: '制作前书面确认范围', scopeBody: `${studioIdentity.zh.capability} ${studioIdentity.zh.delivery}`,
@@ -26,7 +26,7 @@ export const catalogUi = {
   },
   ar: {
     nav: 'المجموعة', eyebrow: 'اتجاهات نحت حسب الطلب', indexTitle: 'اختر اتجاهاً، وطوّره ليليق بموقعك.',
-    indexIntro: `${studioIdentity.ar.body} أربع نقاط انطلاق لمشروع نحت مخصص. اختر التوجه المكاني، وراجع الأدلة، ثم أخبرنا عن موقعك. يُطوّر التصميم والأبعاد والتشطيب ونطاق التسليم لكل مشروع.`,
+    indexIntro: `أربع نقاط انطلاق لمشروع نحت مخصص. اختر التوجه المكاني، وراجع الأدلة، ثم أخبرنا عن موقعك. يُطوّر التصميم والأبعاد والتشطيب ونطاق التسليم لكل مشروع.`,
     view: 'استكشف هذا الاتجاه', request: 'ناقش هذا الاتجاه', back: 'العودة إلى المجموعة', referenceLabel: 'مرجع بصري مصرح بعرضه', constructionLabel: 'سجل تنفيذ موثّق',
     designHeading: 'التصميم ومعايير المشروع', reviewHeading: 'ما نراجعه مع فريقك', faqHeading: 'قبل بدء المشروع', relatedHeading: 'أدلة تخطيط ذات صلة', moreHeading: 'استكشف اتجاهات أخرى',
     scopeHeading: 'اتفقوا على النطاق قبل التصنيع', scopeBody: `${studioIdentity.ar.capability} ${studioIdentity.ar.delivery}`,
@@ -36,7 +36,7 @@ export const catalogUi = {
   },
   fr: {
     nav: 'Collection', eyebrow: 'Orientations de sculpture sur mesure', indexTitle: 'Trouvez une direction. Adaptez-la à votre lieu.',
-    indexIntro: `${studioIdentity.fr.body} Quatre points de départ pour une sculpture sur mesure. Choisissez une orientation spatiale, examinez les éléments présentés et décrivez votre site. Le dessin, les dimensions, la finition et le périmètre de livraison sont définis pour chaque projet.`,
+    indexIntro: `Quatre points de départ pour une sculpture sur mesure. Choisissez une orientation spatiale, examinez les éléments présentés et décrivez votre site. Le dessin, les dimensions, la finition et le périmètre de livraison sont définis pour chaque projet.`,
     view: 'Explorer cette direction', request: 'Discuter de cette direction', back: 'Retour à la collection', referenceLabel: 'Référence visuelle autorisée', constructionLabel: 'Suivi de chantier vérifié',
     designHeading: 'Conception et paramètres du projet', reviewHeading: 'Ce que nous étudions avec votre équipe', faqHeading: 'Avant de commander', relatedHeading: 'Guides de préparation associés', moreHeading: 'Explorer les autres directions',
     scopeHeading: 'Définir le périmètre avant fabrication', scopeBody: `${studioIdentity.fr.capability} ${studioIdentity.fr.delivery}`,
@@ -46,7 +46,7 @@ export const catalogUi = {
   },
   es: {
     nav: 'Colección', eyebrow: 'Direcciones de escultura a medida', indexTitle: 'Encuentre una dirección. Adáptela a su espacio.',
-    indexIntro: `${studioIdentity.es.body} Cuatro puntos de partida para una escultura a medida. Elija un enfoque espacial, revise las evidencias y cuéntenos sobre su ubicación. El diseño, las dimensiones, el acabado y el alcance de entrega se desarrollan para cada proyecto.`,
+    indexIntro: `Cuatro puntos de partida para una escultura a medida. Elija un enfoque espacial, revise las evidencias y cuéntenos sobre su ubicación. El diseño, las dimensiones, el acabado y el alcance de entrega se desarrollan para cada proyecto.`,
     view: 'Explorar esta dirección', request: 'Consultar esta dirección', back: 'Volver a la colección', referenceLabel: 'Referencia visual autorizada', constructionLabel: 'Registro de construcción verificado',
     designHeading: 'Diseño y parámetros del proyecto', reviewHeading: 'Qué revisamos con su equipo', faqHeading: 'Antes de encargar', relatedHeading: 'Guías de planificación relacionadas', moreHeading: 'Explorar otras direcciones',
     scopeHeading: 'Acordar el alcance antes de fabricar', scopeBody: `${studioIdentity.es.capability} ${studioIdentity.es.delivery}`,
@@ -56,7 +56,7 @@ export const catalogUi = {
   },
   de: {
     nav: 'Kollektion', eyebrow: 'Skulpturen nach Maß', indexTitle: 'Finden Sie eine Richtung. Gestalten Sie sie für Ihren Ort.',
-    indexIntro: `${studioIdentity.de.body} Vier Ausgangspunkte für eine individuelle Skulptur. Wählen Sie eine räumliche Richtung, prüfen Sie die Nachweise und beschreiben Sie Ihren Standort. Entwurf, Maße, Oberfläche und Lieferumfang werden für jedes Projekt entwickelt.`,
+    indexIntro: `Vier Ausgangspunkte für eine individuelle Skulptur. Wählen Sie eine räumliche Richtung, prüfen Sie die Nachweise und beschreiben Sie Ihren Standort. Entwurf, Maße, Oberfläche und Lieferumfang werden für jedes Projekt entwickelt.`,
     view: 'Diese Richtung erkunden', request: 'Diese Richtung besprechen', back: 'Zurück zur Kollektion', referenceLabel: 'Zur Darstellung freigegebene Referenz', constructionLabel: 'Verifizierte Baudokumentation',
     designHeading: 'Entwurf und Projektparameter', reviewHeading: 'Was wir mit Ihrem Team prüfen', faqHeading: 'Vor der Beauftragung', relatedHeading: 'Passende Planungsleitfäden', moreHeading: 'Weitere Richtungen erkunden',
     scopeHeading: 'Umfang vor der Fertigung vereinbaren', scopeBody: `${studioIdentity.de.capability} ${studioIdentity.de.delivery}`,
@@ -71,7 +71,7 @@ const translations = {
     'mirror-lobby-sculpture': {
       title: 'Escultura espejo para vestíbulo o espacio con agua', category: 'Vestíbulo / elemento acuático',
       intro: 'Un foco reflectante necesita espacio. Comience por la circulación de los huéspedes, el borde del agua y la arquitectura; después desarrolle una escultura propia para su vestíbulo.',
-      disclosure: 'Referencias de espacios comerciales con exhibición autorizada, no proyectos hoteleros terminados de WEIERYANG. El uso hotelero es una aplicación propuesta; las imágenes orientan un diseño original para el lugar.',
+      disclosure: 'Estudio espacial de la forma reflectante, el estanque y el paso de los visitantes.',
       images: [
         { alt: 'Escultura reflectante en forma de ballena, esferas suspendidas y estanque en un interior comercial acristalado', caption: 'Referencia comercial: vista completa de la escultura, el estanque y la circulación circundante.' },
         { alt: 'Dos vistas proporcionadas de una instalación reflectante con forma de ballena y su entorno arquitectónico', caption: 'Dos referencias de una misma disposición espacial para estudiar reflejos, distancia de observación y borde del agua.' },
@@ -84,7 +84,7 @@ const translations = {
     'vertical-atrium-sculpture': {
       title: 'Escultura vertical para un atrio de varios niveles', category: 'Atrio / hito interior',
       intro: 'Una escultura de atrio se observa desde varios pisos. Desarrolle su silueta y escala con el equipo del edificio, considerando juntos los espacios libres, las interfaces estructurales y el acceso de instalación.',
-      disclosure: 'Referencias autorizadas de atrios comerciales, no proyectos hoteleros terminados de WEIERYANG. La forma, el sistema de fijación y los materiales fotografiados no se ofrecen como especificaciones verificadas ni como una réplica.',
+      disclosure: 'Estudio del atrio desde la planta baja y las galerías.',
       images: [
         { alt: 'Instalación vertical esbelta dentro de un atrio comercial de varios niveles', caption: 'Referencia de atrio comercial: composición vertical completa en relación con los pisos circundantes.' },
         { alt: 'Parte inferior de una instalación de atrio y espacio peatonal adyacente', caption: 'Vista de referencia para estudiar la base y el espacio peatonal libre; los detalles de fijación no están verificados.' },
@@ -98,7 +98,7 @@ const translations = {
     'tree-canopy-sculpture': {
       title: 'Esculturas de árbol y dosel para el paisaje de acceso', category: 'Llegada / paisaje',
       intro: 'Deje que la secuencia de llegada guíe la escultura. Las referencias de árbol y dosel ofrecen distintas formas de crear un foco, enmarcar el espacio peatonal y conectar la pieza con el paisaje.',
-      disclosure: 'Referencias paisajísticas autorizadas de obras diferentes, no varias vistas de un producto. El aspecto dorado no confirma el grado del metal ni el recubrimiento. No se presentan como proyectos hoteleros de WEIERYANG.',
+      disclosure: 'Estudio de las ramas y la corona desde la llegada.',
       images: [
         { alt: 'Escultura con forma de árbol y aspecto dorado junto al pavimento y un edificio en construcción', caption: 'Referencia de árbol: vista completa de la silueta ramificada y del entorno de llegada.' },
         { alt: 'Dos referencias paisajísticas distintas con forma de dosel y superficies dorada y roja', caption: 'Dos doseles diferentes para comparar ritmo espacial y dirección de acabado.' },
@@ -111,7 +111,7 @@ const translations = {
     'bird-landmark-sculpture': {
       title: 'Hito escultórico de ave en acero inoxidable', category: 'Espacio público / hito',
       intro: 'Un hito comienza con una forma y un plan de entrega creíble. Nuestro registro de construcción en Oriente Medio ofrece una base real para hablar de un ave a medida, el montaje por segmentos y la coordinación de instalación.',
-      disclosure: 'Fotografías verificadas de la fase de construcción en un espacio público de Oriente Medio. Documentan montaje e instalación, no un hotel terminado ni un proyecto estadounidense. Los nuevos diseños y alcances de entrega requieren una revisión independiente.',
+      disclosure: 'Obra en Oriente Medio. Montaje e izado de los tramos del ave.',
       images: [
         { alt: 'Hito de acero inoxidable con forma de ave durante su instalación en un espacio público de Oriente Medio', caption: 'Registro de construcción verificado en Oriente Medio: instalación en curso.' },
         { alt: 'Montaje estructural por segmentos del hito de ave en acero inoxidable durante la construcción', caption: 'Registro de la fase de montaje estructural por segmentos; no es una fotografía de obra terminada.' },
@@ -119,7 +119,7 @@ const translations = {
       ],
       specification: [['Dirección de diseño', 'Hito original con forma de ave y geometría y estructura desarrolladas para el lugar.'], ['Material y acabado', 'Acero inoxidable; grado, acabado y requisitos de exposición confirmados para el nuevo proyecto.'], ['Dimensiones', 'Según el lugar; se necesitan planos, zona de base y acceso de izado antes de fijar el alcance.']],
       review: ['Vistas principales, escala prevista y relación con el espacio público.', 'Coordinación del diseño estructural, cimentaciones y aprobaciones locales.', 'Segmentos de transporte, plan de izado, acceso al lugar y responsabilidades de instalación.'],
-      faq: [['¿Qué verifican estas fotografías?', 'Verifican la fase de construcción registrada en un espacio público de Oriente Medio, incluidos montaje estructural e instalación. No acreditan un hotel estadounidense terminado, especificaciones fijas ni el precio de un nuevo proyecto.'], ['¿Qué apoyo de entrega pueden ofrecer?', 'WEIERYANG puede coordinar diseño escultórico, desarrollo estructural, fabricación, embalaje de exportación y orientación para instalación internacional. Los trabajos de obra, la ingeniería local, el izado y las responsabilidades de los instaladores se definen en la propuesta.']],
+      faq: [['¿Cómo se ensamblan los tramos de la escultura en obra?', 'La grúa presenta el tramo y el equipo alinea la unión. Acuerde con el instalador las marcas, el orden de izado y el acceso a las uniones.'], ['¿Qué apoyo de entrega pueden ofrecer?', 'WEIERYANG puede coordinar diseño escultórico, desarrollo estructural, fabricación, embalaje de exportación y orientación para instalación internacional. Los trabajos de obra, la ingeniería local, el izado y las responsabilidades de los instaladores se definen en la propuesta.']],
       relatedLabels: ['Registro de construcción en Oriente Medio', 'Evidencias de proyectos', 'Factores de costo de grandes esculturas exteriores'],
     },
   },
@@ -127,7 +127,7 @@ const translations = {
     'mirror-lobby-sculpture': {
       title: 'Spiegelnde Skulptur für Lobby oder Wasseranlage', category: 'Lobby / Wasseranlage',
       intro: 'Ein reflektierender Blickfang braucht Raum. Prüfen Sie zuerst Gästewege, Wasserkante und umgebende Architektur, und entwickeln Sie dann eine eigenständige Skulptur für Ihre Lobby.',
-      disclosure: 'Zur Darstellung freigegebene Referenzen aus gewerblichen Räumen, keine fertiggestellten Hotelaufträge von WEIERYANG. Die Hotelnutzung ist ein Vorschlag; die Bilder unterstützen einen eigenständigen Entwurf für den Standort.',
+      disclosure: 'Raumstudie zu Walform, Wasserbecken und Gästeweg.',
       images: [
         { alt: 'Reflektierende Skulptur in Walform, schwebende Kugeln und Wasserbecken in einem verglasten gewerblichen Innenraum', caption: 'Gewerbliche Raumreferenz: Gesamtansicht der Skulptur, des Beckens und der umgebenden Wege.' },
         { alt: 'Zwei bereitgestellte Ansichten einer reflektierenden Installation in Walform mit architektonischem Umfeld', caption: 'Zwei Referenzansichten derselben räumlichen Anordnung zur Prüfung von Reflexionen, Betrachtungsabstand und Wasserkante.' },
@@ -140,7 +140,7 @@ const translations = {
     'vertical-atrium-sculpture': {
       title: 'Vertikale Skulptur für ein mehrgeschossiges Atrium', category: 'Atrium / Blickfang im Innenraum',
       intro: 'Eine Atriumskulptur ist aus mehreren Geschossen gleichzeitig sichtbar. Entwickeln Sie Silhouette und Maßstab mit dem Gebäudeteam und prüfen Sie Freiräume, Tragwerksschnittstellen und Montagezugang gemeinsam.',
-      disclosure: 'Freigegebene Referenzen gewerblicher Atrien, keine fertiggestellten Hotelaufträge von WEIERYANG. Fotografierte Form, Befestigung und Materialien werden weder als verifizierte Spezifikationen noch als Replik angeboten.',
+      disclosure: 'Atriumstudie mit Blick vom Erdgeschoss und von den Galerien.',
       images: [
         { alt: 'Schlanke vertikale Installation in einem mehrgeschossigen gewerblichen Atrium', caption: 'Gewerbliche Atriumreferenz: vollständige vertikale Komposition im Verhältnis zu den umliegenden Geschossen.' },
         { alt: 'Unterer Bereich einer Atriuminstallation und angrenzender Fußgängerraum', caption: 'Referenz zur Besprechung von Sockelzone und freiem Durchgang; Befestigungsdetails sind nicht verifiziert.' },
@@ -154,7 +154,7 @@ const translations = {
     'tree-canopy-sculpture': {
       title: 'Baum- und Schirmskulpturen für die Ankunftslandschaft', category: 'Ankunft / Landschaft',
       intro: 'Lassen Sie den Ankunftsweg die Skulptur prägen. Baum- und Schirmformen zeigen verschiedene Möglichkeiten, einen Blickfang zu setzen, Fußgängerräume zu fassen und ein Werk mit seiner Landschaft zu verbinden.',
-      disclosure: 'Freigegebene Landschaftsreferenzen verschiedener Werke, keine mehreren Ansichten eines Produkts. Ein Goldton bestätigt weder Metallsorte noch Beschichtung. Die Bilder werden nicht als Hotelaufträge von WEIERYANG dargestellt.',
+      disclosure: 'Landschaftsstudie zur verzweigten Silhouette am Eingang.',
       images: [
         { alt: 'Goldfarbene Skulptur in Baumform neben Pflasterung und einem Gebäude im Bau', caption: 'Baumreferenz: Gesamtansicht der verzweigten Silhouette und des Ankunftsbereichs.' },
         { alt: 'Zwei getrennte Landschaftsreferenzen in Schirmform mit goldfarbener und roter Oberfläche', caption: 'Zwei unterschiedliche Schirmreferenzen zum Vergleich von räumlichem Rhythmus und Oberflächenrichtung.' },
@@ -167,7 +167,7 @@ const translations = {
     'bird-landmark-sculpture': {
       title: 'Landmarkenskulptur in Vogelform aus Edelstahl', category: 'Öffentlicher Ort / Landmarke',
       intro: 'Eine Landmarke beginnt mit einer Form und einem belastbaren Lieferplan. Unsere Baudokumentation aus dem Nahen Osten bietet eine konkrete Grundlage für eine individuelle Vogelskulptur, segmentierte Montage und die Koordination vor Ort.',
-      disclosure: 'Verifizierte Fotos der Bauphase an einem öffentlichen Ort im Nahen Osten. Sie zeigen Zusammenbau und Montage, kein fertiggestelltes Hotelprojekt und keinen US-Auftrag. Neue Entwürfe und Lieferumfänge erfordern eine eigene Projektprüfung.',
+      disclosure: 'Montage im Nahen Osten. Zusammenbau und Kranhub der Vogelsegmente.',
       images: [
         { alt: 'Landmarkenskulptur in Vogelform aus Edelstahl während der Montage an einem öffentlichen Ort im Nahen Osten', caption: 'Verifizierte Baudokumentation aus dem Nahen Osten: Montage vor Ort im Gange.' },
         { alt: 'Segmentierter Zusammenbau des Tragwerks der Vogellandmarke aus Edelstahl während der Bauphase', caption: 'Bauphasendokumentation der segmentierten Tragwerksmontage; kein Foto eines fertiggestellten Projekts.' },
@@ -175,7 +175,7 @@ const translations = {
       ],
       specification: [['Entwurfsrichtung', 'Eigenständige Vogellandmarke mit für den Standort entwickelter Geometrie und Struktur.'], ['Material und Oberfläche', 'Edelstahl; Stahlsorte, Oberfläche und Beanspruchung werden für das neue Projekt bestätigt.'], ['Maße', 'Standortbezogen; vor Festlegung des Umfangs werden Zeichnungen, Sockelzone und Hubzugang benötigt.']],
       review: ['Hauptansichten, gewünschter Maßstab und Beziehung zum öffentlichen Raum.', 'Koordination des Tragwerksentwurfs, Fundamente und örtliche Freigaben.', 'Versandsegmente, Hubplan, Standortzugang und Montagezuständigkeiten.'],
-      faq: [['Was belegen diese Fotos?', 'Sie belegen die dokumentierte Bauphase an einem öffentlichen Ort im Nahen Osten, einschließlich Tragwerkszusammenbau und Montage. Sie belegen weder ein fertiggestelltes US-Hotelprojekt noch feste Produktspezifikationen oder den Preis eines neuen Projekts.'], ['Welche Unterstützung bei der Lieferung ist möglich?', 'WEIERYANG kann Skulpturenentwurf, Tragwerksentwicklung, Fertigung, Exportverpackung und Montageanleitung im Ausland koordinieren. Baustellenarbeiten, örtliche Ingenieurleistungen, Hebearbeiten und Zuständigkeiten der Monteure werden im Projektangebot festgelegt.']],
+      faq: [['Wie werden die Segmente vor Ort verbunden?', 'Der Kran hebt das Segment an und das Team richtet die Verbindung aus. Stimmen Sie Kennzeichnung, Hubfolge und Zugang zu den Verbindungen mit der Montagefirma ab.'], ['Welche Unterstützung bei der Lieferung ist möglich?', 'WEIERYANG kann Skulpturenentwurf, Tragwerksentwicklung, Fertigung, Exportverpackung und Montageanleitung im Ausland koordinieren. Baustellenarbeiten, örtliche Ingenieurleistungen, Hebearbeiten und Zuständigkeiten der Monteure werden im Projektangebot festgelegt.']],
       relatedLabels: ['Baudokumentation aus dem Nahen Osten', 'Projektnachweise', 'Kostenfaktoren großer Außenskulpturen'],
     },
   },
@@ -183,7 +183,7 @@ const translations = {
     'mirror-lobby-sculpture': {
       title: 'منحوتة عاكسة للبهو أو العنصر المائي', category: 'بهو / عنصر مائي',
       intro: 'تحتاج نقطة التركيز العاكسة إلى مساحة مناسبة. ابدأ بحركة الضيوف وحافة الماء والعمارة المحيطة، ثم طوّر منحوتة مميزة لبهوك.',
-      disclosure: 'مراجع لمساحات تجارية مصرح بعرضها، وليست مشاريع فندقية مكتملة من WEIERYANG. الاستخدام الفندقي مقترح؛ وتدعم الصور تطوير تصميم أصلي خاص بالموقع.',
+      disclosure: 'دراسة مكانية لشكل الحوت العاكس والحوض ومسار الضيوف.',
       images: [
         { alt: 'منحوتة عاكسة بشكل حوت وكرات معلقة وحوض ماء داخل مساحة تجارية زجاجية', caption: 'مرجع لمساحة تجارية: مشهد كامل للمنحوتة وحوض الماء ومسارات الحركة المحيطة.' },
         { alt: 'صورتان مرجعيتان مقدمتان لتركيب عاكس بشكل حوت وسياقه المعماري', caption: 'منظوران مرجعيان لترتيب مكاني واحد لدراسة الانعكاسات ومسافة المشاهدة وحافة الماء.' },
@@ -196,7 +196,7 @@ const translations = {
     'vertical-atrium-sculpture': {
       title: 'منحوتة رأسية لأتريوم متعدد الطوابق', category: 'أتريوم / معلم داخلي',
       intro: 'تُشاهد منحوتة الأتريوم من عدة طوابق في الوقت نفسه. طوّر محيطها وحجمها مع فريق المبنى، مع دراسة الخلوص والواجهات الإنشائية ومسارات التركيب معاً.',
-      disclosure: 'مراجع لأتريوم تجاري مصرح بعرضها، وليست مشاريع فندقية مكتملة من WEIERYANG. الشكل ونظام التثبيت والمواد المصوّرة ليست مواصفات موثقة معروضة للبيع ولا منتجاً للاستنساخ.',
+      disclosure: 'دراسة للمنحوتة من الطابق الأرضي والشرفات العلوية.',
       images: [
         { alt: 'تركيب رأسي نحيل داخل أتريوم تجاري متعدد الطوابق', caption: 'مرجع لأتريوم تجاري: التكوين الرأسي الكامل وعلاقته بالطوابق المحيطة.' },
         { alt: 'الجزء السفلي من تركيب الأتريوم ومساحة المشاة المجاورة', caption: 'منظور مرجعي لمناقشة منطقة القاعدة وخلوص المشاة؛ تفاصيل التثبيت غير متحققة.' },
@@ -210,7 +210,7 @@ const translations = {
     'tree-canopy-sculpture': {
       title: 'منحوتات شجرية ومظلية لمساحة الوصول', category: 'وصول / مناظر خارجية',
       intro: 'دع تسلسل الوصول يوجّه المنحوتة. توفر مراجع الأشجار والأشكال المظلية طرقاً مختلفة لصنع نقطة تركيز وتأطير مساحة المشاة وربط العمل بالمناظر المحيطة.',
-      disclosure: 'مراجع خارجية مصرح بعرضها لأعمال مختلفة، وليست زوايا لمنتج واحد. المظهر الذهبي لا يثبت درجة المعدن أو الطلاء. ولا تُعرض هذه الصور كمشاريع فندقية لـ WEIERYANG.',
+      disclosure: 'دراسة للأغصان والحلقة والتشطيب من جهة الوصول.',
       images: [
         { alt: 'منحوتة بشكل شجرة ذات مظهر ذهبي قرب رصف ومبنى قيد الإنشاء', caption: 'مرجع لشكل شجري: مشهد كامل للتفرعات وسياق مساحة الوصول.' },
         { alt: 'مرجعان منفصلان لمنحوتات مظلية خارجية بسطحين ذهبي وأحمر', caption: 'مرجعان مظليان مختلفان لمقارنة الإيقاع المكاني واتجاه التشطيب.' },
@@ -223,7 +223,7 @@ const translations = {
     'bird-landmark-sculpture': {
       title: 'منحوتة معلم بشكل طائر من الفولاذ المقاوم للصدأ', category: 'موقع عام / معلم',
       intro: 'يبدأ المعلم بشكل وخطة تسليم موثوقة. يوفر سجل التنفيذ في الشرق الأوسط نقطة انطلاق عملية لمناقشة منحوتة طائر مخصصة والتجميع المجزأ وتنسيق التركيب بالموقع.',
-      disclosure: 'صور موثّقة لمرحلة التنفيذ في موقع عام بالشرق الأوسط. تسجل أعمال التجميع والتركيب، وليست مشروعاً فندقياً مكتملاً أو تكليفاً أمريكياً. تتطلب التصاميم ونطاقات التسليم الجديدة مراجعة مستقلة.',
+      disclosure: 'موقع في الشرق الأوسط يعرض تجميع أجزاء الطائر ورفعها.',
       images: [
         { alt: 'معلم نحتي بشكل طائر من الفولاذ المقاوم للصدأ أثناء تركيبه بموقع عام في الشرق الأوسط', caption: 'سجل تنفيذ موثّق في الشرق الأوسط: التركيب بالموقع جارٍ.' },
         { alt: 'تجميع الهيكل المجزأ لمعلم الطائر من الفولاذ المقاوم للصدأ أثناء التنفيذ', caption: 'سجل مرحلة التنفيذ لتجميع الهيكل المجزأ، وليس صورة مشروع مكتمل.' },
@@ -231,7 +231,7 @@ const translations = {
       ],
       specification: [['اتجاه التصميم', 'معلم أصلي بشكل طائر، تُطوّر هندسته وشكله الإنشائي للموقع.'], ['المادة والتشطيب', 'فولاذ مقاوم للصدأ؛ تُحدد الدرجة والتشطيب ومتطلبات التعرض للمشروع الجديد.'], ['الأبعاد', 'خاصة بالموقع؛ تلزم الرسومات ومنطقة القاعدة ومسار الرفع قبل تثبيت النطاق.']],
       review: ['المشاهد الرئيسية والحجم المستهدف والعلاقة بالمساحة العامة.', 'تنسيق التصميم الإنشائي والأساسات والاعتمادات المحلية.', 'قطاعات الشحن وخطة الرفع والوصول للموقع ومسؤوليات التركيب.'],
-      faq: [['ماذا توثّق هذه الصور؟', 'توثّق مرحلة التنفيذ المسجلة في موقع عام بالشرق الأوسط، بما فيها تجميع الهيكل والتركيب. ولا تثبت مشروعاً فندقياً أمريكياً مكتملاً أو مواصفات منتج ثابتة أو سعر مشروع جديد.'], ['ما دعم التسليم المتاح؟', 'يمكن لـ WEIERYANG تنسيق تصميم المنحوتة والتطوير الإنشائي والتصنيع والتغليف للتصدير وإرشادات التركيب خارج البلاد. تُحدد أعمال الموقع والهندسة المحلية والرفع ومسؤوليات المنفذين في عرض المشروع.']],
+      faq: [['كيف تتجمع أجزاء المنحوتة الكبيرة في الموقع؟', 'ترفع الرافعة جزء الطائر إلى مكانه ثم يحاذي الفريق الوصلة. راجعوا مع الورشة والمركّب علامات الأجزاء وترتيب الرفع والفراغ حول الوصلات.'], ['ما دعم التسليم المتاح؟', 'يمكن لـ WEIERYANG تنسيق تصميم المنحوتة والتطوير الإنشائي والتصنيع والتغليف للتصدير وإرشادات التركيب خارج البلاد. تُحدد أعمال الموقع والهندسة المحلية والرفع ومسؤوليات المنفذين في عرض المشروع.']],
       relatedLabels: ['سجل التنفيذ في الشرق الأوسط', 'أدلة المشروع', 'عوامل تكلفة المنحوتات الخارجية الكبيرة'],
     },
   },
@@ -239,7 +239,7 @@ const translations = {
     'mirror-lobby-sculpture': {
       title: 'Sculpture miroir pour un hall ou un bassin', category: 'Hall / élément aquatique',
       intro: 'Un point focal réfléchissant a besoin d’espace. Étudiez d’abord la circulation des clients, le bord de l’eau et l’architecture, puis développez une sculpture propre à votre hall.',
-      disclosure: 'Références commerciales dont la présentation est autorisée, et non projets hôteliers achevés par WEIERYANG. L’usage hôtelier est proposé ; ces images nourrissent une création originale adaptée au site.',
+      disclosure: 'Étude spatiale du volume réfléchissant, du bassin et du parcours des visiteurs.',
       images: [
         { alt: 'Sculpture réfléchissante en forme de baleine, sphères suspendues et bassin dans un intérieur commercial vitré', caption: 'Référence commerciale : vue complète de la sculpture, du bassin et des circulations voisines.' },
         { alt: 'Deux vues fournies d’une installation réfléchissante en forme de baleine dans son environnement architectural', caption: 'Deux vues de référence d’un même agencement pour étudier les reflets, la distance de lecture et le bord de l’eau.' },
@@ -252,7 +252,7 @@ const translations = {
     'vertical-atrium-sculpture': {
       title: 'Sculpture verticale pour un atrium à plusieurs niveaux', category: 'Atrium / repère intérieur',
       intro: 'Une sculpture d’atrium se voit depuis plusieurs étages. Développez sa silhouette et son échelle avec l’équipe du bâtiment, en étudiant ensemble les dégagements, les interfaces structurelles et l’accès de pose.',
-      disclosure: 'Références d’atriums commerciaux autorisées, et non projets hôteliers achevés par WEIERYANG. La forme, les fixations et les matériaux photographiés ne sont proposés ni comme spécifications vérifiées ni comme produit à reproduire.',
+      disclosure: 'Étude d’atrium depuis le sol et les galeries.',
       images: [
         { alt: 'Installation verticale élancée dans un atrium commercial à plusieurs niveaux', caption: 'Référence d’atrium commercial : composition verticale complète face aux étages voisins.' },
         { alt: 'Partie basse d’une installation d’atrium et espace piéton adjacent', caption: 'Vue de référence pour étudier le pied et le dégagement piéton ; les fixations restent non vérifiées.' },
@@ -266,7 +266,7 @@ const translations = {
     'tree-canopy-sculpture': {
       title: 'Sculptures en arbre et en canopée pour un paysage d’accueil', category: 'Arrivée / paysage',
       intro: 'Laissez le parcours d’arrivée guider la sculpture. Les références d’arbres et de canopées proposent différentes façons de créer un point focal, de cadrer un espace piéton et de relier une œuvre au paysage.',
-      disclosure: 'Références paysagères autorisées montrant des œuvres différentes, et non plusieurs vues d’un produit. Une apparence dorée ne confirme ni nuance de métal ni revêtement. Elles ne sont pas présentées comme des commandes hôtelières WEIERYANG.',
+      disclosure: 'Étude de la silhouette ramifiée et de la couronne depuis l’entrée.',
       images: [
         { alt: 'Sculpture en arbre d’apparence dorée près d’un dallage et d’un bâtiment en construction', caption: 'Référence en arbre : vue complète de la silhouette ramifiée et de l’espace d’arrivée.' },
         { alt: 'Deux références paysagères distinctes en canopée, aux surfaces dorée et rouge', caption: 'Deux canopées différentes pour comparer le rythme spatial et l’orientation de finition.' },
@@ -279,7 +279,7 @@ const translations = {
     'bird-landmark-sculpture': {
       title: 'Sculpture monumentale d’oiseau en acier inoxydable', category: 'Site public / repère monumental',
       intro: 'Un repère monumental commence par une forme et un plan de livraison crédible. Notre suivi de chantier au Moyen-Orient offre une base concrète pour discuter d’un oiseau sur mesure, de l’assemblage segmenté et de la pose sur site.',
-      disclosure: 'Photographies vérifiées d’une phase de chantier sur un site public au Moyen-Orient. Elles documentent l’assemblage et la pose, pas un hôtel achevé ni une commande américaine. Les nouveaux dessins et périmètres de livraison nécessitent une étude distincte.',
+      disclosure: 'Chantier au Moyen-Orient. Assemblage et levage de l’oiseau.',
       images: [
         { alt: 'Sculpture monumentale d’oiseau en inox pendant sa pose sur un site public au Moyen-Orient', caption: 'Suivi de chantier vérifié au Moyen-Orient : pose sur site en cours.' },
         { alt: 'Assemblage structurel segmenté de l’oiseau monumental en inox pendant le chantier', caption: 'Document de chantier sur l’assemblage structurel segmenté ; ce n’est pas une photo de projet achevé.' },
@@ -287,7 +287,7 @@ const translations = {
       ],
       specification: [['Direction de conception', 'Oiseau monumental original dont la géométrie et la structure sont développées pour le site.'], ['Matériau et finition', 'Acier inoxydable ; nuance, finition et exigences d’exposition confirmées pour le nouveau projet.'], ['Dimensions', 'Selon le site ; plans, zone du socle et accès de levage nécessaires avant de fixer le périmètre.']],
       review: ['Vues principales, échelle souhaitée et relation avec l’espace public.', 'Coordination structurelle, fondations et autorisations locales.', 'Segments d’expédition, plan de levage, accès au site et responsabilités de pose.'],
-      faq: [['Que vérifient ces photographies ?', 'Elles vérifient la phase de chantier documentée sur un site public au Moyen-Orient, dont l’assemblage structurel et la pose. Elles n’attestent ni hôtel américain achevé, ni spécifications fixes, ni prix d’un nouveau projet.'], ['Quel accompagnement pouvez-vous fournir ?', 'WEIERYANG peut coordonner la conception sculpturale, le développement structurel, la fabrication, l’emballage export et les conseils de pose à l’étranger. Les travaux de site, l’ingénierie locale, le levage et les responsabilités des poseurs sont définis dans la proposition.']],
+      faq: [['Comment assembler les tronçons sur le site ?', 'La grue présente le tronçon et l’équipe aligne le joint. Convenez avec le monteur des repères, de l’ordre de levage et de l’accès aux liaisons.'], ['Quel accompagnement pouvez-vous fournir ?', 'WEIERYANG peut coordonner la conception sculpturale, le développement structurel, la fabrication, l’emballage export et les conseils de pose à l’étranger. Les travaux de site, l’ingénierie locale, le levage et les responsabilités des poseurs sont définis dans la proposition.']],
       relatedLabels: ['Suivi de chantier au Moyen-Orient', 'Éléments de preuve des projets', 'Facteurs de coût d’une grande sculpture extérieure'],
     },
   },
@@ -295,7 +295,7 @@ const translations = {
     'mirror-lobby-sculpture': {
       title: '大堂与水景镜面雕塑', category: '大堂 / 水景',
       intro: '反射焦点需要合适的空间。先评估宾客动线、水景边界和周边建筑，再为您的大堂发展独立的雕塑设计。',
-      disclosure: '获授权的商业空间参考，不作为 WEIERYANG 已完成酒店作品展示。酒店用途是拟议应用；图片用于启发原创的场地定制设计。',
+      disclosure: '空间与工程研究：鲸形雕塑、水池和宾客动线。',
       images: [
         { alt: '玻璃商业室内的反光鲸形雕塑、悬挂球体与水池', caption: '商业空间参考：完整展示雕塑、水池与周边通行空间。' },
         { alt: '反光鲸形装置及其建筑环境的两张用户提供参考图', caption: '同一空间布置的两张参考视图，用于讨论反射、观看距离与水景边界。' },
@@ -308,7 +308,7 @@ const translations = {
     'vertical-atrium-sculpture': {
       title: '多层中庭竖向雕塑', category: '中庭 / 室内地标',
       intro: '中庭雕塑会被多个楼层同时观看。与建筑团队共同确定轮廓和尺度，将净距、结构接口及安装通道一并考虑。',
-      disclosure: '获授权的商业中庭参考，不是 WEIERYANG 已完成酒店作品。照片中的形态、固定系统与材料不作为已核实规格，也不作为复制产品出售。',
+      disclosure: '中庭空间研究：从地面和上层回廊观察作品。',
       images: [
         { alt: '多层商业中庭内的细长竖向装置', caption: '商业中庭参考：竖向构图与周边楼层的完整关系。' },
         { alt: '中庭装置下部与相邻行人空间', caption: '用于讨论底部区域和通行净距的参考视图；固定细节尚未核实。' },
@@ -322,7 +322,7 @@ const translations = {
     'tree-canopy-sculpture': {
       title: '入口景观树形与伞冠雕塑', category: '入口 / 景观',
       intro: '让到达动线决定雕塑。树形与伞冠参考以不同方式形成焦点、界定行人空间，并与周边景观建立联系。',
-      disclosure: '获授权的景观参考，展示不同作品，并非同一产品的多个视角。金色外观不能确认金属牌号或涂层。图片不作为 WEIERYANG 酒店作品展示。',
+      disclosure: '景观研究：从抵达方向观察枝杈、冠环与饰面。',
       images: [
         { alt: '铺装与在建建筑旁的金色外观树形雕塑', caption: '树形参考：完整展示分枝轮廓及入口空间环境。' },
         { alt: '金色外观和红色表面的两件不同伞冠形景观参考', caption: '两件不同的伞冠参考，用于比较空间节奏与饰面方向。' },
@@ -335,7 +335,7 @@ const translations = {
     'bird-landmark-sculpture': {
       title: '飞鸟造型不锈钢地标雕塑', category: '公共场地 / 地标',
       intro: '地标需要形态，也需要可信的交付计划。我们的中东施工记录为讨论定制飞鸟雕塑、分段组装和现场安装协调提供实际起点。',
-      disclosure: '来自中东公共场地、已核实的施工阶段照片，记录组装与安装工作，不代表已完成酒店或美国项目。新设计与交付范围需要单独评估。',
+      disclosure: '中东施工现场：飞鸟雕塑的组装与吊装。',
       images: [
         { alt: '中东公共场地正在安装的飞鸟造型不锈钢地标', caption: '已核实的中东施工记录：现场安装进行中。' },
         { alt: '不锈钢飞鸟地标施工中的分段结构组装', caption: '分段结构组装的施工阶段记录，不是竣工照片。' },
@@ -343,7 +343,7 @@ const translations = {
       ],
       specification: [['设计方向', '原创飞鸟地标，按场地发展几何形态与结构。'], ['材料与饰面', '不锈钢；按新项目确认牌号、饰面和暴露条件。'], ['尺寸', '按场地确定；锁定范围前需图纸、底座区域与吊装通道。']],
       review: ['主要视线、预期尺度与公共空间关系。', '结构设计协调、基础与当地审批。', '运输分段、吊装方案、现场通道及安装责任。'],
-      faq: [['这些照片能核实什么？', '它们核实中东公共场地记录中的施工阶段，包括结构组装与安装；不能证明已完成美国酒店项目、固定产品规格或新项目价格。'], ['可以提供哪些交付支持？', 'WEIERYANG 可协调雕塑设计、结构深化、制作、出口包装和海外安装指导。场地施工、当地工程审核、吊装和安装方责任需在项目方案中界定。']],
+      faq: [['大型雕塑如何在现场拼装？', '飞鸟构件由吊车就位，现场人员对齐接头。与制作和安装团队核对分段编号、吊装顺序和接头周围的空间。'], ['可以提供哪些交付支持？', 'WEIERYANG 可协调雕塑设计、结构深化、制作、出口包装和海外安装指导。场地施工、当地工程审核、吊装和安装方责任需在项目方案中界定。']],
       relatedLabels: ['中东施工记录', '项目证据', '大型户外雕塑成本因素'],
     },
   },

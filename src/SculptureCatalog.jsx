@@ -54,7 +54,7 @@ export function SculptureDetail({ slug, language = "en", renderInquiry }) {
   const identity = studioIdentity[language] || studioIdentity.en;
   return <>
     <section className="collection-detail-hero section-shell">
-      <div className="collection-detail-copy"><a className="collection-back" href="/sculptures/">← {ui.back}</a>{application && <a className="collection-back" href={application.path}>{applicationText.nav} / {application.name}</a>}<p className="hero-eyebrow">{product.category}</p><h1>{product.title}</h1><p className="collection-studio-intro">{identity.body}</p><p className="collection-intro">{product.intro}</p>
+      <div className="collection-detail-copy"><a className="collection-back" href="/sculptures/">← {ui.back}</a>{application && <a className="collection-back" href={application.path}>{applicationText.nav} / {application.name}</a>}<p className="hero-eyebrow">{product.category}</p><h1>{product.title}</h1><p className="collection-intro">{product.intro}</p>
         <span className="collection-evidence-tag">{product.evidenceType === "construction" ? ui.constructionLabel : ui.referenceLabel}</span>
         <p className="collection-disclosure">{product.disclosure}</p><a className="hero-cta" href="#product-inquiry">{ui.request}<ArrowRight size={20} aria-hidden="true" /></a>
       </div>

@@ -23,7 +23,7 @@ export function FabricationEvidence({ language = "en" }) {
     <p className="fabrication-evidence-boundary">{copy.boundary}</p>
     <div className="fabrication-evidence-download">
       <div><h3>{copy.downloadTitle}</h3><p>{copy.downloadBody}</p><p className="fabrication-evidence-handoff">{copy.handoff}</p></div>
-      <div><a className="fabrication-evidence-download-link" href={fabricationPhotoRequest.href} download={fabricationPhotoRequest.fileName} hrefLang="en" type="text/plain">{copy.downloadLabel}<span aria-hidden="true"> ↓</span></a><p className="fabrication-evidence-download-note">{copy.downloadNote}</p></div>
+      <div><a className="fabrication-evidence-download-link" href={fabricationPhotoRequest.href} download={fabricationPhotoRequest.fileName} hrefLang="en" type="application/pdf">{copy.downloadLabel}<span aria-hidden="true"> ↓</span></a><p className="fabrication-evidence-download-note">{copy.downloadNote}</p></div>
     </div>
     <nav className="fabrication-evidence-related" aria-label={copy.relatedLabel}>{copy.related.map(link => <a href={link.href} key={link.href}>{link.label}<span aria-hidden="true"> ↗</span></a>)}</nav>
   </section>;

@@ -2,9 +2,8 @@ SCULPTURE RFQ / QUOTATION SCOPE WORKSHEET
 WEIERYANG | https://weieryangart.com/
 Version: 2026-10-16
 
-Use the same brief when comparing suppliers. Fill what you know; mark
-unknown items "to confirm". This worksheet is a request for review,
-not an approved specification, quotation or delivery commitment.
+Give each supplier the same drawing revision and delivery point.
+Fill in the details you know and mark the rest for discussion.
 
 A. PROJECT INPUTS
 Project name or internal reference: ______________________________
@@ -29,7 +28,7 @@ B. SUPPLIER SCOPE COMPARISON
 Supplier / quote reference / revision: __________________________
 Quote currency / validity / proposed schedule: __________________
 For EACH line record: included, excluded or to confirm; responsible
-party; assumptions or limits. Do not leave an omission as consent.
+party; assumptions or limits. Record a named decision for each open item.
 
 Design development, drawings and review rounds: _________________
 Material, fabrication and finish/sample approvals: ______________
@@ -47,10 +46,5 @@ Items excluded from the price: _________________________________
 Unresolved questions, responsible person and next review: _______
 
 C. SHARE THE BRIEF
-Edit this TXT file locally. Paste relevant details into the project
-message at https://weieryangart.com/commission/ (up to 5,000
-characters), or export a longer completed sheet as a PDF to attach.
-The commission form accepts PDF, JPG/JPEG, PNG, WebP and DWG;
-it does not accept TXT attachments. Keep contact details in the
-form's contact fields. Downloading this file does not send an inquiry.
-Final scope, price, responsibilities and dates need written agreement.
+Paste your project details at https://weieryangart.com/commission/ or fill out
+https://weieryangart.com/downloads/sculpture-rfq-scope-template.pdf and attach it there.

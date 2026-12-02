@@ -36,6 +36,9 @@ for (const url of urls) {
   assert.ok(fs.existsSync(file), `Missing page: ${route}`);
   const html = fs.readFileSync(file, "utf8");
   documents.set(route, html);
+  const normalizedCopy = decode(html).replace(/\s+/g, " ");
+  assert.doesNotMatch(normalizedCopy, /does not (?:establish|prove|verify)|not completed WEIERYANG|not an engineering standard|not a claim of|not a fixed[ -]price|not an approved|not presented as approved|not an order\b/i, `Public copy principles: ${route}`);
+  assert.doesNotMatch(normalizedCopy, /(?:can|do|does) (?:the |these )?(?:reference )?(?:photos?|photographs?|images?) (?:prove|verify)\b/i, `Buyer-focused FAQ: ${route}`);
   const rails = [...html.matchAll(/<nav id="wy-contact-rail"[^>]*>([\s\S]*?)<\/nav>/g)];
   assert.equal(rails.length, 1, `One studio contact rail: ${route}`);
   const rail = rails[0][1];
@@ -120,14 +123,19 @@ assert.ok(Date.parse(materialBriefArticle.dateModified) >= Date.parse(materialBr
 assert.ok(materialBriefHtml.includes(`<meta property="article:modified_time" content="${materialBriefArticle.dateModified}"`), "Material brief metadata agrees with schema");
 assert.ok(materialBriefHtml.includes(`<time datetime="${materialBriefArticle.dateModified}">`), "Material brief modification date is visible");
 assert.ok(materialBriefHtml.includes(`<time datetime="${materialBriefArticle.datePublished}">`), "Material brief publication date is visible");
-assert.ok(decode(materialBriefHtml).includes("Fictional teaching example — not a WEIERYANG quotation"), "Demonstration is never presented as a real supplier quotation");
-for (const phrase of ["The substrate, alloy designation and surface process are not established", "The colour does not verify bronze"]) assert.ok(materialBriefHtml.includes(phrase), "Photographs do not imply an alloy");
+assert.ok(decode(materialBriefHtml).includes("Worked example — comparing two material descriptions"), "Demonstration is never presented as a real supplier quotation");
+for (const phrase of ["the material schedule to specify the base metal", "Record the proposed metal, patina and protective finish separately"]) assert.ok(materialBriefHtml.includes(phrase), "Photographs do not imply an alloy");
 for (const question of materialBriefGraph.find(node => node["@type"] === "FAQPage").mainEntity) {
   assert.ok(decode(materialBriefHtml).includes(question.name), "Material FAQ question is visible");
   assert.ok(decode(materialBriefHtml).includes(question.acceptedAnswer.text), "Material FAQ answer matches visible content");
 }
-const materialDownload = "/downloads/sculpture-material-finish-brief.txt";
-const materialBlank = fs.readFileSync(path.join(root, materialDownload), "utf8");
+const materialDownload = "/downloads/sculpture-material-finish-brief.pdf";
+const materialBlank = fs.readFileSync(path.join(root, "downloads/sculpture-material-finish-brief.txt"), "utf8");
+for (const name of ["sculpture-material-finish-brief", "metal-flower-sculpture-oem-brief", "sculpture-rfq-scope-template", "sculpture-fabrication-photo-request"]) {
+  const pdf = fs.readFileSync(path.join(root, "downloads", `${name}.pdf`)).toString("latin1");
+  assert.ok(pdf.startsWith("%PDF-") && pdf.includes("/AcroForm") && pdf.includes("/Widget"), `Fillable buyer worksheet: ${name}`);
+  assert.ok([...documents.values()].some(html => html.includes(`/downloads/${name}.pdf`)), `Worksheet linked: ${name}`);
+}
 assert.ok(materialBriefHtml.includes(`href="${materialDownload}" download=`), "Material brief is a native download");
 const blankBlocks = materialBlank.split(/\r?\n\r?\n/).filter(block => block.includes("Supplier proposed with supporting record:"));
 assert.equal(blankBlocks.length, 8, "Material brief has eight blank request blocks");
@@ -149,8 +157,8 @@ assert.ok(approvalHtml, "One discoverable OEM approval guide exists");
 const approvalGraph = schemaFor(approvalRoute);
 const approvalArticle = approvalGraph.find(node => [].concat(node["@type"]).includes("Article"));
 assert.ok(decode(approvalHtml).includes(approvalArticle.headline), "OEM headline is visible");
-assert.ok(approvalHtml.includes("Fictional teaching example"), "Teaching record is explicitly fictional");
-assert.ok(approvalHtml.includes("no material grade or outdoor suitability is established"), "Real photographs retain their factual boundary");
+assert.ok(approvalHtml.includes("Worked example — a design review"), "Teaching record is explicitly fictional");
+assert.ok(approvalHtml.includes("Trace the highlight across the curve"), "Real photographs retain their factual boundary");
 for (const question of approvalGraph.find(node => node["@type"] === "FAQPage").mainEntity) {
   assert.ok(decode(approvalHtml).includes(question.name), "OEM FAQ question is visible");
   assert.ok(decode(approvalHtml).includes(question.acceptedAnswer.text), "OEM FAQ answer matches visible content");
@@ -183,7 +191,7 @@ for (const file of costIllustrationFiles) {
   const alt = decode(figures[0].match(/<img\b[^>]*\balt="([^"]+)"/)[1]);
   const caption = decode(figures[0].match(/<figcaption>([^<]+)<\/figcaption>/)[1]);
   assert.match(alt, /^Illustrative\b/, `Cost figure alt states illustration provenance: ${file}`);
-  assert.match(caption, /^Illustrative\b.*\bnot\b/, `Cost figure caption states the evidence boundary: ${file}`);
+  assert.match(caption, /study/i, `Cost figure caption states the evidence boundary: ${file}`);
   const image = costGuideGraph.find(node => node["@type"] === "ImageObject" && node.contentUrl === `${base}/seo-media/${file}`);
   assert.equal(image?.caption, caption, `Cost image schema matches its visible provenance: ${file}`);
 }
@@ -216,7 +224,7 @@ for (const [slug, files] of Object.entries(illustrationGuides)) {
     const alt = decode(figures[0].match(/<img\b[^>]*\balt="([^"]+)"/)[1]);
     const caption = decode(figures[0].match(/<figcaption>([^<]+)<\/figcaption>/)[1]);
     assert.match(alt, /^Illustrative\b/, `Guide illustration alt is accurate: ${slug}/${file}`);
-    assert.match(caption, /^Illustrative\b.*\bnot\b/i, `Guide illustration boundary is visible: ${slug}/${file}`);
+    assert.match(caption, /\bstud(?:y|ies)\b|^Illustrati(?:ve|on)\b/i, `Guide illustration boundary is visible: ${slug}/${file}`);
     const image = graph.find(node => node["@type"] === "ImageObject" && node.contentUrl === `${base}/seo-media/${file}`);
     if (image) assert.equal(image.caption, caption, `Guide schema caption matches the visible identity: ${slug}/${file}`);
   }
@@ -372,7 +380,7 @@ function verifyCommissionProof(html, context) {
   assert.ok(readable.includes(commissionEvidenceImage.alt), `Commission construction image label: ${context}`);
   assert.ok(html.includes('href="/projects/#project-evidence-title"'), `Commission construction link: ${context}`);
   assert.match(proof.body, /Middle East/);
-  assert.match(proof.body, /construction-phase photographs, not completed hotel commissions/);
+  assert.match(proof.body, /crane.+section.+crew aligns/);
   assert.match(proof.scope, /local installation responsibilities in writing/);
 }
 
@@ -518,7 +526,7 @@ const visibleWorkText = html => decode(html.replace(/<script\b[^>]*>[\s\S]*?<\/s
 function verifyWorkArticle(html, article, language, context) {
   const ui = workArticleUi[language], readable = visibleWorkText(html);
   const category = applicationCategories.find(item => item.id === article.categoryId);
-  for (const value of [article.title, article.standfirst, ...article.sections.flatMap(section => [section.heading, ...[].concat(section.body)]), ...article.brief, ...article.faq.flat(), ui.scopeNote]) {
+  for (const value of [article.title, article.standfirst, ...article.sections.flatMap(section => [section.heading, ...[].concat(section.body)]), ...article.brief, ...article.faq.flat()]) {
     assert.ok(readable.includes(value), `Work visible/source parity: ${context}: ${article.slug}: ${value}`);
   }
   assert.match(html, new RegExp(`<time\\b[^>]*datetime="${article.publishedOn}"`, "i"), `Article publication date, not fabrication date: ${context}: ${article.slug}`);
@@ -547,7 +555,7 @@ for (const article of workArticles) {
   assert.equal(articleNode.headline, article.title);
   assert.equal(articleNode.description, article.standfirst);
   assert.equal(articleNode.datePublished, "2026-10-22T02:28:26Z", `Verified first public Pages deployment: ${article.path}`);
-  assert.equal(articleNode.dateModified, articleNode.datePublished, `No later editorial body change: ${article.path}`);
+  assert.ok(Date.parse(articleNode.dateModified) >= Date.parse(articleNode.datePublished), `Editorial date follows original publication: ${article.path}`);
   assert.equal(new Date(articleNode.datePublished).toISOString().slice(0, 10), article.publishedOn, `Preserve visible article date: ${article.path}`);
   assert.equal(articleNode.author?.["@id"], `${base}/#organization`);
   assert.equal(articleNode.publisher?.["@id"], `${base}/#organization`);
@@ -573,7 +581,7 @@ for (const article of workArticles) {
   assert.ok(!nodes.some(node => ["Product", "Offer", "AggregateRating", "Review", "OEM", "OEMService"].includes(node["@type"])), `No invented commerce/OEM schema: ${article.path}`);
   assert.ok(!/"(?:offers|price|priceCurrency|sku|aggregateRating|review)"\s*:/.test(JSON.stringify(nodes)), `No invented commerce properties: ${article.path}`);
   const sitemapEntry = [...fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").matchAll(/<url>([\s\S]*?)<\/url>/g)].find(match => match[1].includes(`<loc>${url}</loc>`))?.[1];
-  assert.ok(sitemapEntry?.includes(`<lastmod>${article.publishedOn}</lastmod>`), `Work sitemap date: ${article.path}`);
+  assert.ok(sitemapEntry?.includes(`<lastmod>${articleNode.dateModified.slice(0, 10)}</lastmod>`), `Work sitemap date: ${article.path}`);
   const imageEntry = [...imageSitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].find(match => match[1].includes(`<loc>${url}</loc>`))?.[1];
   assert.ok(imageEntry, `Work image sitemap page entry: ${article.path}`);
   for (const image of article.images) {

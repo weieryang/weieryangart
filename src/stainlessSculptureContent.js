@@ -59,11 +59,11 @@ const content = {
     "faq": [
       [
         "What should an outdoor stainless steel sculpture specification state?",
-        "Start with the actual site: salt, water, irrigation, public touch, drainage and cleaning access. State the proposed grade, finish, weld treatment, structure and base interfaces, maintenance assumptions and any material documentation required. Options such as 304 and 316L need project-specific review; a grade name alone is not an outdoor performance guarantee."
+        "Start with the actual site: salt, water, irrigation, public touch, drainage and cleaning access. State the proposed grade, finish, weld treatment, structure and base interfaces, maintenance assumptions and any material documentation required. Review 304 and 316L against salt exposure, drainage and access for washing."
       ],
       [
         "How should mirror-polished or brushed finish samples be approved?",
-        "Agree a sample reference and inspect it under relevant lighting and viewing conditions. Record brushing direction or the intended mirror appearance, visible weld transitions and expectations for repaired areas. Identify who approves the sample and keep that approval with the project record. A finish photograph does not establish the alloy grade."
+        "Agree a sample reference and inspect it under relevant lighting and viewing conditions. Record brushing direction or the intended mirror appearance, visible weld transitions and expectations for repaired areas. Identify who approves the sample and keep that approval with the project record. Ask for the alloy designation in the quote and use a finish sample to agree the appearance."
       ],
       [
         "What affects a custom stainless steel sculpture quotation?",
@@ -71,11 +71,11 @@ const content = {
       ],
       [
         "How do client CAD drawings define design, fabrication and installation responsibilities?",
-        "Identify the CAD revision, dimensions, intended use and any unresolved details. For OEM fabrication, agree which design-development or production drawings are needed, who approves them and what changes require permission. List fabrication, export packing and overseas installation guidance separately from local engineering, foundation work, lifting and on-site assembly. Receiving CAD files does not by itself confirm that all those services are included."
+        "Identify the CAD revision, dimensions, intended use and any unresolved details. For OEM fabrication, agree which design-development or production drawings are needed, who approves them and what changes require permission. List fabrication, export packing and overseas installation guidance separately from local engineering, foundation work, lifting and on-site assembly. Agree who will develop the model, drawings and installation details in the scope."
       ],
       [
-        "How should I compare fabrication records with the evidence required for my project?",
-        "Use relevant records to discuss form, assembly, surface control and delivery planning, then agree the evidence needed for your own commission: drawings, samples, material documentation where required, progress records and pre-packing checks. Our Middle East record documents construction-phase work. It does not establish the grade, dimensions, inspection certification or completed handover of a different project."
+        "Which production records should we request for a custom stainless steel sculpture?",
+        "Match the records to the design. For a reflective shell, request sample and seam views. For a segmented piece, add trial-fit images and joint references. Specify any material certificates separately for the components being supplied."
       ]
     ]
   },

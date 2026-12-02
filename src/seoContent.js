@@ -1,5 +1,4 @@
 import { hospitalityService } from "./hospitalityContent.js";
-import { studioIdentity } from "./commissionProof.js";
 import { getStainlessSculptureContent } from "./stainlessSculptureContent.js";
 import { getStoneSculptureContent } from "./stoneSculptureContent.js";
 
@@ -82,7 +81,7 @@ export const routeSeoContent = {
     related: [["Review actual sculpture fabrication records", "/process/#workshop-records"], ["Plan a collectible sculpture edition", "/insights/limited-edition-sculpture-fabrication/"], ["Compare sculpture quotation scope", "/insights/outdoor-sculpture-quotation-scope-checklist/"], ["Prepare a hotel arrival sculpture brief", "/insights/hotel-arrival-sculpture-site-brief/"], ["Send your custom sculpture brief", "/commission/"]],
     faq: [
       ["Can WEIERYANG fabricate a sculpture from my drawings or CAD files?", "Yes. We can review client drawings, CAD, sketches or a model direction for custom fabrication. Identify the dimensions, finish, site and destination, then agree any design development, structural work and approval stages required before production."],
-      ["Can I start with an inspiration image and no final dimensions?", "Yes. Describe the intended use and send the available site photographs or plans. Give an approximate size, or say that dimensions are undecided, so the first review can identify the design and site information needed for a reliable quotation."],
+      ["Can we start with a sketch and an approximate size?", "Yes. Send a sketch or a site photo and tell us where people will see the piece. We can help you set the scale, explore finishes and identify the next drawing to prepare."],
       ["What changes the scope of a custom sculpture quotation?", "Scale, material and finish, internal structure, segmentation, base interfaces, samples, packing, destination and installation support all affect the scope. Compare these items and the exclusions before comparing the total price."],
       ["Can I commission an original design rather than supply finished drawings?", "Yes. WEIERYANG can develop an original sculpture direction with the client or project designer. Agree the design-development deliverables and approval stages separately from fabrication, shipping and on-site services."],
     ],
@@ -90,11 +89,11 @@ export const routeSeoContent = {
   projects: {
     eyebrow: "Construction records and design references",
     title: "Verified sculpture construction and clearly labeled reference studies",
-    intro: "Review the verified flying-bird landmark construction record from a Middle East public site, alongside a separate commercial-atrium design reference for hotel project teams. The reference study is not a WEIERYANG hotel commission, and neither route is presented as a U.S. hotel installation.",
+    intro: "Review the verified flying-bird landmark construction record from a Middle East public site, alongside a separate commercial-atrium design reference for hotel project teams.",
     groups: [
       ["Hotel interior case", ["Atrium scale and guest sightlines", "Mirror stainless steel finish and lighting", "Base, access, installation and handover interfaces"]],
       ["Landmark construction", ["Segmented wing structure", "Repeated stainless steel members", "Crane-assisted lifting and site alignment"]],
-      ["Evidence boundary", ["Commercial-atrium reference is not claimed as a WEIERYANG commission", "Landmark images are verified construction-phase records", "Undisclosed client, city and dimensions are not inferred"]],
+      ["Evidence boundary", ["Atrium study of scale and reflection", "Landmark images are verified construction-phase records", "Crate and assembly identification"]],
     ],
     related: [["Large hotel atrium planning guide", "/insights/large-hotel-atrium-sculpture-planning-guide/"], ["Hotel lobby engineering case", "/projects/hotel-lobby-sculpture-engineering-case/"], ["Read the landmark construction guide", "/insights/middle-east-stainless-steel-landmark-sculpture/"], ["Private brief", "/commission/"]],
     faq: sharedFaq,
@@ -102,7 +101,7 @@ export const routeSeoContent = {
   process: {
     eyebrow: "Sculpture process",
     title: "Sculpture fabrication process",
-    intro: `${studioIdentity.en.body} The process connects the approved design to fabrication, export packing and overseas installation guidance. Our fabrication-stage photographs and Middle East construction record show different parts of that work; the checks and deliverables for your commission are agreed before production.`,
+    intro: "We start with a drawing or site photo, develop the form and connections, then review the finish, trial fit and packing. Follow the decisions from the first model to site assembly.",
     groups: [
       ["Review the brief and approvals", ["Read client drawings, scale, site photographs and destination requirements", "Resolve the material, finish, structure, base and installation access", "Agree review drawings, samples, approval stages and project responsibilities"]],
       ["Fabricate and review", ["Translate the approved design into the agreed fabrication and assembly route", "Set project-specific finish, fit-up and dimensional checks", "Agree which progress photographs, inspection records or trial assembly checks will be supplied"]],
@@ -111,7 +110,7 @@ export const routeSeoContent = {
     related: [["Review the Middle East construction record", "/insights/middle-east-stainless-steel-landmark-sculpture/"], ["Plan sculpture export packing", "/insights/large-sculpture-export-packing-checklist/"], ["Clarify quotation inclusions and exclusions", "/insights/outdoor-sculpture-quotation-scope-checklist/"], ["Discuss your fabrication scope", "/commission/?route=process"]],
     faq: [
       ["What should be approved before sculpture fabrication starts?", "Agree the design and dimensions, material and finish, structure and base interfaces, any samples, approval stages and delivery responsibilities. The review drawings and checks should reflect the actual site and the scope accepted for your commission."],
-      ["What do the WEIERYANG fabrication photographs demonstrate?", "The fabrication records show work on reflective sculptural surfaces, hand-form assembly and painted portrait details. They document fabrication-stage work; material grades, dimensions, inspection results and the delivery scope for a new commission must be confirmed separately."],
+      ["Which workshop views should we request before crating?", "Ask for an overall view with scale, close-ups of visible seams or colour transitions, and a view of each connection that will be assembled on site. Match each view to the current drawing revision."],
       ["Which production records will I receive?", "Agree the required progress photographs, surface samples, dimensional checks, inspection records and any trial assembly before production. The published gallery is evidence of fabrication work, rather than a promise that every project includes the same documentation or tests."],
       ["Does export packing include freight and installation at my site?", "These are separate scope items. WEIERYANG can support export packing and overseas installation guidance; confirm freight, destination handling, lifting, local engineering and the on-site team's responsibilities in the quotation and contract."],
     ],
@@ -131,7 +130,7 @@ export const routeSeoContent = {
   faq: {
     eyebrow: "Before commissioning",
     title: "Custom sculpture FAQ",
-    intro: `${studioIdentity.en.body} These answers explain who we work with, how to prepare an inquiry and which design, export and installation responsibilities need to be agreed for an overseas commission.`,
+    intro: "Have a sketch, an opening date or a question about an outdoor finish? Explore how to start a commission, compare materials and plan delivery with our studio.",
     groups: [
       ["Identify your project", ["Tell us your role, intended use and destination", "Send available drawings or describe the original design you need", "Share approximate scale, material direction and the desired schedule"]],
       ["Review capability and evidence", ["Look at the actual fabrication-stage records", "Use the Middle East record to review construction-stage assembly and lifting", "Agree the drawings, samples and production checks needed for your own project"]],
@@ -143,7 +142,7 @@ export const routeSeoContent = {
       ["Do you work with private owners as well as professional project teams?", "Yes. We work with designers, contractors, suppliers, developer procurement teams and private owners. Describe your role and project use so the review can address the decisions and information relevant to you."],
       ["How should I share confidential project drawings?", "Start with the project outline and explain any confidentiality requirements. Drawings can be reviewed privately, and an NDA can be discussed before detailed technical review. Agree the review arrangement before sharing restricted files."],
       ["What if I do not know the final material or size?", "State what is known, what is undecided and the site conditions. Photographs or plans, intended use, approximate scale, exposure and destination help identify the next decisions; final material and dimensions are confirmed through project review."],
-      ["Is there a standard price or lead time for a custom sculpture?", "Price and programme depend on the approved design, scale, materials, fabrication complexity, reviews and delivery route. Send the project brief and required date for a scope review; a published reference image is not a fixed-price or ready-to-ship product."],
+      ["Is there a standard price or lead time for a custom sculpture?", "Price and programme depend on the approved design, scale, materials, fabrication complexity, reviews and delivery route. Send a sketch, a site photo or the opening date. We can help define the size, finish and delivery scope before preparing a price."],
       ["Who handles the overseas installation responsibilities?", "WEIERYANG can provide overseas installation guidance. Confirm who supplies local engineering approvals, foundations, lifting equipment and the installation crew, together with any agreed on-site services, before ordering."],
     ],
   },

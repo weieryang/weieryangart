@@ -50,7 +50,7 @@ export function sculptureFallback(page, esc) {
   const category = applicationCategories.find(item => item.id === product.applicationId);
   return `<main class="seo-fallback" data-seo-fallback="true">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${esc(sculptureCatalog.path)}">Applications</a> / <a href="${category.path}">${esc(category.name)}</a> / <span>${esc(product.title)}</span></nav>
-    <p>${esc(product.category)}</p><h1>${esc(product.title)}</h1><p>${esc(identity.body)}</p><p>${esc(product.intro)}</p>
+    <p>${esc(product.category)}</p><h1>${esc(product.title)}</h1><p>${esc(product.intro)}</p>
     <p>${esc(product.disclosure)}</p>
     <div class="seo-catalog-gallery">${product.images.map((image, index) => imageMarkup(image, esc, index === 0)).join("")}</div>
     <section><h2>Project specification</h2><dl>${product.specification.map(([label, value]) => `<dt>${esc(label)}</dt><dd>${esc(value)}</dd>`).join("")}</dl></section>
@@ -61,7 +61,7 @@ export function sculptureFallback(page, esc) {
       <p><a href="/projects/#project-evidence-title">${esc(identity.evidenceAction)}</a></p><p><a href="/custom-sculpture/">${esc(identity.processAction)}</a></p>
     </section>
     <section><h2>Questions before commissioning</h2>${product.faq.map(([question, answer]) => `<article><h3>${esc(question)}</h3><p>${esc(answer)}</p></article>`).join("")}</section>
-    <section><h2>Discuss this direction for your project</h2><p>${esc(identity.body)}</p><p>${esc(identity.delivery)}</p><p><a href="/commission/?route=${esc(encodeURIComponent(product.inquiryId))}">Request a project assessment</a></p></section>
+    <section><h2>Discuss this direction for your project</h2><p>${esc(identity.delivery)}</p><p><a href="/commission/?route=${esc(encodeURIComponent(product.inquiryId))}">Request a project assessment</a></p></section>
     <nav aria-label="Related sculpture guides"><h2>Continue the project review</h2>${product.related.map(([label, href]) => `<p><a href="${esc(href)}">${esc(label)}</a></p>`).join("")}</nav>
   </main>`;
 }

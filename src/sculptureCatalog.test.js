@@ -117,10 +117,10 @@ test("studio identity and construction boundaries are complete in six languages"
   for (const language of languages) {
     assert.deepEqual(Object.keys(studioIdentity[language]).sort(), identityKeys);
     assert.ok(Object.values(studioIdentity[language]).every(text));
-    assert.ok(catalogUi[language].indexIntro.includes(studioIdentity[language].body));
+    assert.ok(text(catalogUi[language].indexIntro) && !catalogUi[language].indexIntro.includes(studioIdentity[language].body));
     assert.ok(catalogUi[language].scopeBody.includes(studioIdentity[language].capability));
     assert.ok(catalogUi[language].scopeBody.includes(studioIdentity[language].delivery));
-    assert.ok(commissionProof[language].body.includes(studioIdentity[language].body));
+    assert.equal(commissionProof[language].body, studioIdentity[language].evidenceBody);
     assert.equal(commissionProof[language].scope, studioIdentity[language].delivery);
   }
   assert.match(studioIdentity.en.body, /studio and manufacturer based in China/);
@@ -128,7 +128,7 @@ test("studio identity and construction boundaries are complete in six languages"
   for (const role of ["designers", "contractors", "suppliers", "developer procurement teams", "private owners"]) {
     assert.ok(studioIdentity.en.body.includes(role));
   }
-  assert.match(studioIdentity.en.evidenceBody, /construction-phase photographs, not completed hotel commissions or workshop inspection records/);
+  assert.match(studioIdentity.en.evidenceBody, /public site in the Middle East.+crane.+section/);
   assert.match(studioIdentity.en.delivery, /shipping, on-site services and local installation responsibilities in writing/);
   assert.equal(commissionEvidenceImage.file, "middle-east-stainless-steel-landmark-installation.webp");
 });
@@ -137,11 +137,11 @@ test("static catalog copy uses the same identity and evidence as the visible sit
   const esc = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
   for (const page of sculptureSeoPages) {
     const html = sculptureFallback(page, esc);
-    assert.ok(html.includes(esc(studioIdentity.en.body)), page.slug);
+    assert.ok(html.includes(esc(page.intro)), page.slug);
     assert.ok(html.includes(esc(studioIdentity.en.capability)), page.slug);
     assert.ok(html.includes(esc(studioIdentity.en.delivery)), page.slug);
     if (page.catalogKind !== "detail") continue;
-    assert.equal(html.match(/<h1>[^<]+<\/h1><p>([^<]+)<\/p>/)?.[1], esc(studioIdentity.en.body));
+    assert.equal(html.match(/<h1>[^<]+<\/h1><p>([^<]+)<\/p>/)?.[1], esc(page.intro));
     assert.ok(html.includes(esc(studioIdentity.en.evidenceBody)));
     assert.ok(html.includes('href="/projects/#project-evidence-title"'));
     assert.ok(html.includes('href="/custom-sculpture/"'));
@@ -158,7 +158,7 @@ test("all localized detail views expose identity and real evidence before the in
       for (const product of sculptureProducts) {
         const html = renderToStaticMarkup(React.createElement(SculptureDetail, { slug: product.slug, language, renderInquiry: () => React.createElement("form", { "data-inquiry-stub": "true" }) }));
         const decoded = readable(html);
-        assert.ok(decoded.includes(studioIdentity[language].body), `${language}: ${product.slug}`);
+        assert.ok(decoded.includes(localizeSculpture(product, language).intro), `${language}: ${product.slug}`);
         assert.ok(decoded.includes(studioIdentity[language].capability));
         assert.ok(decoded.includes(studioIdentity[language].evidenceBody));
         assert.ok(decoded.includes(studioIdentity[language].delivery));

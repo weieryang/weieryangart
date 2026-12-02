@@ -48,7 +48,7 @@ import { routeSeoContent } from "./seoContent.js";
 import { getStainlessSculptureContent } from "./stainlessSculptureContent.js";
 import { getStoneSculptureContent } from "./stoneSculptureContent.js";
 import { hospitalityEntry, hospitalityPlanning, hospitalitySections, privacyCopy } from "./hospitalityContent.js";
-import { commissionEvidenceImage, commissionProof, studioIdentity } from "./commissionProof.js";
+import { commissionEvidenceImage, commissionProof } from "./commissionProof.js";
 import { productInquiryContext, productInquiryDraftKey, productInquiryDraft, productInquiryForm, inquiryEventContext } from "./productInquiry.js";
 import { productInquiryCopy } from "./productInquiryCopy.js";
 import { customerRoleIds, fullFormVariant, inquiryIntakeCopy, projectFormJumpCopy } from "./inquiryIntake.js";
@@ -1109,7 +1109,7 @@ function CommissionForm({ text, language, mode = "full", product }) {
 
   return (
     <form ref={formRef} className={`commission-form${isProduct ? " product-inquiry-form" : ""}`} onSubmit={submit} noValidate aria-busy={status.type === "loading"}>
-      <div className="form-heading"><h2>{isProduct ? shortText.title : text.commission.formTitle}</h2><p>{isProduct ? shortText.body : hasInquiryEndpoint ? text.commission.formBody : emailText.body}</p>{isProduct ? <p>{shortText.selected}: <strong>{product?.title || context.title}</strong></p> : null}<p className="inquiry-studio-identity">{(studioIdentity[language] || studioIdentity.en).body}</p></div>
+      <div className="form-heading"><h2>{isProduct ? shortText.title : text.commission.formTitle}</h2><p>{isProduct ? shortText.body : hasInquiryEndpoint ? text.commission.formBody : emailText.body}</p>{isProduct ? <p>{shortText.selected}: <strong>{product?.title || context.title}</strong></p> : null}</div>
       {!isProduct ? <CommissionEvidence language={language} /> : null}
       <fieldset className="form-grid" id={isProduct ? undefined : "project-details"} disabled={status.type === "loading"}>
         <legend className="sr-only">{isProduct ? shortText.title : text.commission.formTitle}</legend>

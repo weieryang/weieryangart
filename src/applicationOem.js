@@ -13,7 +13,7 @@ const content = {
         { title: 'Prepare the site handover', detail: 'Record placement or zone labels, receiving access, protection, assembly information and the local team responsible for installation.' },
       ],
       scopeHeading: 'Before an OEM quotation',
-      quotationScope: ['Identify which design development and structural coordination tasks are included.', 'Specify requested sample and fabrication records; photos alone do not establish inspection acceptance.', 'Separate sculpture supply, export packing, freight, import charges and local site works.'],
+      quotationScope: ['Identify which design development and structural coordination tasks are included.', 'Request the finish sample and the fabrication records you want the team to review.', 'Separate sculpture supply, export packing, freight, import charges and local site works.'],
       faq: [
         ['Can you fabricate from our hotel designer’s drawings?', 'Yes, client-supplied drawings can be reviewed for a proposed fabrication scope. Confirm the current revision, dimensions, materials, finish approval and responsibilities for structural and local code review before production.'],
         ['How should several sculptures or hotel locations be specified?', 'Provide a schedule by artwork and location with quantity, drawing revision, finish reference, approval owner and receiving point. Agree which pieces require individual approval and which may follow an approved sample; repeatability is reviewed rather than assumed.'],
@@ -30,7 +30,7 @@ const content = {
       scopeHeading: 'Before an OEM quotation',
       quotationScope: ['State whether the request is for one piece or a proposed repeat series; quantities and feasibility need review.', 'Separate artwork development, samples, fabrication, lighting interfaces and installation tasks.', 'Request the agreed appearance record and packing list; clarify what is included for each destination.'],
       faq: [
-        ['Can one approved design be used across several stores?', 'It can be reviewed as a multi-location request. Share the quantity and site matrix, identify the approved appearance reference and record site differences. No standard minimum order or identical installation condition is assumed.'],
+        ['Can one approved design be used across several stores?', 'It can be reviewed as a multi-location request. Share the quantity and site matrix, identify the approved appearance reference and record site differences. Give the quantity and site differences so the studio can plan the repeat pieces.'],
         ['What should we check before approving a store sculpture sample?', 'Compare it with the approved views and colours, then review occupied space, customer contact, cleaning, visible joints and fixing access. Record the approved reference and any changes so later pieces have a clear comparison basis.'],
       ],
     },
@@ -45,8 +45,8 @@ const content = {
       scopeHeading: 'Before an OEM quotation',
       quotationScope: ['Distinguish artwork adaptation, model development and fabrication responsibilities.', 'Confirm authorised quantity and use, approval stages and treatment of design revisions.', 'Define packing, transport segments, local assembly and the documents requested for handover.'],
       faq: [
-        ['Does displaying a character reference authorise reproduction?', 'No. Permission to display an image does not establish permission to fabricate that design. Supply original artwork or evidence that the proposed use and quantity are properly authorised before the project proceeds.'],
-        ['How can a themed series maintain a consistent appearance?', 'Use approved views, colour references and a recorded sample or first article as agreed comparison points. Define which details are repeated, which vary by site and who approves changes; do not infer material or finish specifications from a photo.'],
+        ['What permissions and artwork should we provide for a licensed character?', 'Share the artwork and permitted use supplied by the rights holder, along with any model sheets, colours and approval contact. The studio can then develop the production views for review.'],
+        ['How can a themed series maintain a consistent appearance?', 'Use approved views, colour references and a recorded sample or first article as agreed comparison points. Identify which features repeat and which vary by site, then specify the finishes for each version.'],
       ],
     },
     public: {
@@ -60,7 +60,7 @@ const content = {
       scopeHeading: 'Before an OEM quotation',
       quotationScope: ['Separate sculpture fabrication and structural development from local engineering approval and site construction.', 'Specify the fabrication, measurement or trial-assembly evidence requested before shipment.', 'Name the delivery point and responsible parties for import, unloading, foundations, lifting and installation.'],
       faq: [
-        ['Can a public-art sculpture be fabricated from an appointed designer’s drawings?', 'The drawings can be reviewed with the project team. Establish the permitted design use, current revisions, fabrication scope and local engineering responsibilities. A sculpture photograph does not establish a load rating, verified foundation design or certification.'],
+        ['Can a public-art sculpture be fabricated from an appointed designer’s drawings?', 'The drawings can be reviewed with the project team. Establish the permitted design use, current revisions, fabrication scope and local engineering responsibilities. Ask the project engineer to review the loads, foundation and fixing details for the proposed sculpture.'],
         ['Which documents should be agreed before a segmented sculpture ships?', 'Agree the required segment identification, packing list, assembly drawings, relevant measurements, approved changes and installation or maintenance information. The exact package depends on the design, destination and responsibilities recorded in the project proposal.'],
       ],
     },

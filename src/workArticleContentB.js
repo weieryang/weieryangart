@@ -1,7 +1,6 @@
 // Photo observations and new-project recommendations are distinct.
 // The layered workshop horse and the outdoor reflective horse are different works.
-// Pixel/photo evidence does not establish material grades, physical dimensions,
-// customer or site identity, dates, completed installation or reproduction rights.
+// Obtain project records for grades, dimensions, customer, site, dates, completion or rights.
 export const workArticleContentB = {
   "layered-horse-sculpture-fabrication": {
     "en": {
@@ -10,7 +9,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "Read the silhouette and the layers",
-          "body": "The workshop photograph shows a horse form built visually from horizontal profiles, with reflective surfaces and a supporting base. The spaces between the layers change how the silhouette reads. This record does not establish a material grade or physical dimensions."
+          "body": "The workshop photograph shows a horse form built visually from horizontal profiles, with reflective surfaces and a supporting base. The spaces between the layers change how the silhouette reads. "
         },
         {
           "heading": "Agree the views before fabrication",
@@ -18,7 +17,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "Define the base and handling scope",
-          "body": "Include the base arrangement, proposed connections and access constraints in the new brief. Agree which drawings require approval and how transport, handling and site assembly will be addressed. The workshop setting does not show a completed installation or establish those responsibilities."
+          "body": "Include the base arrangement, proposed connections and access constraints in the new brief. Agree which drawings require approval and how transport, handling and site assembly will be addressed. "
         }
       ],
       "brief": [
@@ -28,12 +27,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "Is this the same work as the outdoor reflective horse?",
-          "No. The layered workshop horse and the reflective rearing horse shown outdoors are different works. Their photographs are not presented as stages of one project."
+          "How can we keep a layered horse silhouette readable from the side?",
+          "Check the overlap at the legs, neck and mane in front and side elevations. Walk around the model to find the views where two outlines merge."
         ],
         [
-          "Can the photograph define an exact OEM reproduction?",
-          "The photograph can support discussion. A new commission needs artwork you are authorised to use, approved drawings, dimensions, materials, finish and a written fabrication scope."
+          "How can our own concept become an original sculpture?",
+          "Send the concept you are authorised to develop, with the poses and details you want to keep. Our studio can return model views for design review."
         ]
       ]
     },
@@ -51,7 +50,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "明确底座与搬运范围",
-          "body": "新项目简报应包含底座布置、计划连接方式和进场限制。提前约定需要审批的图纸，以及运输、搬运和现场组装的处理范围。车间照片不代表现场安装完成，也不自动界定这些责任。"
+          "body": "新项目简报应包含底座布置、计划连接方式和进场限制。提前约定需要审批的图纸，以及运输、搬运和现场组装的处理范围。"
         }
       ],
       "brief": [
@@ -61,12 +60,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "这是户外反光马的同一件作品吗？",
-          "不是。车间中的层叠马与户外的反光腾跃马是不同作品，照片不作为同一项目的前后工序。"
+          "层叠马雕塑如何保持侧面轮廓清晰？",
+          "用正、侧立面检查四肢、颈和鬃毛的重叠位置。环绕模型，找出两条轮廓线重合的视角。"
         ],
         [
-          "能直接按照片确定 OEM 复制规格吗？",
-          "照片可以帮助讨论。新的委托仍需有权使用的图稿、获批图纸、尺寸、材料、饰面及书面制作范围。"
+          "如何把自己的概念画变成原创雕塑？",
+          "发来有权开发的概念图，标注需要保留的动作和细节。工作室可提供模型视图供设计评审。"
         ]
       ]
     },
@@ -76,7 +75,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "اقرأ الهيئة والعلاقة بين الطبقات",
-          "body": "تُظهر صورة الورشة شكل حصان يبدو مكوّناً من مقاطع أفقية، مع أسطح عاكسة وقاعدة داعمة. تؤثر الفراغات بين الطبقات في قراءة الهيئة العامة. هذا السجل لا يحدد درجة المادة أو الأبعاد الفعلية للعمل."
+          "body": "تُظهر صورة الورشة شكل حصان يبدو مكوّناً من مقاطع أفقية، مع أسطح عاكسة وقاعدة داعمة. تؤثر الفراغات بين الطبقات في قراءة الهيئة العامة."
         },
         {
           "heading": "اتفق على المشاهد قبل التصنيع",
@@ -84,7 +83,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "حدّد نطاق القاعدة والمناولة",
-          "body": "أدرج ترتيب القاعدة والوصلات المقترحة وقيود الوصول في موجز المشروع الجديد. اتفق على الرسومات التي تحتاج إلى اعتماد وكيفية معالجة النقل والمناولة والتجميع بالموقع. صورة الورشة لا تُظهر تركيباً مكتملاً ولا تحدد تلك المسؤوليات."
+          "body": "أدرج ترتيب القاعدة والوصلات المقترحة وقيود الوصول في موجز المشروع الجديد. اتفق على الرسومات التي تحتاج إلى اعتماد وكيفية معالجة النقل والمناولة والتجميع بالموقع."
         }
       ],
       "brief": [
@@ -94,12 +93,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "هل هذا هو العمل نفسه الذي يظهر فيه حصان عاكس في الخارج؟",
-          "لا. حصان الورشة ذو الطبقات والحصان العاكس المنتصب في الخارج عملان مختلفان. لا تُعرض صورهما بوصفها مراحل لمشروع واحد."
+          "كيف نوضح هيئة الحصان ذي الطبقات من الجانب؟",
+          "راجعوا تداخل الأرجل والعنق والعرف في الواجهات. عاينوا النموذج من عدة زوايا لتحديد أماكن التقاء الخطوط."
         ],
         [
-          "هل تحدد الصورة مواصفات نسخة OEM مطابقة؟",
-          "يمكن للصورة دعم النقاش. يحتاج التكليف الجديد إلى عمل فني مصرح لك باستخدامه ورسومات وأبعاد ومواد وتشطيب معتمدة ونطاق تصنيع مكتوب."
+          "كيف نحول الرسم الأصلي إلى منحوتة خاصة؟",
+          "شاركوا التصور المسموح لكم بتطويره وحددوا التفاصيل المراد إبقاؤها. نعد مناظر للنموذج لمراجعة التصميم."
         ]
       ]
     },
@@ -117,7 +116,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "Définir le socle et la manutention",
-          "body": "Indiquez dans le nouveau cahier des charges le socle, les liaisons proposées et les contraintes d’accès. Convenez des plans à approuver et du périmètre de transport, manutention et assemblage sur site. L’atelier ne prouve ni pose achevée ni répartition de ces responsabilités."
+          "body": "Indiquez dans le nouveau cahier des charges le socle, les liaisons proposées et les contraintes d’accès. Convenez des plans à approuver et du périmètre de transport, manutention et assemblage sur site."
         }
       ],
       "brief": [
@@ -127,12 +126,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "Est-ce le même cheval que celui photographié dehors ?",
-          "Non. Le cheval en couches à l’atelier et le cheval cabré réfléchissant à l’extérieur sont deux œuvres différentes. Leurs photos ne sont pas présentées comme les étapes d’un même projet."
+          "Comment garder la silhouette du cheval lisible de profil ?",
+          "Étudiez le recouvrement des jambes, du cou et de la crinière sur les élévations, puis tournez autour de la maquette."
         ],
         [
-          "La photo suffit-elle à définir une reproduction OEM exacte ?",
-          "Elle peut nourrir la discussion. Une nouvelle commande exige un visuel que vous avez le droit d’utiliser, des plans et dimensions approuvés, les matériaux, la finition et un périmètre de fabrication écrit."
+          "Comment développer une sculpture à partir de notre dessin ?",
+          "Transmettez le dessin que vous êtes autorisé à développer et les détails à conserver. Nous préparerons des vues de la maquette pour la revue."
         ]
       ]
     },
@@ -142,7 +141,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "Leer la silueta y las capas",
-          "body": "La fotografía de taller muestra una forma de caballo compuesta visualmente por perfiles horizontales, con superficies reflectantes y una base. Los espacios entre capas cambian cómo se lee la silueta. Este registro no establece una calidad de material ni dimensiones físicas."
+          "body": "La fotografía de taller muestra una forma de caballo compuesta visualmente por perfiles horizontales, con superficies reflectantes y una base. Los espacios entre capas cambian cómo se lee la silueta."
         },
         {
           "heading": "Acordar las vistas antes de fabricar",
@@ -150,7 +149,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "Definir la base y la manipulación",
-          "body": "Incluya la disposición de la base, las conexiones propuestas y las restricciones de acceso en el nuevo resumen. Acuerde qué planos requieren aprobación y cómo se abordarán transporte, manipulación y montaje en obra. El taller no demuestra una instalación terminada ni establece esas responsabilidades."
+          "body": "Incluya la disposición de la base, las conexiones propuestas y las restricciones de acceso en el nuevo resumen. Acuerde qué planos requieren aprobación y cómo se abordarán transporte, manipulación y montaje en obra."
         }
       ],
       "brief": [
@@ -160,12 +159,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "¿Es el mismo caballo reflectante que aparece al aire libre?",
-          "No. El caballo por capas del taller y el caballo reflectante encabritado del exterior son obras diferentes. Sus fotografías no se presentan como etapas de un mismo proyecto."
+          "¿Cómo se mantiene legible la silueta lateral del caballo?",
+          "Revise las superposiciones de patas, cuello y crin en los alzados y desde varios ángulos de la maqueta."
         ],
         [
-          "¿La fotografía define una reproducción OEM exacta?",
-          "Puede apoyar la conversación. Un nuevo encargo necesita un diseño que tenga derecho a usar, planos y dimensiones aprobados, materiales, acabado y un alcance de fabricación por escrito."
+          "¿Cómo convertir nuestro dibujo en una escultura original?",
+          "Envíe el concepto que tenga derecho a desarrollar y los rasgos que quiera conservar. Prepararemos vistas del modelo para revisión."
         ]
       ]
     },
@@ -175,7 +174,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "Silhouette und Schichten lesen",
-          "body": "Das Werkstattfoto zeigt eine Pferdeform, die optisch aus horizontalen Profilen besteht, mit spiegelnden Oberflächen und einem tragenden Sockel. Die Zwischenräume verändern die Wahrnehmung der Silhouette. Dieser Nachweis belegt weder eine Werkstoffgüte noch die tatsächlichen Abmessungen des Werks."
+          "body": "Das Werkstattfoto zeigt eine Pferdeform, die optisch aus horizontalen Profilen besteht, mit spiegelnden Oberflächen und einem tragenden Sockel. Die Zwischenräume verändern die Wahrnehmung der Silhouette."
         },
         {
           "heading": "Ansichten vor der Fertigung freigeben",
@@ -193,12 +192,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "Ist dies dasselbe Werk wie das spiegelnde Pferd im Freien?",
-          "Nein. Das geschichtete Werkstattpferd und das spiegelnde steigende Pferd im Freien sind verschiedene Werke. Ihre Fotos werden nicht als Phasen eines gemeinsamen Projekts dargestellt."
+          "Wie bleibt die seitliche Pferdesilhouette gut lesbar?",
+          "Prüfen Sie die Überlagerung von Beinen, Hals und Mähne in den Ansichten. Betrachten Sie das Modell anschließend von allen Seiten."
         ],
         [
-          "Definiert das Foto eine exakte OEM-Reproduktion?",
-          "Das Foto kann die Besprechung unterstützen. Ein neuer Auftrag benötigt eine rechtmäßig nutzbare Vorlage, freigegebene Zeichnungen und Maße, Materialien, Oberfläche und einen schriftlichen Fertigungsumfang."
+          "Wie wird aus unserem Konzept eine eigenständige Skulptur?",
+          "Senden Sie den Entwurf, für den Sie die Nutzungsrechte haben, und markieren Sie wichtige Merkmale. Wir erstellen Modellansichten zur Abstimmung."
         ]
       ]
     }
@@ -210,15 +209,15 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "Observe the outdoor presentation",
-          "body": "The photograph shows a reflective rearing horse on grass, with trees and buildings around it and a visible base beneath the form. These surroundings help explain the viewing context. They do not identify the client, location, date or completion status."
+          "body": "The photograph shows a reflective rearing horse on grass, with trees and buildings around it and a visible base beneath the form. These surroundings help explain the viewing context. "
         },
         {
           "heading": "Approve form and reflected appearance",
-          "body": "For a new commission, supply authorised artwork, dimensional views and the intended approach routes. Review the silhouette from those routes and agree a finish sample. Reflections will depend on the surroundings, so one image should not become a promise of identical appearance."
+          "body": "For a new commission, supply authorised artwork, dimensional views and the intended approach routes. Review the silhouette from those routes and agree a finish sample. Review a representative curved sample in the light and reflections of your own space."
         },
         {
           "heading": "Separate sculpture and site responsibilities",
-          "body": "Ask the project team to define the base interface, local structural review, foundation work and installation scope in writing. Include unloading access and future inspection arrangements. The outdoor photograph does not prove what engineering or site services are included in a new order."
+          "body": "Ask the project team to define the base interface, local structural review, foundation work and installation scope in writing. Include unloading access and future inspection arrangements. Ask for separate proposal lines covering engineering, site guidance, lifting and installation."
         }
       ],
       "brief": [
@@ -228,12 +227,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "Does this photograph prove a completed public project?",
-          "It shows the sculpture outdoors. The client, location, date, completion and acceptance status have not been established, so the photograph is not presented as proof of those facts."
+          "How should a rearing horse be positioned in an outdoor plaza?",
+          "Map the principal approaches, background and clear route around the base. Review the silhouette from each approach before setting its orientation."
         ],
         [
-          "Will a new reflective sculpture look exactly like the photograph?",
-          "The appearance depends on form, finish, light and surroundings. Agree drawings and samples for the new site rather than relying on an identical reflection."
+          "How will a reflective finish look in our plaza?",
+          "Compare a sample against the paving, planting and sky at different times of day. Review a larger curved sample if reflected lines are central to the design."
         ]
       ]
     },
@@ -243,7 +242,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "观察户外呈现关系",
-          "body": "照片可见草地上的反光腾跃马、周边树木和建筑，以及造型下方的底座。这些环境信息有助于理解观看关系，但不能据此确定客户、地点、拍摄日期或项目竣工状态。"
+          "body": "照片可见草地上的反光腾跃马、周边树木和建筑，以及造型下方的底座。"
         },
         {
           "heading": "审批造型与反光表现",
@@ -251,7 +250,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "区分雕塑与现场责任",
-          "body": "请项目团队书面明确底座接口、当地结构审核、基础施工与安装范围，同时说明卸货通道和后续检查安排。户外照片不能证明新订单默认包含哪些工程或现场服务。"
+          "body": "请项目团队书面明确底座接口、当地结构审核、基础施工与安装范围，同时说明卸货通道和后续检查安排。"
         }
       ],
       "brief": [
@@ -261,12 +260,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "照片能证明公共项目已经竣工吗？",
-          "照片呈现作品处于户外。客户、地点、日期、竣工与验收状态尚未建立，因此不把照片作为这些事实的证明。"
+          "广场上的腾马雕塑如何确定朝向？",
+          "先标出主要来向、背景和基座周边通道，从各个来向检查剪影，再确定朝向。"
         ],
         [
-          "新的反光雕塑会和照片完全一样吗？",
-          "呈现效果受造型、饰面、光线和环境影响。应为新场地确认图纸及样板，而不是依赖完全相同的反射效果。"
+          "镜面效果放在我们的广场会怎样？",
+          "在不同时段比对样板对天空、铺装和绿化的反射；特别注重线条时，可进一步评估曲面样板。"
         ]
       ]
     },
@@ -276,7 +275,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "لاحظ العرض في البيئة الخارجية",
-          "body": "تُظهر الصورة حصاناً عاكساً منتصباً على العشب، تحيط به أشجار ومبانٍ، مع قاعدة ظاهرة تحت الشكل. تساعد هذه العناصر في فهم سياق المشاهدة. لكنها لا تحدد العميل أو الموقع أو التاريخ أو حالة إنجاز المشروع."
+          "body": "تُظهر الصورة حصاناً عاكساً منتصباً على العشب، تحيط به أشجار ومبانٍ، مع قاعدة ظاهرة تحت الشكل. تساعد هذه العناصر في فهم سياق المشاهدة."
         },
         {
           "heading": "اعتمد الشكل والمظهر العاكس",
@@ -284,7 +283,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "افصل مسؤوليات المنحوتة عن أعمال الموقع",
-          "body": "اطلب من فريق المشروع توثيق واجهة القاعدة والمراجعة الإنشائية المحلية وأعمال الأساسات ونطاق التركيب. أدرج مسار التفريغ وترتيبات الفحص اللاحق. الصورة الخارجية لا تثبت الخدمات الهندسية أو الميدانية التي يشملها طلب جديد."
+          "body": "اطلب من فريق المشروع توثيق واجهة القاعدة والمراجعة الإنشائية المحلية وأعمال الأساسات ونطاق التركيب. أدرج مسار التفريغ وترتيبات الفحص اللاحق."
         }
       ],
       "brief": [
@@ -294,12 +293,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "هل تثبت الصورة اكتمال مشروع عام؟",
-          "إنها تُظهر المنحوتة في الخارج. لم تُثبت هوية العميل أو الموقع أو التاريخ أو حالة الإنجاز والقبول، ولذلك لا تُقدَّم الصورة دليلاً على هذه الوقائع."
+          "كيف نحدد اتجاه منحوتة حصان ناهض في الساحة؟",
+          "حددوا المداخل الرئيسية والخلفية والمسار حول القاعدة. راجعوا الهيئة من كل اتجاه قبل تحديد الوضع النهائي."
         ],
         [
-          "هل ستبدو المنحوتة العاكسة الجديدة مطابقة للصورة؟",
-          "يعتمد المظهر على الشكل والتشطيب والضوء والمحيط. اتفق على الرسومات والعينات للموقع الجديد بدلاً من الاعتماد على انعكاس مطابق."
+          "كيف سيبدو السطح العاكس في ساحتنا؟",
+          "قارنوا العينة بالأرضية والسماء والنباتات في أوقات مختلفة. تساعد العينة المنحنية في تقييم خطوط الانعكاس."
         ]
       ]
     },
@@ -317,7 +316,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "Séparer sculpture et travaux sur site",
-          "body": "Faites préciser par écrit l’interface du socle, l’examen structurel local, les fondations et le périmètre de pose. Incluez l’accès au déchargement et les inspections ultérieures. Cette photo extérieure ne prouve pas les prestations techniques ou de chantier incluses dans une nouvelle commande."
+          "body": "Faites préciser par écrit l’interface du socle, l’examen structurel local, les fondations et le périmètre de pose. Incluez l’accès au déchargement et les inspections ultérieures."
         }
       ],
       "brief": [
@@ -327,12 +326,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "Cette photo prouve-t-elle l’achèvement d’un projet public ?",
-          "Elle montre la sculpture à l’extérieur. Le client, le lieu, la date, l’achèvement et la réception n’étant pas établis, elle n’est pas présentée comme preuve de ces faits."
+          "Comment orienter un cheval cabré sur une place ?",
+          "Relevez les arrivées principales, l’arrière-plan et le passage autour du socle. Vérifiez la silhouette depuis chaque approche."
         ],
         [
-          "Une nouvelle sculpture aura-t-elle exactement le même aspect ?",
-          "L’aspect dépend de la forme, de la finition, de la lumière et du contexte. Validez plans et échantillons pour le nouveau site plutôt que de compter sur des reflets identiques."
+          "Comment évaluer une finition réfléchissante sur notre place ?",
+          "Comparez le reflet du ciel, du sol et des plantations à plusieurs heures. Une surface courbe permet aussi de juger les lignes réfléchies."
         ]
       ]
     },
@@ -342,7 +341,7 @@ export const workArticleContentB = {
       "sections": [
         {
           "heading": "Observar la presentación exterior",
-          "body": "La fotografía muestra un caballo reflectante encabritado sobre césped, con árboles y edificios alrededor y una base visible bajo la forma. El entorno ayuda a comprender las vistas. No identifica al cliente, la ubicación, la fecha ni el estado de finalización."
+          "body": "La fotografía muestra un caballo reflectante encabritado sobre césped, con árboles y edificios alrededor y una base visible bajo la forma. El entorno ayuda a comprender las vistas."
         },
         {
           "heading": "Aprobar forma y apariencia reflectante",
@@ -350,7 +349,7 @@ export const workArticleContentB = {
         },
         {
           "heading": "Separar responsabilidades de escultura y obra",
-          "body": "Pida al equipo definir por escrito la interfaz de la base, la revisión estructural local, las cimentaciones y el alcance de instalación. Incluya acceso de descarga e inspecciones posteriores. La foto exterior no demuestra qué ingeniería o servicios de obra incluye un nuevo pedido."
+          "body": "Pida al equipo definir por escrito la interfaz de la base, la revisión estructural local, las cimentaciones y el alcance de instalación. Incluya acceso de descarga e inspecciones posteriores."
         }
       ],
       "brief": [
@@ -360,12 +359,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "¿La fotografía demuestra una obra pública terminada?",
-          "Muestra la escultura al aire libre. No se han establecido cliente, ubicación, fecha, finalización ni aceptación, por lo que no se presenta como prueba de esos hechos."
+          "¿Cómo orientar un caballo encabritado en una plaza?",
+          "Sitúe los accesos principales, el fondo y el paso alrededor de la base en el plano. Revise la silueta desde cada acceso."
         ],
         [
-          "¿La nueva escultura reflectante se verá exactamente igual?",
-          "La apariencia depende de forma, acabado, luz y entorno. Acuerde planos y muestras para el nuevo emplazamiento en lugar de depender de reflejos idénticos."
+          "¿Cómo se verá el acabado reflectante en nuestra plaza?",
+          "Compare muestras frente al pavimento, el cielo y la vegetación a distintas horas. Una muestra curva permite revisar la distorsión de las líneas."
         ]
       ]
     },
@@ -393,12 +392,12 @@ export const workArticleContentB = {
       ],
       "faq": [
         [
-          "Beweist das Foto ein abgeschlossenes öffentliches Projekt?",
-          "Es zeigt die Skulptur im Freien. Auftraggeber, Ort, Datum, Fertigstellung und Abnahme sind nicht belegt; das Foto wird daher nicht als Nachweis dieser Tatsachen dargestellt."
+          "Wie richten wir ein steigendes Pferd auf einem Platz aus?",
+          "Markieren Sie Zugänge, Hintergrund und den Weg um den Sockel. Prüfen Sie die Silhouette aus jeder Hauptblickrichtung."
         ],
         [
-          "Wird eine neue spiegelnde Skulptur genau so aussehen?",
-          "Das Erscheinungsbild hängt von Form, Oberfläche, Licht und Umgebung ab. Vereinbaren Sie Zeichnungen und Muster für den neuen Standort, statt identische Spiegelungen vorauszusetzen."
+          "Wie wirkt eine spiegelnde Oberfläche auf unserem Platz?",
+          "Vergleichen Sie Muster mit Pflaster, Himmel und Pflanzen im Tagesverlauf. Ein gebogenes Muster zeigt den Verlauf gespiegelter Linien."
         ]
       ]
     }
