@@ -39,6 +39,7 @@ for (const url of urls) {
   const normalizedCopy = decode(html).replace(/\s+/g, " ");
   assert.doesNotMatch(normalizedCopy, /does not (?:establish|prove|verify)|not completed WEIERYANG|not an engineering standard|not a claim of|not a fixed[ -]price|not an approved|not presented as approved|not an order\b/i, `Public copy principles: ${route}`);
   assert.doesNotMatch(normalizedCopy, /(?:can|do|does) (?:the |these )?(?:reference )?(?:photos?|photographs?|images?) (?:prove|verify)\b/i, `Buyer-focused FAQ: ${route}`);
+  assert.doesNotMatch(normalizedCopy, /limited evidentiary scope|stated fact boundary|its factual limits|approved local factory-image manifest|support only the visible details|boundary between a presentation photograph/i, `Public-facing source notes: ${route}`);
   const rails = [...html.matchAll(/<nav id="wy-contact-rail"[^>]*>([\s\S]*?)<\/nav>/g)];
   assert.equal(rails.length, 1, `One studio contact rail: ${route}`);
   const rail = rails[0][1];
