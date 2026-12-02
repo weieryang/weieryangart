@@ -3,7 +3,7 @@ Source: https://weieryangart.com/process/#oem-fabrication-records
 
 BLANK BUYER REQUEST
 Use this shot list to request photographs and supporting records against a defined object, drawing revision and project-specific question. Select only applicable stages. Leave unknown items blank and agree them with the project team.
-This is not a drawing approval, inspection certificate, acceptance record, supplier quotation or record of completed work. Downloading does not submit an inquiry.
+Choose the views, measurements and drawing revision you want to review.
 
 PROJECT REFERENCES
 Project / artwork reference: 
@@ -35,7 +35,7 @@ Reviewer / date:
 Unresolved item / next question: 
 
 3. DIMENSIONS OR TRIAL FIT
-Choose the dimension locations or assembly interfaces to record, any scale reference and units, and the supporting measurement or trial-fit record. A photograph is not itself a measurement report.
+Choose the dimension locations or assembly interfaces to record, any scale reference and units, and the supporting measurement or trial-fit record. Label the measurement in the accompanying report.
 Include in this request: 
 Artwork / component and drawing revision: 
 Required views / record method: 
@@ -68,5 +68,4 @@ Reviewer / date:
 Unresolved item / next question: 
 
 USING THIS REQUEST
-Copy relevant items into your project brief, or save them as a PDF using your editor for the existing attachment form. The website form does not accept TXT files. Nothing is sent automatically.
-Photographs alone do not confirm alloy grade, concealed structure or acceptance. Agree supporting documents and reviewers separately.
+Paste your questions into the studio inquiry or complete the PDF version and attach it.
