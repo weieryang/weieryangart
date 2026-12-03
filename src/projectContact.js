@@ -3,6 +3,13 @@
 // Keep this explicit inventory aligned with the canonical sitemap when adding
 // public pages; unknown paths deliberately share only the homepage instead.
 export const projectContactPaths = Object.freeze([
+  "/projects/ring-sculpture-hotel-lobby/",
+  "/projects/blue-disc-wall-sculpture/",
+  "/projects/orange-cat-canopy-sculpture/",
+  "/projects/interlocking-ring-plaza-sculpture/",
+  "/projects/paired-deer-garden-sculpture/",
+  "/insights/custom-sculpture-colour-gloss-approval/",
+  "/insights/mixed-use-sculpture-package/",
   "/", "/commission/", "/garden-sculpture/", "/public-art/",
   "/resort-sculpture/", "/water-feature-sculpture/", "/bronze-sculpture/",
   "/stainless-steel-sculpture/", "/stone-sculpture/", "/custom-sculpture/",

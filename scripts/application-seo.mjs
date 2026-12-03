@@ -1,3 +1,4 @@
+import { studioProjectLinksHtml } from "./studio-project-seo.mjs";
 import { applicationBriefHref, applicationCategories, applicationUi } from "../src/applicationContent.js";
 import { applicationOemUi } from "../src/applicationOem.js";
 import { getWorkArticleForImage, workArticleUi } from "../src/workArticleData.js";
@@ -29,7 +30,7 @@ export function applicationCardsHtml(esc, heading = "h2") {
 
 export function applicationEvidenceHtml(category, esc) {
   const ui = applicationUi.en;
-  return `<section class="seo-application-evidence"><h2>${esc(category.name)}</h2><p>${esc(category.intro)}</p><h3>${esc(ui.buyerHeading)}</h3><ul>${category.buyerNeeds.map(item => `<li>${esc(item)}</li>`).join("")}</ul><h3>${esc(ui.scopeHeading)}</h3><ul>${category.scope.map(item => `<li>${esc(item)}</li>`).join("")}</ul><h3>${esc(ui.galleryHeading)}</h3><p>${esc(category.evidenceNote)}</p><div class="seo-catalog-grid">${category.gallery.map(image => picture(image, esc, false, true)).join("")}</div></section>${applicationOemHtml(category, esc)}`;
+  return `<section class="seo-application-evidence"><h2>${esc(category.name)}</h2><p>${esc(category.intro)}</p><h3>${esc(ui.buyerHeading)}</h3><ul>${category.buyerNeeds.map(item => `<li>${esc(item)}</li>`).join("")}</ul><h3>${esc(ui.scopeHeading)}</h3><ul>${category.scope.map(item => `<li>${esc(item)}</li>`).join("")}</ul><h3>${esc(ui.galleryHeading)}</h3><p>${esc(category.evidenceNote)}</p><div class="seo-catalog-grid">${category.gallery.map(image => picture(image, esc, false, true)).join("")}</div></section>${studioProjectLinksHtml(esc, category.id)}${applicationOemHtml(category, esc)}`;
 }
 
 export function applicationFallback(page, esc) {

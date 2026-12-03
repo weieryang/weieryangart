@@ -1,3 +1,4 @@
+import { StudioProjectLinks } from "./StudioProjectLinks.jsx";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useHeroPlayer } from "./useHeroPlayer.js";
 import { HotelEngineeringCases } from "./HotelEngineeringCases.jsx";
@@ -776,14 +777,15 @@ export function SecondaryPage({ route, text, language }) {
           <figcaption>{media?.caption || (route === "projects" ? text.cases.verified : text.secondary.imageLabel)}</figcaption>
         </figure>
       </section>
+      {route === "projects" && language === "en" ? <StudioProjectLinks /> : null}
       {route === "process" ? <FabricationEvidence language={language} /> : null}
       {["process", "custom-sculpture"].includes(route) ? <WorkshopEvidence language={language} /> : null}
       {route === "resort-sculpture" ? <ApplicationEvidence id="hospitality" language={language} /> : null}
       {route === "resort-sculpture" && language === "en" ? <HospitalityPlanning /> : null}
       <section className="seo-route-content section-shell">
         <header>
-          <p className="hero-eyebrow">{route === "projects" ? "Verified project record" : seo?.ui?.guide || "Decision guide"}</p>
-          <h2>{route === "projects" ? "What the construction photographs document" : seo?.ui?.decisions || (seo ? "Site, material and delivery decisions" : text.secondary.checksTitle)}</h2>
+          <p className="hero-eyebrow">{route === "projects" ? "Project design" : seo?.ui?.guide || "Decision guide"}</p>
+          <h2>{route === "projects" ? "Scale, setting and assembly" : seo?.ui?.decisions || (seo ? "Site, material and delivery decisions" : text.secondary.checksTitle)}</h2>
         </header>
         <div className="seo-route-groups">
           {groups.map(([itemTitle, items], index) => (
@@ -803,9 +805,9 @@ export function SecondaryPage({ route, text, language }) {
             <img src="/seo-media/hotel-engineering-case-overview.webp" {...responsiveMedia("/seo-media/hotel-engineering-case-overview.webp", 1600)} alt="Three supplied views of a large mirror stainless steel sculpture inside a commercial atrium" width="1600" height="900" loading="lazy" decoding="async" />
           </figure>
           <div>
-            <p className="hero-eyebrow">Commercial-interior reference study — not a portfolio commission</p>
+            <p className="hero-eyebrow">Spatial &amp; Engineering Study</p>
             <h2 id="hotel-case-title">Hotel lobby sculpture: atrium scale, mirror finish and installation</h2>
-            <p>A practical engineering review for hotel owners, designers and contractors covering guest sightlines, building interfaces, access, finish approval and handover. The supplied commercial-atrium photographs are clearly separated from WEIERYANG portfolio claims.</p>
+            <p>Follow the artwork from the hotel entrance to the atrium. Review guest sightlines, the finish in changing light, access for delivery and the handover to the fit-out team.</p>
             <a className="text-link" href="/projects/hotel-lobby-sculpture-engineering-case/">Read the reference study<ArrowRight size={18} /></a>
           </div>
         </section>

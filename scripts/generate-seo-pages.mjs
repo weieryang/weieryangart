@@ -1,3 +1,5 @@
+import { studioProjects } from "../src/studioProjects.js";
+import { studioProjectLinksHtml } from "./studio-project-seo.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { businessContact } from "../src/content.js";
@@ -297,6 +299,7 @@ const routeImageKeys = {
 };
 
 const preservedRoutes = [
+  ...studioProjects.map(item => ({ url: site + item.path, lastmod: "2026-12-03", priority: "0.78", images: [item.image] })),
   { url: `${site}/insights/custom-bronze-owl-sculpture-quote/`, lastmod: "2026-11-28", priority: "0.78", images: [{"file": "stainless-steel-wing-slat-installation.webp", "width": 2000, "height": 1290, "alt": "Open slatted wings of a bird landmark seen from below during site assembly", "caption": "This stainless-steel bird is a scale reference for an open-wing pose. Both wingtips extend well beyond the central support."}, {"file": "winged-horse-workshop-feather-profile.webp", "width": 1190, "height": 1600, "alt": "Raised wing of a horse sculpture with overlapping feather shapes in the workshop", "caption": "On this workshop horse, the overlapping rows of feathers read from the side. Mark the part of an owl’s wing that should read from your own viewing position."}] },
   { url: `${site}/insights/limited-edition-sculpture-fabrication/`, lastmod: "2026-11-28", priority: "0.78", images: [{"file": "workshop-painted-portrait-overview.webp", "width": 1200, "height": 1600, "alt": "Painted portrait sculpture with a multicoloured headdress on a workshop stand", "caption": "A full view records the relationship between the headdress, face and shoulders. Use the same camera position when comparing the approved master to a later piece."}, {"file": "workshop-painted-portrait-surface.webp", "width": 1200, "height": 1600, "alt": "Close view of a painted face with a red line and a dotted pattern across the cheek", "caption": "A close view preserves the edge of the red line and the position of the dots. A matching detail belongs in the finish record for a repeat run."}] },
   { url: `${site}/insights/bronze-sculpture-hotel-lobby-patina/`, lastmod: "2026-11-28", priority: "0.78", images: [{"file": "lobby-loop-on-circular-base.webp", "width": 759, "height": 1012, "alt": "Warm-toned open-loop sculpture on a circular base below concentric lobby lights", "caption": "The ceiling lights frame the loop from the entrance. Mark this viewpoint on a lobby plan, then repeat the finish review under the evening scene."}, {"file": "gold-radial-wall-relief-seated-view.webp", "width": 857, "height": 1365, "alt": "Gold-coloured circular relief above a sofa with raised rays around its centre", "caption": "The raised rays catch light that misses the recesses. This interior view illustrates why a shaped sample helps a reviewer see more than a flat colour chip."}] },
@@ -583,17 +586,17 @@ const pages = [
   {
     slug: "projects",
     file: "projects/index.html",
-    title: "Sculpture Construction & Reference Studies | WEIERYANG",
-    description: "Verified landmark construction records and separately labeled commercial-interior references for hotel sculpture planning. Review the evidence behind each image.",
+    title: "Sculpture Projects for Interiors and Public Spaces | WEIERYANG",
+    description: "Explore WEIERYANG sculpture projects for hotels, retail interiors, gardens and public plazas. Compare placement, finishes and fabrication options for your site.",
     type: "CollectionPage",
     h1: "Sculpture engineering cases for hotel interiors and landmark sites",
-    intro: "Review two evidence-led project routes: a hotel-lobby engineering case based on supplied commercial-atrium references, and a verified construction record for a large stainless steel flying-bird landmark at a Middle East public site. Each route states what the images prove and what remains undisclosed.",
+    intro: "Explore lobby, retail, themed and public sculpture by WEIERYANG, with commissioning notes on scale, surface, placement and installation.",
     lastmod: "2026-09-30",
     keywords: ["sculpture engineering case study", "hotel lobby sculpture project", "hotel sculpture engineering", "large sculpture construction", "stainless steel sculpture installation"],
     sections: [
       ["Hotel interior case", ["Atrium scale and guest sightlines", "Mirror stainless steel finish and lighting", "Base, access, installation and handover interfaces"]],
       ["Landmark construction", ["Segmented wing structure", "Repeated stainless steel members", "Crane-assisted lifting and site alignment"]],
-      ["Evidence boundary", ["Atrium study of scale and reflection", "Landmark images are verified construction-phase records", "Crate and assembly identification"]],
+      ["Finishes and fit-out", ["Review the surface in the room lighting", "Set the artwork on the landscape plan", "Coordinate the delivery route and site assembly"]],
     ],
   },
   {
@@ -885,6 +888,7 @@ function pageSchema(page) {
     };
     graph[2].mainEntity = { "@id": `${urlFor(page)}#construction-record` };
     graph[2].hasPart = [
+      ...studioProjects.filter(item => item.kind === "case").map(item => ({ "@id": site + item.path + "#article" })),
       { "@id": `${site}/projects/hotel-lobby-sculpture-engineering-case/#article` },
       { "@id": `${urlFor(page)}#construction-record` },
     ];
@@ -1047,6 +1051,7 @@ function fallback(page) {
       ${page.slug === "" ? workshopGalleryHtml({ compact: true }) : ""}
       ${page.slug === "process" ? fabricationEvidenceHtml(esc) + "\n      " : ""}${evidence}
       ${sections}${page.slug === "stainless-steel-sculpture" ? "\n      " + stainlessApprovalBriefHtml(esc) : ""}
+      ${page.slug === "projects" ? studioProjectLinksHtml(esc) : ""}
       ${projectGuide}
       ${stainlessGradeGuide}
       ${resortPlanningGuides}
@@ -1348,6 +1353,26 @@ for (const page of pages) {
 }
 for (const entry of preservedRoutes) {
   if (decemberCopyReview.has(new URL(entry.url).pathname)) entry.lastmod = "2026-12-02";
+}
+
+const decemberStudioHubs = new Set([
+  "/projects/",
+  "/insights/",
+  "/resort-sculpture/",
+  "/retail-restaurant-sculpture/",
+  "/themed-art-installations/",
+  "/landscape-public-art/",
+  "/insights/hotel-lobby-sculpture-plinth-height/",
+  "/insights/large-wall-relief-panel-layout/",
+  "/insights/cat-mascot-sculpture-photo-spot/",
+  "/insights/outdoor-sculpture-fabrication-from-drawings/",
+  "/insights/life-size-horse-deer-sculpture-dimensions/"
+]);
+for (const page of pages) {
+  if (decemberStudioHubs.has(new URL(urlFor(page)).pathname)) page.lastmod = "2026-12-03";
+}
+for (const entry of preservedRoutes) {
+  if (decemberStudioHubs.has(new URL(entry.url).pathname)) entry.lastmod = "2026-12-03";
 }
 
 for (const page of pages) {

@@ -23,7 +23,7 @@ import { projectContactPaths } from "../src/projectContact.js";
 const root = path.resolve("dist");
 const base = "https://weieryangart.com";
 const urls = [...fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
-assert.equal(urls.length, 79, "Canonical inventory includes the owl, edition, hotel patina and bronze resin guides");
+assert.equal(urls.length, 86, "Canonical inventory includes five studio projects and two commissioning guides");
 assert.equal(new Set(urls).size, urls.length, "No duplicate canonical sitemap URLs");
 assert.deepEqual([...projectContactPaths].sort(), urls.map(url => new URL(url).pathname).sort(), "General contact context only uses the current public inventory");
 const decode = value => value.replaceAll("&amp;", "&").replaceAll("&quot;", '"').replace(/&#(?:39|x27);/gi, "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">");

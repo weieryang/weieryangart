@@ -87,13 +87,13 @@ export const routeSeoContent = {
     ],
   },
   projects: {
-    eyebrow: "Construction records and design references",
-    title: "Verified sculpture construction and clearly labeled reference studies",
-    intro: "Review the verified flying-bird landmark construction record from a Middle East public site, alongside a separate commercial-atrium design reference for hotel project teams.",
+    eyebrow: "Sculpture projects",
+    title: "Sculpture projects for interiors, gardens and public spaces",
+    intro: "Explore sculpture made by WEIERYANG, from a blue wall relief and garden deer to interlocking plaza rings. Follow each work from its setting to the decisions that shape a commission.",
     groups: [
       ["Hotel interior case", ["Atrium scale and guest sightlines", "Mirror stainless steel finish and lighting", "Base, access, installation and handover interfaces"]],
       ["Landmark construction", ["Segmented wing structure", "Repeated stainless steel members", "Crane-assisted lifting and site alignment"]],
-      ["Evidence boundary", ["Atrium study of scale and reflection", "Landmark images are verified construction-phase records", "Crate and assembly identification"]],
+      ["Finishes and fit-out", ["Review the surface in the room lighting", "Set the artwork on the landscape plan", "Coordinate the delivery route and site assembly"]],
     ],
     related: [["Large hotel atrium planning guide", "/insights/large-hotel-atrium-sculpture-planning-guide/"], ["Hotel lobby engineering case", "/projects/hotel-lobby-sculpture-engineering-case/"], ["Read the landmark construction guide", "/insights/middle-east-stainless-steel-landmark-sculpture/"], ["Private brief", "/commission/"]],
     faq: sharedFaq,
