@@ -44,6 +44,8 @@ wy-quick-inquiry { display: block; }
   line-height: 1.5;
 }
 .quick-wide { grid-column: 1 / -1; }
+.quick-scope-control { min-width: 0; }
+.quick-scope-selection { display: none; }
 .quick-review-fields :is(input, select, textarea) {
   box-sizing: border-box;
   width: 100%;
@@ -62,18 +64,22 @@ wy-quick-inquiry { display: block; }
 }
 .quick-review-fields textarea { resize: vertical; }
 .quick-review-fields textarea::placeholder { color: #a49f96; }
-.quick-review-fields input[type=file] { padding: 0; font-size: 14px; }
-.quick-review-fields input::file-selector-button {
-  min-height: 44px;
-  padding: 8px 14px;
-  margin-inline-end: 12px;
-  border: 0;
-  border-inline-end: 1px solid var(--review-line);
-  background: #302f29;
-  color: var(--review-ink);
-  font: inherit;
-  cursor: pointer;
+.quick-upload {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  border: 1px solid #777167;
+  border-radius: 3px;
+  background: #0f100e;
+  font-size: 14px;
+  font-weight: 400;
 }
+.quick-upload > span { display: flex; align-items: center; padding: 8px 12px; min-height: 44px; }
+.quick-upload > span:first-of-type { flex-shrink: 0; background: #302f29; border-inline-end: 1px solid var(--review-line); }
+.quick-file-names { min-width: 0; overflow-wrap: anywhere; }
+.quick-upload input[type=file] { position: absolute; inset: 0; height: 100%; opacity: 0; cursor: pointer; }
+.quick-upload:focus-within { outline: 3px solid #ffd3a8; outline-offset: 3px; }
 .quick-file-hint { color: var(--review-muted); font-size: 12px; font-weight: 400; }
 .quick-clear-files {
   grid-column: 1 / -1;
@@ -87,7 +93,7 @@ wy-quick-inquiry { display: block; }
   cursor: pointer;
 }
 .quick-challenge { margin-block-start: 16px; min-height: 65px; }
-.quick-submit, .quick-whatsapp {
+.quick-submit, .quick-whatsapp, .quick-telegram {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -121,6 +127,8 @@ wy-quick-inquiry { display: block; }
 }
 #quick-project-review .quick-whatsapp { background: #a9d1a6; color: #14291a; text-decoration: none; }
 #quick-project-review .quick-whatsapp:hover { background: #c1e5be; }
+#quick-project-review .quick-telegram { background: #bae1ec; color: #193741; text-decoration: none; margin-block-start: 6px; }
+#quick-project-review .quick-telegram:hover { background: #d3eef6; }
 .quick-full-brief {
   display: flex;
   align-items: center;
@@ -192,4 +200,13 @@ body:not(:has(.mobile-menu.is-open, dialog[open])) #quick-project-review .quick-
 @media (max-width: 480px) {
   #quick-project-review { padding-inline: 14px; }
   .quick-review-fields select { padding-inline: 6px 0; }
+  :lang(ru) .quick-scope-control { position: relative; }
+  :lang(ru) .quick-scope-control select { position: absolute; inset: 0; height: 100%; opacity: 0; cursor: pointer; }
+  :lang(ru) .quick-scope-selection {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    min-height: 46px; padding: 10px 12px; border: 1px solid #777167; border-radius: 3px;
+    background: #0f100e; font-size: 16px; font-weight: 400; line-height: 1.45;
+  }
+  .quick-scope-selection::after { content: "▾"; }
+  .quick-scope-control:focus-within .quick-scope-selection { outline: 3px solid #ffd3a8; outline-offset: 3px; }
 }

@@ -33,7 +33,7 @@ const interestRoutes = new Set([
   "retail-restaurant-sculpture", "themed-art-installations", "landscape-public-art",
   "water-feature-sculpture", "bronze-sculpture", "stainless-steel-sculpture",
   "stone-sculpture", "custom-sculpture", "projects", "process", "materials", "faq",
-  "cost-guide", "hotel-lobby-engineering-case", "us-hotel-procurement",
+  "cost-guide", "hotel-lobby-engineering-case", "us-hotel-procurement", "ru-interior-sculpture",
   ...analyticsProductSlugs,
 ]);
 

@@ -43,6 +43,9 @@ if (!window.__weieryangAnalyticsReady) {
     } else if (target.protocol === "https:" && ["wa.me", "api.whatsapp.com"].includes(target.hostname)) {
       track({ event: "contact_click", contact_method: "whatsapp" });
       track({ event: "wy_whatsapp_click", cta_location: resolveCtaLocation(link) });
+    } else if (target.protocol === "tg:" || (target.protocol === "https:" && ["t.me", "telegram.me", "telegram.dog"].includes(target.hostname))) {
+      track({ event: "contact_click", contact_method: "telegram" });
+      track({ event: "wy_telegram_click", cta_location: resolveCtaLocation(link) });
     } else if (target.origin === window.location.origin && isCommissionPath(target.pathname)) {
       track({ event: "commission_open", interest_route: safeInterestRoute(target.searchParams.get("route")) });
     } else if (target.origin === window.location.origin && target.hash === "#product-inquiry" && analyticsProductSlug(target.pathname)) {

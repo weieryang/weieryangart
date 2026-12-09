@@ -32,12 +32,22 @@
   var open = false;
   var listeners = [];
   var copy = {
+    ru: { title: "Вы можете управлять рекламной аналитикой", body: "С вашего разрешения Google Ads учитывает посещения и подтверждённые заявки, а также использует аудитории для ремаркетинга. Вы можете отключить эти функции в любой момент.", allow: "Разрешить измерение", reject: "Отключить измерение", later: "Решить позже", settings: "Настройки аналитики", settingsOff: "измерение выключено", settingsOn: "измерение включено", privacy: "Политика конфиденциальности", on: "Рекламная аналитика включена.", off: "Рекламная аналитика выключена.", unsaved: "Не удалось сохранить выбор. Он действует на этой странице. На следующей странице выбор может потребоваться снова." },
     en: { title: "Advertising measurement is optional", body: "Allow Google Ads to measure visits and confirmed inquiries and use advertising audiences for remarketing. You can turn these features off at any time.", allow: "Allow measurement", reject: "Keep Ads off", later: "Later", settings: "Ads privacy settings", settingsOff: "Measurement off", settingsOn: "Measurement on", privacy: "Privacy notice", on: "Ads measurement is allowed.", off: "Ads measurement is off.", unsaved: "This choice could not be saved. It applies to this page only; you may be asked again on your next page." },
     zh: { title: "广告效果测量由你选择", body: "允许 Google Ads 衡量网站访问和已确认的询盘，并使用广告受众开展再营销。你可以随时关闭这些功能。", allow: "允许效果测量", reject: "保持广告测量关闭", later: "稍后决定", settings: "广告隐私设置", settingsOff: "测量已关闭", settingsOn: "测量已开启", privacy: "隐私说明", on: "已允许广告效果测量。", off: "广告效果测量已关闭。", unsaved: "此选择无法保存，仅在当前页面生效。进入下一页时可能需要重新选择。" },
     ar: { title: "قياس الإعلانات اختياري", body: "اسمح لـ Google Ads بقياس الزيارات والاستفسارات المؤكدة واستخدام شرائح الجمهور لتجديد النشاط التسويقي. يمكنك إيقاف هذه الميزات في أي وقت.", allow: "السماح بالقياس", reject: "إبقاء القياس معطلاً", later: "لاحقاً", settings: "خصوصية الإعلانات", settingsOff: "القياس معطّل", settingsOn: "القياس مفعّل", privacy: "إشعار الخصوصية", on: "قياس الإعلانات مسموح.", off: "قياس الإعلانات معطل.", unsaved: "تعذر حفظ هذا الاختيار. يسري على هذه الصفحة فقط، وقد يُطلب منك الاختيار مجدداً في الصفحة التالية." },
     fr: { title: "La mesure publicitaire est facultative", body: "Autorisez Google Ads à mesurer les visites et les demandes confirmées et à utiliser des audiences publicitaires pour le remarketing. Vous pouvez désactiver ces fonctions à tout moment.", allow: "Autoriser la mesure", reject: "Garder la mesure désactivée", later: "Plus tard", settings: "Confidentialité publicitaire", settingsOff: "Mesure désactivée", settingsOn: "Mesure activée", privacy: "Notice de confidentialité", on: "La mesure publicitaire est autorisée.", off: "La mesure publicitaire est désactivée.", unsaved: "Ce choix n’a pas pu être enregistré. Il vaut uniquement pour cette page ; une nouvelle demande peut apparaître à la page suivante." },
     es: { title: "La medición publicitaria es opcional", body: "Permita que Google Ads mida las visitas y las consultas confirmadas y utilice audiencias publicitarias para el remarketing. Puede desactivar estas funciones en cualquier momento.", allow: "Permitir la medición", reject: "Mantener la medición desactivada", later: "Más tarde", settings: "Privacidad publicitaria", settingsOff: "Medición desactivada", settingsOn: "Medición activada", privacy: "Aviso de privacidad", on: "La medición publicitaria está permitida.", off: "La medición publicitaria está desactivada.", unsaved: "No se pudo guardar esta elección. Solo se aplica a esta página; puede que se le vuelva a preguntar en la siguiente." },
     de: { title: "Werbemessung ist freiwillig", body: "Erlauben Sie Google Ads, Besuche und bestätigte Anfragen zu messen und Zielgruppen für Remarketing zu nutzen. Sie können diese Funktionen jederzeit ausschalten.", allow: "Messung erlauben", reject: "Werbemessung ausgeschaltet lassen", later: "Später", settings: "Werbe-Datenschutzeinstellungen", settingsOff: "Messung aus", settingsOn: "Messung an", privacy: "Datenschutzhinweis", on: "Werbemessung ist erlaubt.", off: "Werbemessung ist ausgeschaltet.", unsaved: "Diese Auswahl konnte nicht gespeichert werden. Sie gilt nur für diese Seite; auf der nächsten Seite werden Sie möglicherweise erneut gefragt." }
+  };
+  var metricaNotice = {
+    en: "This choice also controls Yandex Metrica visit and contact measurement.",
+    zh: "此设置也控制 Yandex Metrica 对访问和联系行为的统计。",
+    fr: "Ce choix s’applique aussi à la mesure des visites et des prises de contact par Yandex Metrica.",
+    de: "Diese Auswahl gilt auch für die Messung von Besuchen und Kontaktaufnahmen durch Yandex Metrica.",
+    es: "Esta elección también controla la medición de visitas y contactos con Yandex Metrica.",
+    ar: "ينطبق هذا الخيار أيضًا على قياس الزيارات وطلبات التواصل باستخدام ياندكس متريكا.",
+    ru: "Этот выбор также определяет, будет ли Яндекс Метрика учитывать посещения и обращения.",
   };
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
@@ -103,7 +113,8 @@
     settings.lang = panel.lang;
     settings.dir = panel.dir;
     panel.querySelector("[data-wy-ads-title]").textContent = text.title;
-    panel.querySelector("[data-wy-ads-body]").textContent = text.body;
+    panel.querySelector("[data-wy-ads-body]").textContent = text.body +
+      (window.wyGetSiteConfig?.().yandexMetricaId ? " " + metricaNotice[language()] : "");
     panel.querySelector("[data-wy-ads-allow]").textContent = text.allow;
     panel.querySelector("[data-wy-ads-reject]").textContent = text.reject;
     panel.querySelector("[data-wy-ads-later]").textContent = text.later;

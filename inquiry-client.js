@@ -7,19 +7,30 @@ export const turnstileScriptUrl = "https://challenges.cloudflare.com/turnstile/v
 const extensions = ["pdf", "jpg", "jpeg", "png", "webp", "dwg"];
 export const attachmentAccept = extensions.map(extension => "." + extension).join(",");
 const megabyte = 1024 * 1024;
+const attachmentMessages = {
+  en: {
+    count: "Choose up to 5 files.", type: "Choose a PDF, JPG, JPEG, PNG, WEBP or DWG file.",
+    size: "Each file must be 10 MB or smaller.", total: "The files together must be 15 MB or smaller.",
+  },
+  ru: {
+    count: "Можно прикрепить не более 5 файлов.", type: "Выберите файл в формате PDF, JPG, JPEG, PNG, WEBP или DWG.",
+    size: "Размер каждого файла не должен превышать 10 МБ.", total: "Общий размер файлов не должен превышать 15 МБ.",
+  },
+};
 
-export function attachmentError(files) {
-  if (files.length > 5) return "Choose up to 5 files.";
+export function attachmentError(files, language = "en") {
+  const messages = attachmentMessages[language] || attachmentMessages.en;
+  if (files.length > 5) return messages.count;
   let total = 0;
   for (const file of files) {
     const extension = file.name.split(".").pop().toLowerCase();
     if (!file.name.includes(".") || !extensions.includes(extension)) {
-      return "Choose a PDF, JPG, JPEG, PNG, WEBP or DWG file.";
+      return messages.type;
     }
-    if (file.size > 10 * megabyte) return "Each file must be 10 MB or smaller.";
+    if (file.size > 10 * megabyte) return messages.size;
     total += file.size;
   }
-  return total > 15 * megabyte ? "The files together must be 15 MB or smaller." : "";
+  return total > 15 * megabyte ? messages.total : "";
 }
 
 export async function sendConfirmedInquiry(endpoint, formData, { fetcher = fetch, timeoutMs = 120000 } = {}) {

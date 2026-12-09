@@ -8,6 +8,10 @@ import {
 } from "./inquiry-client.js";
 
 const settings = {
+  "ru-interior-sculpture": {
+    path: "/ru/interior-sculpture/", scope: "hotel-lobby-atrium",
+    greeting: "Здравствуйте! Хотим обсудить изготовление интерьерной скульптуры.",
+  },
   "resort-sculpture": {
     path: "/resort-sculpture/", scope: "hotel-lobby-atrium",
     greeting: "Hello WEIERYANG, I would like to discuss a hotel / resort sculpture project.",
@@ -18,14 +22,45 @@ const settings = {
   },
 };
 const scopes = [
-  ["hotel-lobby-atrium", "Hotel lobby / atrium"],
-  ["hotel-resort-entrance", "Hotel or resort entrance"],
-  ["resort-landscape-poolside", "Resort landscape / poolside"],
-  ["custom-outdoor-sculpture", "Custom architectural / outdoor sculpture"],
-  ["public-art", "Public art / plaza landmark"],
-  ["water-feature", "Water feature sculpture"],
-  ["other-custom", "Other custom sculpture"],
+  ["hotel-lobby-atrium", "Hotel lobby / atrium", "Интерьерная скульптура для лобби / атриума"],
+  ["hotel-resort-entrance", "Hotel or resort entrance", "Входная группа отеля или курорта"],
+  ["resort-landscape-poolside", "Resort landscape / poolside", "Территория курорта или зона у бассейна"],
+  ["custom-outdoor-sculpture", "Custom architectural / outdoor sculpture", "Архитектурная или уличная скульптура"],
+  ["public-art", "Public art / plaza landmark", "Арт-объект для площади или общественного пространства"],
+  ["water-feature", "Water feature sculpture", "Скульптура для фонтана или водоёма"],
+  ["other-custom", "Other custom sculpture", "Другой проект"],
 ];
+
+const copy = {
+  en: {
+    heading: "Quick Project Review", name: "Name *", email: "Business Email *", scope: "Project Setting / Scope *",
+    brief: "City / Country & Brief *", example: "e.g. Dubai or Zurich — 4.5m mirror stainless lobby piece, target Q4 2026",
+    files: "Drawing or Site Photo (Optional)", fileHint: "Up to 5 files · PDF/JPG/PNG/WEBP/DWG · 10 MB/file, 15 MB total",
+    chooseFiles: "Choose files", noFiles: "No files chosen", clearFiles: "Remove attachments", submit: "Request project review", website: "Website",
+    help: "Contact the studio by", emailLink: "email", or: "or", panel: "Contact the project team",
+    promise: "Preliminary fabrication & scope review within 24 hours · NDA available before sharing drawings",
+    whatsapp: "Chat on WhatsApp", telegram: "Chat on Telegram", fullBrief: "Need full engineering specs? Open the full project brief",
+    invalidName: "Enter your name.", invalidEmail: "Enter a valid business email address.",
+    invalidBrief: "Enter your city or country and a short project brief.", invalidScope: "Choose a project setting.",
+    unavailable: "The security check is unavailable. Try again or contact the studio.",
+    security: "Complete the security check before sending your project.", sending: "Sending your project brief…",
+    success: "Your project brief was received. Reference ", failure: "Delivery could not be confirmed. Contact the studio to check before sending again.",
+  },
+  ru: {
+    heading: "Обсудить проект", name: "Ваше имя *", email: "Рабочая почта *", scope: "Тип проекта *",
+    brief: "Город, страна и описание проекта *", example: "Например, Дубай — скульптура из полированной стали высотой 4,5 м для лобби. Монтаж в IV квартале 2026 года.",
+    files: "Чертёж или фото площадки (по желанию)", fileHint: "До 5 файлов в формате PDF, JPG, PNG, WEBP или DWG. До 10 МБ каждый и до 15 МБ в сумме.",
+    chooseFiles: "Выбрать файлы", noFiles: "Файлы не выбраны", clearFiles: "Удалить вложения", submit: "Отправить заявку", website: "Сайт",
+    help: "Свяжитесь со студией по", emailLink: "электронной почте", or: "или в", panel: "Связаться с проектной командой",
+    promise: "В течение 24 часов обсудим возможность изготовления и состав работ. Перед передачей чертежей можем подписать соглашение о конфиденциальности (NDA).",
+    whatsapp: "Написать в WhatsApp", telegram: "Написать в Telegram", fullBrief: "Заполнить подробное техническое задание",
+    invalidName: "Укажите ваше имя.", invalidEmail: "Укажите действительный адрес рабочей почты.",
+    invalidBrief: "Укажите город или страну и кратко опишите проект.", invalidScope: "Выберите тип проекта.",
+    unavailable: "Не удалось загрузить проверку безопасности. Попробуйте ещё раз или свяжитесь со студией.",
+    security: "Перед отправкой пройдите проверку безопасности.", sending: "Отправляем заявку…",
+    success: "Мы получили вашу заявку. Номер обращения — ", failure: "Подтверждение доставки не получено. Перед повторной отправкой уточните в студии, получена ли заявка.",
+  },
+};
 
 let challengeScript;
 function loadTurnstile() {
@@ -91,66 +126,117 @@ function placeProjectControls(host, signal) {
 function mountQuickInquiry(host) {
   const route = host.dataset.route;
   const config = settings[route];
+  let language;
+  let t;
   const whatsapp = "https://wa.me/8613317178019?text=" +
     encodeURIComponent(config.greeting + "\nhttps://weieryangart.com" + config.path);
   const fullBrief = "/commission/?route=" + route + "#project-details";
-  const options = scopes.map(([slug, label]) =>
-    `<option data-slug="${slug}"${slug === config.scope ? " selected" : ""}>${label}</option>`).join("");
+  const options = scopes.map(([slug]) =>
+    `<option data-slug="${slug}"${slug === config.scope ? " selected" : ""}></option>`).join("");
   host.innerHTML = `
-    <h2 id="quick-review-heading">Quick Project Review</h2>
+    <h2 id="quick-review-heading" data-quick-text="heading"></h2>
     <div class="quick-review-layout">
       <form class="quick-review-form" aria-labelledby="quick-review-heading" novalidate>
         <fieldset class="quick-review-fields">
-          <label>Name *<input name="name" required maxlength="160" autocomplete="name"></label>
-          <label>Business Email *<input type="email" name="email" required maxlength="240" autocomplete="email"></label>
-          <label class="quick-wide">Project Setting / Scope *
-            <select name="projectType" required>${options}</select>
+          <label><span data-quick-text="name"></span><input name="name" required maxlength="160" autocomplete="name"></label>
+          <label><span data-quick-text="email"></span><input type="email" name="email" required maxlength="240" autocomplete="email"></label>
+          <label class="quick-wide"><span data-quick-text="scope"></span>
+            <span class="quick-scope-control">
+              <select name="projectType" required>${options}</select>
+              <span class="quick-scope-selection" aria-hidden="true"></span>
+            </span>
           </label>
-          <label class="quick-wide">City / State &amp; Brief *
-            <textarea name="brief" required maxlength="5000" rows="3" placeholder="e.g. Miami, FL — 4.5m mirror stainless lobby piece, target Q4 2026"></textarea>
+          <label class="quick-wide"><span data-quick-text="brief"></span>
+            <textarea name="brief" required maxlength="5000" rows="3"></textarea>
           </label>
-          <label class="quick-wide">Drawing or Site Photo (Optional)
-            <input type="file" name="files" accept="${attachmentAccept}" multiple aria-describedby="quick-file-hint">
-            <span class="quick-file-hint" id="quick-file-hint">Up to 5 files · PDF/JPG/PNG/WEBP/DWG · 10 MB/file, 15 MB total</span>
+          <label class="quick-wide"><span data-quick-text="files"></span>
+            <span class="quick-upload">
+              <input type="file" name="files" accept="${attachmentAccept}" multiple aria-describedby="quick-file-hint">
+              <span aria-hidden="true" data-quick-text="chooseFiles"></span><span class="quick-file-names" aria-hidden="true"></span>
+            </span>
+            <span class="quick-file-hint" id="quick-file-hint" data-quick-text="fileHint"></span>
           </label>
-          <button type="button" class="quick-clear-files" hidden>Remove attachments</button>
+          <button type="button" class="quick-clear-files" data-quick-text="clearFiles" hidden></button>
         </fieldset>
-        <label hidden aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label hidden aria-hidden="true"><span data-quick-text="website"></span><input name="website" tabindex="-1" autocomplete="off"></label>
         <div class="quick-challenge"></div>
-        <button type="submit" class="quick-submit">Request project review</button>
+        <button type="submit" class="quick-submit" data-quick-text="submit"></button>
         <p class="quick-message" role="status" aria-live="polite" aria-atomic="true"></p>
-        <p class="quick-help" hidden>Contact the studio by <a href="mailto:tangkelian@weieryang.com">email</a> or
+        <p class="quick-help" hidden><span data-quick-text="help"></span> <a href="mailto:tangkelian@weieryang.com" data-quick-text="emailLink"></a> <span data-quick-text="or"></span>
           <a href="${whatsapp}" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel">WhatsApp</a>.</p>
       </form>
-      <aside class="quick-review-panel" aria-label="Contact the project team">
-        <p class="quick-promise">Preliminary fabrication &amp; scope review within 24 hours · NDA available before sharing drawings</p>
-        <a class="quick-whatsapp" href="${whatsapp}" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
-        <a class="quick-full-brief" href="${fullBrief}">Need full engineering specs? Open the full project brief</a>
+      <aside class="quick-review-panel">
+        <p class="quick-promise" data-quick-text="promise"></p>
+        <a class="quick-whatsapp" href="${whatsapp}" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel"><span data-quick-text="whatsapp"></span> <span aria-hidden="true">↗</span></a>
+        <a class="quick-full-brief" href="${fullBrief}" data-quick-text="fullBrief"></a>
       </aside>
     </div>
     <div class="quick-utilities"></div>`;
 
+  const telegramUrl = window.wyGetSiteConfig?.().telegramUrl;
+  if (telegramUrl) {
+    const link = document.createElement("a");
+    link.href = telegramUrl;
+    link.className = "quick-telegram";
+    link.dataset.channel = "telegram";
+    link.dataset.ctaLocation = "quick_inquiry_panel";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.dataset.quickText = "telegram";
+    host.querySelector(".quick-whatsapp").after(link);
+  }
   const form = host.querySelector("form");
   const { name, email, projectType, brief, files, website } = form.elements;
   const fields = form.querySelector("fieldset");
   const button = form.querySelector("button[type=submit]");
   const clearFiles = form.querySelector(".quick-clear-files");
+  const fileNames = form.querySelector(".quick-file-names");
+  const scopeSelection = form.querySelector(".quick-scope-selection");
   const message = form.querySelector(".quick-message");
   const help = form.querySelector(".quick-help");
   const challenge = form.querySelector(".quick-challenge");
   const listeners = new AbortController();
   const { signal } = listeners;
+  function showScope() { scopeSelection.textContent = projectType.selectedOptions[0]?.textContent || ""; }
+  function showFiles() { fileNames.textContent = Array.from(files.files, file => file.name).join(", ") || t.noFiles; }
+  projectType.addEventListener("change", showScope, { signal });
   placeProjectControls(host, signal);
   let widget;
   let rendering = false;
   let token = "";
   let submitting = false;
 
-  function status(text, kind = "") {
-    message.textContent = text;
+  let statusText = () => "";
+  function status(key, kind = "") {
+    statusText = typeof key === "function" ? key : () => t[key] || "";
+    message.textContent = statusText();
     message.dataset.kind = kind;
     help.hidden = kind !== "delivery" && kind !== "security";
   }
+  function validateFields() {
+    name.setCustomValidity(name.value.trim() ? "" : t.invalidName);
+    email.setCustomValidity(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()) && !email.validity.typeMismatch ? "" : t.invalidEmail);
+    projectType.setCustomValidity(projectType.value ? "" : t.invalidScope);
+    brief.setCustomValidity(brief.value.trim() ? "" : t.invalidBrief);
+    files.setCustomValidity(attachmentError(files.files, language));
+  }
+  function localize() {
+    const next = document.documentElement.lang.toLowerCase().split("-")[0] === "ru" ? "ru" : "en";
+    if (next === language) return;
+    language = host.lang = next;
+    t = copy[next];
+    for (const node of host.querySelectorAll("[data-quick-text]")) node.textContent = t[node.dataset.quickText];
+    scopes.forEach(([, en, ru], index) => { projectType.options[index].textContent = next === "ru" ? ru : en; });
+    brief.placeholder = t.example;
+    host.querySelector(".quick-review-panel").setAttribute("aria-label", t.panel);
+    showScope();
+    showFiles();
+    if (message.dataset.kind === "invalid") validateFields();
+    message.textContent = statusText();
+  }
+  localize();
+  const languageObserver = new MutationObserver(localize);
+  languageObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   function refreshAttribution() {
     const attr = readAttribution();
     syncFormHiddenFields(form, attr);
@@ -179,11 +265,11 @@ function mountQuickInquiry(host) {
         "timeout-callback"() { token = ""; },
         "error-callback"() {
           token = "";
-          status("The security check is unavailable. Try again or contact the studio.", "security");
+          status("unavailable", "security");
         },
       });
     } catch {
-      if (!signal.aborted) status("The security check is unavailable. Try again or contact the studio.", "security");
+      if (!signal.aborted) status("unavailable", "security");
     } finally {
       rendering = false;
     }
@@ -202,13 +288,15 @@ function mountQuickInquiry(host) {
     if (message.dataset.kind !== "security") status("");
   }, { signal });
   files.addEventListener("change", () => {
-    const error = attachmentError(files.files);
+    const error = attachmentError(files.files, language);
     files.setCustomValidity(error);
+    showFiles();
     clearFiles.hidden = files.files.length === 0;
-    status(error, error ? "invalid" : "");
+    status(() => attachmentError(files.files, language), error ? "invalid" : "");
   }, { signal });
   clearFiles.addEventListener("click", () => {
     files.value = "";
+    showFiles();
     files.setCustomValidity("");
     clearFiles.hidden = true;
     status("");
@@ -219,17 +307,14 @@ function mountQuickInquiry(host) {
     event.preventDefault();
     if (submitting) return;
     const attr = refreshAttribution();
-    name.setCustomValidity(name.value.trim() ? "" : "Enter your name.");
-    email.setCustomValidity(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()) ? "" : "Enter a valid business email address.");
-    brief.setCustomValidity(brief.value.trim() ? "" : "Enter your city or state and a short project brief.");
-    files.setCustomValidity(attachmentError(files.files));
+    validateFields();
     if (!form.reportValidity()) {
-      status(form.querySelector(":invalid:not(fieldset)").validationMessage, "invalid");
+      status(() => form.querySelector(":invalid:not(fieldset)")?.validationMessage || "", "invalid");
       return;
     }
     if (!token) {
       ensureChallenge();
-      status("Complete the security check before sending your project.", "security");
+      status("security", "security");
       return;
     }
 
@@ -252,7 +337,7 @@ function mountQuickInquiry(host) {
 
     submitting = fields.disabled = button.disabled = true;
     form.setAttribute("aria-busy", "true");
-    status("Sending your project brief…");
+    status("sending");
     try {
       const confirmed = await sendConfirmedInquiry(inquiryEndpoint, data);
       pushInquirySubmitSuccess({
@@ -261,11 +346,13 @@ function mountQuickInquiry(host) {
         projectType: selected.dataset.slug, email: emailValue,
       });
       form.reset();
+      showScope();
+      showFiles();
       clearFiles.hidden = true;
       refreshAttribution();
-      status("Your project brief was received. Reference " + confirmed.reference + ".", "success");
+      status(() => t.success + confirmed.reference + ".", "success");
     } catch {
-      status("Delivery could not be confirmed. Contact the studio to check before sending again.", "delivery");
+      status("failure", "delivery");
     } finally {
       submitting = fields.disabled = button.disabled = false;
       form.removeAttribute("aria-busy");
@@ -276,6 +363,7 @@ function mountQuickInquiry(host) {
 
   return () => {
     listeners.abort();
+    languageObserver.disconnect();
     observer.disconnect();
     if (widget != null) window.turnstile?.remove(widget);
   };
