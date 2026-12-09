@@ -1,5 +1,4 @@
-// Register outbound campaign names here before sharing new links. These values
-// are the only URL-derived source/campaign labels allowed in custom events.
+// Existing campaign and creative registries remain available to reporting consumers.
 export const attributionSources = Object.freeze([
   "whatsapp", "email-sig", "cold-email", "catalog-pdf", "alibaba",
   "tradeshow", "parcel-insert", "linkedin", "youtube", "reddit",
@@ -13,10 +12,6 @@ export const attributionCampaignRegistry = Object.freeze([
 export const attributionCampaigns = Object.freeze(attributionCampaignRegistry.map(campaign => campaign.code));
 export const attributionSessionKey = "weieryang-attribution-v2";
 export const attributionSnapshotKey = "weieryang-attribution-v3";
-export const inquiryAttributionFieldNames = Object.freeze([
-  "landingPath", "referrerHost", "utmSource", "utmMedium", "utmCampaign", "utmId", "utmContent", "utmTerm", "fbclid",
-  "firstLandingPath", "firstReferrerHost", "firstUtmSource", "firstUtmMedium", "firstUtmCampaign",
-]);
 
 // These are local advertising/creative codes, not invented Meta account IDs.
 // Register real campaign/ad mappings before distributing links for a new test.
@@ -26,11 +21,9 @@ export const attributionAds = Object.freeze([
   { code: "tree-canopy", variants: ["tree-canopy", "tree-canopy-a", "tree-canopy-b"] },
   { code: "bird-landmark", variants: ["bird-landmark", "bird-landmark-a", "bird-landmark-b"] },
 ].map(ad => Object.freeze({ code: ad.code, variants: Object.freeze(ad.variants) })));
-const advertisingCampaigns = new Set(attributionCampaignRegistry.filter(campaign => campaign.registeredAds).map(campaign => campaign.code));
 const paidSources = new Set(["google", "bing", "facebook", "instagram", "meta", "linkedin", "youtube", "reddit"]);
 const paidMedia = new Set(["cpc", "paid-social", "paid_social"]);
 
-const media = ["referral", "cpc", "email", "social", "organic", "paid-social", "paid_social"];
 // Public analytics runs this dependency-free module independently of React.
 export const analyticsProductSlugs = Object.freeze([
   "mirror-lobby-sculpture", "vertical-atrium-sculpture", "tree-canopy-sculpture", "bird-landmark-sculpture",
@@ -50,23 +43,6 @@ export function analyticsProductSlug(pathname) {
   return match && analyticsProductSlugs.includes(match[1]) ? match[1] : "";
 }
 
-function enumValue(value, values) {
-  if (typeof value !== "string") return "";
-  const normalized = value.trim().toLowerCase();
-  return values.includes(normalized) ? normalized : "";
-}
-
-function registeredAd(input, campaign) {
-  if (!advertisingCampaigns.has(campaign)) return { utmId: "", utmContent: "" };
-  const id = typeof input.utmId === "string" ? input.utmId : "";
-  const content = typeof input.utmContent === "string" ? input.utmContent : "";
-  const ad = id ? attributionAds.find(ad => ad.code === id) : attributionAds.find(ad => ad.variants.includes(content));
-  return {
-    utmId: ad?.code || "",
-    utmContent: ad?.variants.includes(content) ? content : "",
-  };
-}
-
 export function safePagePath(value) {
   if (typeof value !== "string" || value.length > 300 || !/^\/(?!\/)[a-z0-9/_-]*(?:index\.html)?$/i.test(value)) return "";
   return value;
@@ -80,81 +56,158 @@ export function safeInterestRoute(value) {
   return typeof value === "string" && interestRoutes.has(value) ? value : "";
 }
 
-export function sanitizeAttribution(value, fallbackPath = "") {
-  const input = value && typeof value === "object" && !Array.isArray(value) ? value : {};
-  const referrer = typeof input.referrerHost === "string" ? input.referrerHost.toLowerCase() : "";
-  const campaign = enumValue(input.utmCampaign, attributionCampaigns);
-  return {
-    landingPath: safePagePath(input.landingPath) || safePagePath(fallbackPath),
-    referrerHost: referrer.length <= 120 && /^(?:[a-z0-9-]+\.)+[a-z]{2,}$/i.test(referrer) ? referrer : "",
-    utmSource: enumValue(input.utmSource, attributionSources),
-    utmMedium: enumValue(input.utmMedium, media),
-    utmCampaign: campaign,
-    ...registeredAd(input, campaign),
-    // No keyword/free-text taxonomy is registered. Keep this legacy field
-    // empty rather than leaking a person's search or project text.
-    utmTerm: "",
-    fbclid: typeof input.fbclid === "string" && /^[a-z0-9._-]{1,500}$/i.test(input.fbclid) ? input.fbclid : "",
-  };
+const attributionLifetime = 90 * 24 * 60 * 60 * 1000;
+export const attributionStorageKey = "weieryang-attribution-v4";
+const queryNames = {
+  gclid: "gclid", gbraid: "gbraid", wbraid: "wbraid", fbclid: "fbclid",
+  utm_source: "utmSource", utm_medium: "utmMedium", utm_campaign: "utmCampaign",
+  utm_term: "utmTerm", utm_content: "utmContent", utm_id: "utmId",
+};
+const formFieldNames = [
+  "gclid", "gbraid", "wbraid", "utm_source", "utm_medium", "utm_campaign",
+  "utm_term", "utm_content", "landing_page", "referrer",
+];
+export const inquiryAttributionFieldNames = Object.freeze([
+  "landingPath", "referrerHost", "utmSource", "utmMedium", "utmCampaign", "utmId", "utmContent", "utmTerm", "fbclid",
+  "firstLandingPath", "firstReferrerHost", "firstUtmSource", "firstUtmMedium", "firstUtmCampaign",
+  ...formFieldNames, "utm_id",
+]);
+
+function cleanText(value, limit) {
+  return typeof value === "string" ? value.replace(/[\u0000-\u001f\u007f-\u009f]/g, "").trim()
+    .slice(0, limit).replace(/[\uD800-\uDFFF]/gu, "") : "";
 }
 
-export function captureAttribution(href, referrer = "") {
-  let url;
-  try { url = new URL(href); } catch { return sanitizeAttribution({}); }
-  let referrerHost = "";
+function httpUrl(value) {
   try {
-    const previous = new URL(referrer);
-    if (previous.origin !== url.origin) referrerHost = previous.hostname;
-  } catch { /* An absent or malformed referrer must not discard the campaign. */ }
-  return sanitizeAttribution({
-    landingPath: url.pathname, referrerHost,
-    ...Object.fromEntries(["source", "medium", "campaign", "id", "content", "term"].map(key => [
-      `utm${key[0].toUpperCase()}${key.slice(1)}`, url.searchParams.get(`utm_${key}`) || "",
-    ])),
-    fbclid: url.searchParams.get("fbclid") || "",
-  });
-}
-
-export function readAttribution(href, referrer = "", storage) {
-  const current = captureAttribution(href, referrer);
-  let firstTouch = current;
-  let latestPaid = null;
-  try {
-    const saved = parseSnapshot(storage?.getItem(attributionSnapshotKey));
-    const legacy = parseSnapshot(storage?.getItem(attributionSessionKey));
-    if (saved?.version === 3 && saved.firstTouch && typeof saved.firstTouch === "object" && !Array.isArray(saved.firstTouch)) {
-      firstTouch = sanitizeAttribution(saved.firstTouch, current.landingPath);
-      latestPaid = isValidPaidAttribution(saved.latestPaid) ? sanitizeAttribution(saved.latestPaid) : null;
-    } else if (legacy) {
-      firstTouch = sanitizeAttribution(legacy, current.landingPath);
-      latestPaid = isValidPaidAttribution(firstTouch) ? firstTouch : null;
-    }
-  } catch { /* Attribution never prevents a visitor from submitting a brief. */ }
-  if (isValidPaidAttribution(current)) latestPaid = current;
-  try {
-    // Preserve the legacy first-touch contract as well as the v3 journey.
-    storage?.setItem(attributionSessionKey, JSON.stringify(firstTouch));
-    storage?.setItem(attributionSnapshotKey, JSON.stringify({ version: 3, firstTouch, latestPaid }));
-  } catch { /* Blocked/quota-limited storage must not block the inquiry. */ }
-  return { ...firstTouch, firstTouch, latestPaid };
-}
-
-function parseSnapshot(raw) {
-  try {
-    const value = JSON.parse(raw || "null");
-    return value && typeof value === "object" && !Array.isArray(value) ? value : null;
+    const url = new URL(value);
+    return /^https?:$/.test(url.protocol) ? url : null;
   } catch { return null; }
 }
 
+export function sanitizeAttribution(value, fallbackPath = "") {
+  const input = value || {};
+  const landing = httpUrl(input.landing_page);
+  const previous = httpUrl(input.referrer);
+  const external = previous && previous.origin !== landing?.origin ? previous : null;
+  const path = cleanText(input.landingPath || landing?.pathname || fallbackPath, 500);
+  const host = cleanText(input.referrerHost, 253).toLowerCase();
+  const fields = {
+    landing_page: cleanText(landing?.href, 500),
+    referrer: cleanText(external?.href, 500),
+    landingPath: /^\/(?!\/)/.test(path) ? path : "",
+    referrerHost: external?.hostname || (!previous && /^[a-z0-9.:[\]-]+$/i.test(host) ? host : ""),
+  };
+  for (const [name, legacyName] of Object.entries(queryNames)) {
+    fields[name] = fields[legacyName] = cleanText(input[name] ?? input[legacyName], name.startsWith("utm_") ? 256 : 500);
+  }
+  return fields;
+}
+
+export function captureAttribution(href, referrer = "") {
+  const url = httpUrl(href);
+  if (!url) return sanitizeAttribution({});
+  return sanitizeAttribution({
+    landing_page: url.href, landingPath: url.pathname, referrer,
+    ...Object.fromEntries(Object.keys(queryNames).map(name => [name, url.searchParams.get(name)])),
+  });
+}
+
+function browserStorage(name) {
+  try { return globalThis.window?.[name]; } catch { return null; }
+}
+
+function readStored(store, key) {
+  try { return JSON.parse(store?.getItem(key) || "null"); } catch { return null; }
+}
+
+function persist(store, serialized, migrated) {
+  try {
+    if (store && store.getItem(attributionStorageKey) !== serialized) store.setItem(attributionStorageKey, serialized);
+    if (migrated) {
+      store?.removeItem(attributionSnapshotKey);
+      store?.removeItem(attributionSessionKey);
+    }
+  } catch { /* Each storage can fail independently. */ }
+}
+
+function validRecord(record, now) {
+  return record?.version === 4 && record.firstTouch && Number.isFinite(record.savedAt) &&
+    record.savedAt <= now && record.expiresAt === record.savedAt + attributionLifetime && record.expiresAt > now;
+}
+
+function mergeCampaign(base, incoming) {
+  const merged = { ...base };
+  for (const [name, legacyName] of Object.entries(queryNames)) {
+    if (incoming[name]) merged[name] = merged[legacyName] = incoming[name];
+  }
+  return merged;
+}
+
+function migrateSession(store, entry) {
+  const journey = readStored(store, attributionSnapshotKey);
+  const legacy = journey?.firstTouch || readStored(store, attributionSessionKey);
+  if (!legacy?.landingPath) return null;
+  const firstTouch = sanitizeAttribution(legacy);
+  const entryUrl = httpUrl(entry.landing_page);
+  if (firstTouch.landingPath && entryUrl) {
+    firstTouch.landing_page = firstTouch.landingPath === entry.landingPath ? entry.landing_page :
+      cleanText(httpUrl(entryUrl.origin + firstTouch.landingPath)?.href, 500);
+  }
+  return { ...mergeCampaign(firstTouch, sanitizeAttribution(journey?.latestPaid)), firstTouch };
+}
+
+// Apply a document's query once. An older open tab must not replay its click ID
+// when it reads a newer campaign from another tab to submit a form.
+let documentHref;
+let memoryRecord;
+export function readAttribution(
+  href = globalThis.window?.location.href, referrer = globalThis.document?.referrer || "",
+  session = browserStorage("sessionStorage"), local = browserStorage("localStorage"),
+) {
+  const now = Date.now();
+  const currentPage = Boolean(href && href === globalThis.window?.location.href);
+  const localRecord = readStored(local, attributionStorageKey);
+  const sessionRecord = readStored(session, attributionStorageKey);
+  const saved = [localRecord, sessionRecord, currentPage && memoryRecord]
+    .filter(record => validRecord(record, now)).sort((a, b) => b.savedAt - a.savedAt)[0];
+  const entry = captureAttribution(href, referrer);
+  // Legacy records have no clock. Import them once, never over an expired v4 record.
+  const migrated = !saved && !localRecord && !sessionRecord && migrateSession(session, entry);
+  const prior = saved || migrated;
+  const firstTouch = prior ? sanitizeAttribution(prior.firstTouch) : entry;
+  const previous = prior ? sanitizeAttribution(prior) : entry;
+  const freshQuery = (!currentPage || href !== documentHref || !saved) &&
+    Object.keys(queryNames).some(name => entry[name] && entry[name] !== previous[name]);
+  const effective = freshQuery ? mergeCampaign(previous, entry) : previous;
+  const savedAt = saved && !freshQuery ? saved.savedAt : now;
+  const record = { version: 4, savedAt, expiresAt: savedAt + attributionLifetime, ...effective, firstTouch };
+  const serialized = JSON.stringify(record);
+  persist(local, serialized, migrated);
+  persist(session, serialized, migrated);
+  if (currentPage) {
+    documentHref = href;
+    memoryRecord = record;
+  }
+  return { ...record, firstTouch: { ...firstTouch }, latestPaid: isValidPaidAttribution(effective) ? { ...effective } : null };
+}
+
+export const getAttribution = readAttribution;
+
 export function isValidPaidAttribution(value) {
   const safe = sanitizeAttribution(value);
-  return paidSources.has(safe.utmSource) && paidMedia.has(safe.utmMedium) && Boolean(safe.utmCampaign);
+  return Boolean(safe.gclid || safe.gbraid || safe.wbraid ||
+    (paidSources.has(safe.utmSource.toLowerCase()) && paidMedia.has(safe.utmMedium.toLowerCase()) && safe.utmCampaign));
 }
 
 export function effectiveAttribution(value) {
-  return isValidPaidAttribution(value?.latestPaid)
-    ? sanitizeAttribution(value.latestPaid)
-    : sanitizeAttribution(value?.firstTouch || value);
+  if (value?.version === 4) return sanitizeAttribution(value);
+  return sanitizeAttribution(value?.latestPaid || value?.firstTouch || value);
+}
+
+export function getFormFields(value = readAttribution()) {
+  const fields = effectiveAttribution(value);
+  return Object.fromEntries(formFieldNames.map(name => [name, fields[name]]));
 }
 
 export function inquiryAttributionFields(value) {
@@ -167,6 +220,52 @@ export function inquiryAttributionFields(value) {
     firstUtmMedium: first.utmMedium,
     firstUtmCampaign: first.utmCampaign,
   };
+}
+
+export function syncFormHiddenFields(formEl, value) {
+  if (!formEl?.matches?.("form")) return;
+  for (const [name, fieldValue] of Object.entries(getFormFields(value))) {
+    let input = formEl.querySelector('input[type="hidden"][name="' + name + '"]');
+    if (!input) {
+      input = formEl.ownerDocument.createElement("input");
+      input.type = "hidden";
+      input.name = name;
+      formEl.appendChild(input);
+    }
+    input.value = fieldValue;
+  }
+}
+
+export function appendToFormData(formData, value = readAttribution()) {
+  const fields = inquiryAttributionFields(value);
+  for (const name of inquiryAttributionFieldNames) formData.set(name, fields[name]);
+  return formData;
+}
+
+function normalizedPhone(phone) {
+  const number = (phone || "").trim().replace(/\s*(?:ext\.?|x|#)\s*\d+$/i, "");
+  const digits = number.replace(/^00/, "").replace(/\D/g, "");
+  return digits ? (/^(?:\+|00)/.test(number) ? "+" : "") + digits : undefined;
+}
+
+export function pushInquirySubmitSuccess({ formType, pagePath, route, projectType, email, phone } = {}) {
+  if (formType !== "commission_full" && formType !== "landing_quick") return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "wy_inquiry_submit_success",
+    form_type: formType,
+    page_path: pagePath || window.location.pathname,
+    route: cleanText(route || new URLSearchParams(window.location.search).get("route"), 256),
+    project_type: projectType || "",
+    user_data: { email: (email || "").trim().toLowerCase(), phone_number: normalizedPhone(phone) },
+  });
+}
+
+if (typeof window !== "undefined") {
+  window.wyAttribution = Object.freeze({
+    readAttribution, getAttribution, getFormFields, syncFormHiddenFields, appendToFormData, pushInquirySubmitSuccess,
+  });
+  readAttribution();
 }
 
 export function analyticsAttribution(value) {
