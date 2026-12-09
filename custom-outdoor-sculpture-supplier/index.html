@@ -273,6 +273,8 @@
     #first-meeting { scroll-margin-top: 96px; }
     @media (max-width: 760px) { .wy-meeting { grid-template-columns: 1fr; } }
   </style>
+<link rel="stylesheet" href="/quick-inquiry.css">
+  <script type="module" src="/quick-inquiry.js"></script>
 <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
 </head>
 <body>
@@ -288,9 +290,10 @@
         <p data-project-intro>As your custom sculpture supplier, weieryang can fabricate from authorized drawings or develop an original design with your team. Our factory in China accepts commissions for individual pieces as well as project packages.</p>
         <p class="wy-date">Updated November 24, 2026</p>
         <div class="wy-actions">
-          <a class="wy-button" href="/commission/?route=custom-sculpture#project-details">Discuss my sculpture project</a>
+          <a class="wy-button" href="#quick-project-review">Request a quick project review</a>
           <a class="wy-button secondary" href="#first-meeting">Prepare for a first meeting</a>
         </div>
+        <a class="quick-full-brief" href="/commission/?route=custom-sculpture#project-details">Need full engineering specs? Open the full project brief</a>
       </div>
       <figure class="wy-hero-figure">
         <img src="/seo-media/wave-roundabout-sculpture-daylight.webp" srcset="/seo-media/wave-roundabout-sculpture-daylight-480w.webp 480w, /seo-media/wave-roundabout-sculpture-daylight-640w.webp 640w, /seo-media/wave-roundabout-sculpture-daylight-960w.webp 960w, /seo-media/wave-roundabout-sculpture-daylight.webp 1600w" sizes="(max-width: 900px) 90vw, 480px" alt="White wave-shaped sculpture across the centre of a roundabout, seen from above in daylight" width="1600" height="994" loading="eager" decoding="async" fetchpriority="high" />
@@ -392,6 +395,16 @@
         </figure>
       </div>
     </section>
+
+    <section id="quick-project-review" class="quick-inquiry" aria-labelledby="quick-review-heading">
+        <wy-quick-inquiry data-route="custom-sculpture">
+          <h2 id="quick-review-heading">Quick Project Review</h2>
+          <p>Preliminary fabrication &amp; scope review within 24 hours · NDA available before sharing drawings</p>
+          <p><a href="mailto:tangkelian@weieryang.com">Email your project brief</a></p>
+          <a class="quick-whatsapp" href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20an%20OEM%20%2F%20ODM%20custom%20outdoor%20sculpture%20project.%0Ahttps%3A%2F%2Fweieryangart.com%2Fcustom-outdoor-sculpture-supplier%2F" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel">Chat on WhatsApp</a>
+          <a class="quick-full-brief" href="/commission/?route=custom-sculpture#project-details">Need full engineering specs? Open the full project brief</a>
+        </wy-quick-inquiry>
+      </section>
 
     <section class="wy-section">
       <span class="wy-kicker">Best-fit projects</span>

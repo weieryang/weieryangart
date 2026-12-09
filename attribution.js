@@ -159,7 +159,7 @@ function migrateSession(store, entry) {
 
 // Apply a document's query once. An older open tab must not replay its click ID
 // when it reads a newer campaign from another tab to submit a form.
-let documentHref;
+let documentCampaignUrl;
 let memoryRecord;
 export function readAttribution(
   href = globalThis.window?.location.href, referrer = globalThis.document?.referrer || "",
@@ -177,7 +177,9 @@ export function readAttribution(
   const prior = saved || migrated;
   const firstTouch = prior ? sanitizeAttribution(prior.firstTouch) : entry;
   const previous = prior ? sanitizeAttribution(prior) : entry;
-  const freshQuery = (!currentPage || href !== documentHref || !saved) &&
+  // A same-page form anchor keeps the same campaign, even after another tab updated it.
+  const campaignUrl = currentPage ? href.split("#", 1)[0] : href;
+  const freshQuery = (!currentPage || campaignUrl !== documentCampaignUrl || !saved) &&
     Object.keys(queryNames).some(name => entry[name] && entry[name] !== previous[name]);
   const effective = freshQuery ? mergeCampaign(previous, entry) : previous;
   const savedAt = saved && !freshQuery ? saved.savedAt : now;
@@ -186,7 +188,7 @@ export function readAttribution(
   persist(local, serialized, migrated);
   persist(session, serialized, migrated);
   if (currentPage) {
-    documentHref = href;
+    documentCampaignUrl = campaignUrl;
     memoryRecord = record;
   }
   return { ...record, firstTouch: { ...firstTouch }, latestPaid: isValidPaidAttribution(effective) ? { ...effective } : null };

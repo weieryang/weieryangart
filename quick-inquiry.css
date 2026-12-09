@@ -1,0 +1,195 @@
+#quick-project-review {
+  --review-line: #49453e;
+  --review-ink: #f4eee5;
+  --review-muted: #c6beb4;
+  --review-accent: #f2a487;
+  color: var(--review-ink);
+  background: #151512;
+  border: 1px solid var(--review-line);
+  padding: clamp(22px, 3.6vw, 52px);
+  margin-block: clamp(32px, 5vw, 72px);
+  scroll-margin-top: calc(var(--header-height, 78px) + 16px);
+  text-align: start;
+}
+
+wy-quick-inquiry { display: block; }
+#quick-project-review [hidden] { display: none; }
+#quick-project-review h2 {
+  margin: 0 0 clamp(18px, 2.2vw, 32px);
+  font: 400 clamp(38px, 5vw, 68px)/1 "Bebas Neue", Impact, sans-serif;
+  color: var(--review-ink);
+  letter-spacing: -.015em;
+}
+.quick-review-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 4.2vw, 64px);
+}
+.quick-review-form, .quick-review-fields, .quick-review-fields label { min-width: 0; }
+.quick-review-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 16px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.quick-review-fields label {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.quick-wide { grid-column: 1 / -1; }
+.quick-review-fields :is(input, select, textarea) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #777167;
+  border-radius: 3px;
+  color: var(--review-ink);
+  background: #0f100e;
+  color-scheme: dark;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 400;
+}
+.quick-review-fields textarea { resize: vertical; }
+.quick-review-fields textarea::placeholder { color: #a49f96; }
+.quick-review-fields input[type=file] { padding: 0; font-size: 14px; }
+.quick-review-fields input::file-selector-button {
+  min-height: 44px;
+  padding: 8px 14px;
+  margin-inline-end: 12px;
+  border: 0;
+  border-inline-end: 1px solid var(--review-line);
+  background: #302f29;
+  color: var(--review-ink);
+  font: inherit;
+  cursor: pointer;
+}
+.quick-file-hint { color: var(--review-muted); font-size: 12px; font-weight: 400; }
+.quick-clear-files {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 44px;
+  padding: 0 8px;
+  background: transparent;
+  border: 1px solid var(--review-line);
+  color: var(--review-ink);
+  font: inherit;
+  cursor: pointer;
+}
+.quick-challenge { margin-block-start: 16px; min-height: 65px; }
+.quick-submit, .quick-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  max-width: 100%;
+  padding: 9px 20px;
+  border: 0;
+  border-radius: 3px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 750;
+  cursor: pointer;
+}
+.quick-submit { margin-top: 12px; color: #23150e; background: var(--review-accent); }
+.quick-submit:hover { background: #ffb69a; }
+.quick-submit:disabled { opacity: .65; cursor: progress; }
+.quick-review-panel {
+  min-width: 0;
+  padding: clamp(18px, 2.4vw, 34px);
+  background: #1c211c;
+  border: 1px solid #4b554a;
+  border-top: 3px solid #93b593;
+}
+#quick-project-review .quick-promise {
+  margin: 0 0 18px;
+  font-size: clamp(19px, 1.8vw, 26px);
+  font-weight: 550;
+  line-height: 1.45;
+  color: var(--review-ink);
+}
+#quick-project-review .quick-whatsapp { background: #a9d1a6; color: #14291a; text-decoration: none; }
+#quick-project-review .quick-whatsapp:hover { background: #c1e5be; }
+.quick-full-brief {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 44px;
+  max-width: 100%;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+.quick-review-panel .quick-full-brief { margin-top: 14px; border-top: 1px solid #495346; padding-top: 12px; }
+#quick-project-review .quick-full-brief, .quick-review-layout .quick-help a,
+.secondary-hero .quick-full-brief, .wy-hero .quick-full-brief { color: #edb195; }
+#quick-project-review :is(a, input, select, textarea, button):focus-visible,
+a.quick-full-brief:focus-visible { outline: 3px solid #ffd3a8; outline-offset: 3px; }
+.quick-review-form .quick-message, .quick-review-form .quick-help {
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--review-muted);
+}
+.quick-message:empty { display: none; }
+.quick-review-form .quick-message[data-kind=success] { color: #b7ddb1; }
+.quick-review-form .quick-message:is([data-kind=delivery], [data-kind=invalid], [data-kind=security]) { color: #ffbeab; }
+.quick-help a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+.wy-hero .quick-full-brief { margin-top: 6px; }
+.quick-utilities:not(:empty) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid var(--review-line);
+  margin-top: 22px;
+  padding-top: 14px;
+}
+#quick-project-review .quick-utilities > :is(.wy-ads-consent, .wy-ads-settings, #wy-contact-rail) {
+  position: static;
+  transform: none;
+  max-width: 100%;
+  box-shadow: none;
+}
+#quick-project-review .quick-utilities .wy-ads-consent { width: min(100%, 480px); }
+body:not(:has(.mobile-menu.is-open, dialog[open])) #quick-project-review .quick-utilities > #wy-contact-rail {
+  display: block;
+  order: 1;
+}
+#quick-project-review .quick-utilities .wy-ads-consent h2 {
+  margin: 0 0 8px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .wy-page #quick-project-review { scroll-margin-top: 168px; }
+}
+@media (max-width: 760px) {
+  .quick-review-layout { grid-template-columns: minmax(0, 1fr); }
+  .quick-review-fields { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .quick-utilities:not(:empty) { display: grid; justify-content: stretch; justify-items: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(#quick-project-review) { scroll-behavior: auto; }
+}
+@media (max-width: 480px) {
+  #quick-project-review { padding-inline: 14px; }
+  .quick-review-fields select { padding-inline: 6px 0; }
+}
