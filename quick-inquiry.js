@@ -123,6 +123,39 @@ function placeProjectControls(host, signal) {
   }, { once: true });
 }
 
+// A confirmed receipt can be seen more than once. GTM also uses this reference
+// as the Ads transaction ID, so a replay cannot become a second conversion.
+const reportedInquiries = new Set();
+function reportConfirmedInquiry(reference, projectType, language, route, email) {
+  if (reportedInquiries.has(reference)) return;
+  reportedInquiries.add(reference);
+  try {
+    if (window.location.origin === "https://weieryangart.com" &&
+        window.wyAdsConsent?.getState?.().allowed === true) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "generate_lead",
+        event_id: reference,
+        form_name: "landing_quick",
+        project_type: projectType,
+        language,
+        user_data: null, // Clear contact details left by an earlier data-layer event.
+      });
+    }
+  } catch {
+    // A blocked analytics script must not change the delivery result.
+  }
+  try {
+    pushInquirySubmitSuccess({
+      formType: "landing_quick", pagePath: window.location.pathname,
+      route: new URLSearchParams(window.location.search).get("route") || route,
+      projectType, email,
+    });
+  } catch {
+    // Keep the confirmed reference visible even if another listener throws.
+  }
+}
+
 function mountQuickInquiry(host) {
   const route = host.dataset.route;
   const config = settings[route];
@@ -340,11 +373,7 @@ function mountQuickInquiry(host) {
     status("sending");
     try {
       const confirmed = await sendConfirmedInquiry(inquiryEndpoint, data);
-      pushInquirySubmitSuccess({
-        formType: "landing_quick", pagePath: window.location.pathname,
-        route: new URLSearchParams(window.location.search).get("route") || route,
-        projectType: selected.dataset.slug, email: emailValue,
-      });
+      reportConfirmedInquiry(confirmed.reference, selected.dataset.slug, language, route, emailValue);
       form.reset();
       showScope();
       showFiles();
