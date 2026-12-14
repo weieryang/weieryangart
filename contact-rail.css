@@ -98,6 +98,12 @@
 #wy-contact-rail .wy-wechat-status { font-size: 13px; }
 body:has(.wy-ads-consent:not([hidden]), .mobile-menu.is-open, dialog[open]) #wy-contact-rail { display: none; }
 
+@media (min-width: 861px) and (min-height: 541px) {
+  nav[aria-label="Sculpture buying guides"] {
+    margin-right: calc(60px + max(14px, env(safe-area-inset-right)));
+  }
+}
+
 @media (max-width: 860px), (max-height: 540px) {
   #wy-contact-rail {
     right: max(12px, env(safe-area-inset-right));

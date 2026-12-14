@@ -19,5 +19,9 @@ body:has(#wy-ads-consent-panel:not([hidden])):not(:has(.mobile-menu.is-open, dia
   body:has(#wy-ads-consent-panel:not([hidden])) #wy-contact-rail { bottom: calc(12px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 480px) { .wy-ads-consent { padding: 14px; } .wy-ads-consent button { flex: 1 1 auto; } }
+@media (max-width: 360px) {
+  .wy-ads-consent { padding: 10px; }
+  .wy-ads-consent button { flex-basis: 5rem; min-width: 44px; padding: 4px 6px; }
+}
 
 @media (max-width: 600px) { .wy-body #advertising-measurement { scroll-margin-top: 200px; } }
