@@ -197,6 +197,7 @@
         "@graph": [
           {
             "@type": "Organization",
+            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
             "name": "weieryang",
             "url": "https://weieryangart.com/",
@@ -325,6 +326,23 @@
                 }
               }
             ]
+          },
+          {
+            "@type": "VideoObject",
+            "@id": "https://weieryangart.com/stainless-steel-sculpture/#video-feathers-of-steel",
+            "name": "Feathers of Steel | Custom Stainless Steel Sculpture by WEIERYANG",
+            "description": "This 45-second film shows stainless steel polishing in WEIERYANG’s workshop, fabrication of a mirror-finished stainless steel sculpture for a hotel atrium, and cranes lifting wing segments into place on a flying-bird landmark in the Middle East.",
+            "thumbnailUrl": [
+              "https://weieryangart.com/seo-media/feathers-of-steel-video-poster.webp"
+            ],
+            "uploadDate": "2026-12-15T00:00:00Z",
+            "duration": "PT45S",
+            "contentUrl": "https://www.youtube.com/watch?v=MjAJjMAibc4",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/MjAJjMAibc4",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://weieryangart.com/#organization"
+            }
           }
         ]
       }
@@ -333,6 +351,8 @@
     <script type="module" crossorigin src="../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../assets/main-BKGOBvie.css">
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
+    <link rel="stylesheet" href="/video-embed.css">
+    <script defer src="/video-embed.js"></script>
 </head>
   <body style="margin:0;background:#0b0b09;color:#f0eee8">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV6T388X"
@@ -376,6 +396,24 @@
       <section>
         <h2>Compare the OEM quotation scope</h2>
         <ul><li>Separate client drawings, design development and fabrication approval stages</li><li>List packing, freight, delivery point and local installation responsibilities as included or excluded</li><li>Agree project-specific progress records, pre-packing checks and how changes will be approved</li></ul>
+      </section>
+      <section class="wy-video" data-project-video lang="en" dir="ltr" aria-labelledby="wy-video-title">
+        <div class="wy-video-stage" data-video-id="MjAJjMAibc4" data-video-title="Feathers of Steel | Custom Stainless Steel Sculpture by WEIERYANG" data-video-duration="45">
+          <img src="/seo-media/feathers-of-steel-video-poster.webp" srcset="/seo-media/feathers-of-steel-video-poster-640w.webp 640w, /seo-media/feathers-of-steel-video-poster-960w.webp 960w, /seo-media/feathers-of-steel-video-poster.webp 1280w"
+               sizes="(max-width: 920px) calc(100vw - 40px), 880px" width="1280" height="720" loading="lazy" decoding="async"
+               alt="Stainless steel wing segments and crane rigging at the Middle East plaza installation">
+          <button type="button" class="wy-video-trigger" aria-label="Play Feathers of Steel, 45 seconds">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3v18l15-9z"/></svg>
+          </button>
+          <span class="wy-video-duration">0:45</span>
+        </div>
+        <div class="wy-video-caption">
+          <div>
+            <h2 id="wy-video-title">Feathers of Steel</h2>
+            <p>See how WEIERYANG polishes stainless steel to a mirror finish for a hotel atrium sculpture.</p>
+          </div>
+          <a href="https://www.youtube.com/watch?v=MjAJjMAibc4" target="_blank" rel="noopener noreferrer">Watch on YouTube<span aria-hidden="true">↗</span></a>
+        </div>
       </section>
       <section class="stainless-approval section-shell" id="finish-approval-brief-static" aria-labelledby="stainless-approval-static-title">
     <header><p class="hero-eyebrow">Stainless steel OEM review</p><h2 id="stainless-approval-static-title">Prepare the finish review around the actual setting</h2><p>Use the installation setting to frame the sample request. Ask what the proposed reference represents, then record the review conditions and the decision it is intended to support.</p></header>
@@ -439,6 +477,7 @@
     const sourceHeading = root.querySelector('[data-project-heading]');
     const sourceIntro = root.querySelector('[data-project-intro]');
     const reading = root.querySelector('[data-project-reading]');
+    const video = root.querySelector('[data-project-video]');
     if (!sourceHeading || !sourceIntro || !reading) return;
     const title = sourceHeading.textContent.trim();
     const lead = sourceIntro.textContent.trim();
@@ -450,6 +489,8 @@
       scheduled = false;
       const main = root.querySelector('main.site-shell');
       if (!main) return;
+      const approval = main.querySelector(':scope > #finish-approval-brief');
+      if (video && approval && approval.previousElementSibling !== video) approval.before(video);
       const heading = main.querySelector('h1');
       if (!heading) return;
       const intro = heading.parentElement.querySelector('.hero-body') || heading.nextElementSibling;
