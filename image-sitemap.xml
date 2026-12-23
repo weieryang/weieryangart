@@ -90,6 +90,32 @@
     </image:image>
   </url>
   <url>
+    <loc>https://weieryangart.com/outdoor-metal-sculpture/</loc>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/reflective-loop-entrance-approach-view.webp</image:loc>
+      <image:caption>Entrance scene view. Mark the water’s edge, the sheltered face and the route a delivery crew could use to reach the center of the forecourt.</image:caption>
+      <image:title>Reflective Loop at an Entrance</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://weieryangart.com/modern-abstract-sculpture/</loc>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/application-warm-abstract-plinth.webp</image:loc>
+      <image:caption>Production study. The plain backdrop makes it easy to trace the outside edge of this compact form.</image:caption>
+      <image:title>Warm Curved Form on a Textured Plinth</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/application-gold-abstract-workshop.webp</image:loc>
+      <image:caption>WEIERYANG production record. Follow the curve from the broad opening to the narrow tips in this workshop view.</image:caption>
+      <image:title>Gold-Toned Abstract Form in the Workshop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/outdoor-intersecting-rings-plaza.webp</image:loc>
+      <image:caption>Plaza scene view. The crossing bands divide the sky into several smaller shapes. Compare these gaps with the continuous outline of the plinth study.</image:caption>
+      <image:title>Interlocking Rings on a Circular Plaza Base</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://weieryangart.com/public-art/</loc>
     <image:image>
       <image:loc>https://weieryangart.com/seo-media/middle-east-stainless-steel-landmark-installation.webp</image:loc>
@@ -434,6 +460,21 @@
       <image:caption>Tree-form reference: a complete view of the branching silhouette and its arrival-space context.</image:caption>
       <image:title>Gold-toned tree-form sculpture beside paving and a building under construction</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/application-reflective-horse-outdoors.webp</image:loc>
+      <image:caption>Outdoor view from a production study. Trace the raised forelegs against the trees and mark the width of the base on your site plan.</image:caption>
+      <image:title>Rearing Horse Sculpture on a Lawn</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/deer-pair-outdoor-figurative-silhouette.webp</image:loc>
+      <image:caption>Garden group view. The two outlines share a base. Check the gap between the antlers and nearby planting from both ends of the path.</image:caption>
+      <image:title>Paired Deer on a Shared Garden Plinth</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/outdoor-intersecting-rings-plaza.webp</image:loc>
+      <image:caption>Plaza view. Compare the openings between the rings with the single lobby loop below, then mark the view your entrance should preserve.</image:caption>
+      <image:title>Interlocking Rings on a Circular Plaza Base</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://weieryangart.com/sculptures/mirror-lobby-sculpture/</loc>
@@ -495,6 +536,55 @@
       <image:loc>https://weieryangart.com/seo-media/stainless-steel-wing-slat-installation.webp</image:loc>
       <image:caption>Construction-phase record: alignment and installation of repeated wing elements.</image:caption>
       <image:title>Repeated stainless steel wing elements being aligned during landmark installation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://weieryangart.com/sculptures/outdoor-horse-sculpture/</loc>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/application-reflective-horse-outdoors.webp</image:loc>
+      <image:caption>Outdoor view from a production study. Trace the raised forelegs against the trees and mark the width of the base on your site plan.</image:caption>
+      <image:title>Rearing Horse Sculpture on a Lawn</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/application-layered-horse-workshop.webp</image:loc>
+      <image:caption>WEIERYANG production record. Follow the layered edge of the neck down to the chest, then trace the gap below the raised leg.</image:caption>
+      <image:title>Layered Horse Profile in the Workshop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/winged-horse-workshop-three-quarter-pose.webp</image:loc>
+      <image:caption>Workshop production study. Both wings come into view from this angle. Mark the outer tip on each side of the horse.</image:caption>
+      <image:title>Winged Horse from a Three-Quarter Angle</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/winged-horse-workshop-feather-profile.webp</image:loc>
+      <image:caption>Workshop production study. In profile the nearer wing covers part of the far wing. Pick the feather rows that should remain distinct.</image:caption>
+      <image:title>Feather Profile of the Winged Horse</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://weieryangart.com/sculptures/deer-group-sculpture/</loc>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/deer-pair-outdoor-figurative-silhouette.webp</image:loc>
+      <image:caption>Garden group view. The two outlines share a base. Check the gap between the antlers and nearby planting from both ends of the path.</image:caption>
+      <image:title>Paired Deer on a Shared Garden Plinth</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://weieryangart.com/sculptures/open-ring-sculpture/</loc>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/outdoor-intersecting-rings-plaza.webp</image:loc>
+      <image:caption>Plaza view. Compare the openings between the rings with the single lobby loop below, then mark the view your entrance should preserve.</image:caption>
+      <image:title>Interlocking Rings on a Circular Plaza Base</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/lobby-loop-on-circular-base.webp</image:loc>
+      <image:caption>Lobby scene view. Follow the opening down to the top of the dark base. Compare the part of the room visible inside the loop with the view around it.</image:caption>
+      <image:title>Single Loop on a Circular Lobby Base</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/reflective-loop-entrance-approach-view.webp</image:loc>
+      <image:caption>Entrance scene view. Trace the inner edge of the loop against the doorway. Mark where a visitor turns before reaching this view.</image:caption>
+      <image:title>Reflective Loop at an Entrance</image:title>
     </image:image>
   </url>
   <url>
@@ -1138,6 +1228,19 @@
       <image:loc>https://weieryangart.com/seo-media/resort-entrance-canopy-sculpture-reference.webp</image:loc>
       <image:caption>Landscape study — crown diameter, clear height and the planting below.</image:caption>
       <image:title>Two canopy sculpture references showing gold forms among palms and red forms on a plaza under construction</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://weieryangart.com/insights/how-to-preserve-outdoor-sculptures/</loc>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/deer-pair-outdoor-figurative-silhouette.webp</image:loc>
+      <image:caption>Garden scene view. Keep one overall photograph of the group. Give the figures and the shared plinth separate entries in the care log.</image:caption>
+      <image:title>Paired Deer on a Shared Garden Plinth</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://weieryangart.com/seo-media/outdoor-intersecting-rings-plaza.webp</image:loc>
+      <image:caption>Plaza scene view. Use the bands of the circular base to locate a mark on a repeat photograph. Include the adjoining paving in the frame.</image:caption>
+      <image:title>Interlocking Rings on a Circular Plaza Base</image:title>
     </image:image>
   </url>
   <url>
