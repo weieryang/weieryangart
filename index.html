@@ -17,7 +17,7 @@
     <script>document.documentElement.classList.add("js","app-ready")</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="description" content="Weieryang Art is a factory-direct custom sculpture studio for hotels, lobbies and public spaces. 316L stainless steel, bronze &amp; stone — 1-day review." />
+    <meta name="description" content="Commission sculpture in stainless steel, bronze or stone for hotels and public spaces. Our factory in China accepts single pieces and project packages." />
     <meta name="theme-color" content="#0b0b09" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="preload" as="image" href="./seo-media/hero-plaza-night-v3.webp" fetchpriority="high" />
@@ -25,18 +25,18 @@
     <link rel="alternate" type="text/plain" href="https://weieryangart.com/llms.txt">
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WEIERYANG" />
-    <meta property="og:title" content="Weieryang Art | Custom Sculpture Factory for Hotels" />
-    <meta property="og:description" content="Weieryang Art is a factory-direct custom sculpture studio for hotels, lobbies and public spaces. 316L stainless steel, bronze &amp; stone — 1-day review." />
+    <meta property="og:title" content="Custom Sculpture Manufacturer for Hotels | WEIERYANG" />
+    <meta property="og:description" content="Commission sculpture in stainless steel, bronze or stone for hotels and public spaces. Our factory in China accepts single pieces and project packages." />
     <meta property="og:url" content="https://weieryangart.com/" />
     <meta property="og:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta property="og:image:alt" content="Reflective whale-form sculpture, suspended spheres and water basin in a glazed commercial interior" />
+    <meta property="og:image:alt" content="WEIERYANG logo beside a sculpture sketch and metal and stone finish samples" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Weieryang Art | Custom Sculpture Factory for Hotels" />
-    <meta name="twitter:description" content="Weieryang Art is a factory-direct custom sculpture studio for hotels, lobbies and public spaces. 316L stainless steel, bronze &amp; stone — 1-day review." />
+    <meta name="twitter:title" content="Custom Sculpture Manufacturer for Hotels | WEIERYANG" />
+    <meta name="twitter:description" content="Commission sculpture in stainless steel, bronze or stone for hotels and public spaces. Our factory in China accepts single pieces and project packages." />
     <meta name="twitter:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta name="twitter:image:alt" content="Reflective whale-form sculpture, suspended spheres and water basin in a glazed commercial interior" />
+    <meta name="twitter:image:alt" content="WEIERYANG logo beside a sculpture sketch and metal and stone finish samples" />
     <style>
       html.js .seo-static-frame {
         display: none;
@@ -197,21 +197,30 @@
         "@graph": [
           {
             "@type": "Organization",
-            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
-            "name": "weieryang",
+            "name": "WEIERYANG",
+            "alternateName": "Weieryang",
             "url": "https://weieryangart.com/",
-            "description": "weieryang manufactures custom sculptures in its own factory in China.",
+            "logo": "https://weieryangart.com/weieryang-logo.webp",
+            "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
             "email": "tangkelian@weieryang.com",
-            "telephone": "+86 133 1717 8019",
+            "telephone": "+86-133-1717-8019",
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "project inquiries",
               "email": "tangkelian@weieryang.com",
-              "telephone": "+86 133 1717 8019",
+              "telephone": "+86-133-1717-8019",
               "url": "https://wa.me/8613317178019",
               "availableLanguage": "English"
-            }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "CN"
+            },
+            "areaServed": "Worldwide",
+            "sameAs": [
+              "https://www.youtube.com/@weieryang"
+            ]
           },
           {
             "@type": "WebSite",
@@ -226,9 +235,9 @@
           {
             "@type": "WebPage",
             "@id": "https://weieryangart.com/#page",
-            "name": "Weieryang Art | Custom Sculpture Factory for Hotels",
-            "headline": "Weieryang Art for Hotels and Public Spaces",
-            "description": "Weieryang Art is a factory-direct custom sculpture studio for hotels, lobbies and public spaces. 316L stainless steel, bronze & stone — 1-day review.",
+            "name": "Custom Sculpture Manufacturer for Hotels | WEIERYANG",
+            "headline": "Custom Sculpture for Hotels & Architecture",
+            "description": "Commission sculpture in stainless steel, bronze or stone for hotels and public spaces. Our factory in China accepts single pieces and project packages.",
             "url": "https://weieryangart.com/",
             "isPartOf": {
               "@id": "https://weieryangart.com/#website"
@@ -251,21 +260,20 @@
             },
             "inLanguage": "en",
             "dateModified": "2026-12-02",
-            "breadcrumb": {
-              "@id": "https://weieryangart.com/#breadcrumb"
+            "mainEntity": {
+              "@id": "https://weieryangart.com/#service"
             }
           },
           {
-            "@type": "BreadcrumbList",
-            "@id": "https://weieryangart.com/#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://weieryangart.com/"
-              }
-            ]
+            "@type": "Service",
+            "@id": "https://weieryangart.com/#service",
+            "name": "Custom sculpture manufacturing",
+            "serviceType": "Custom sculpture manufacturing",
+            "url": "https://weieryangart.com/",
+            "provider": {
+              "@id": "https://weieryangart.com/#organization"
+            },
+            "description": "We make custom sculptures for hotels and public spaces in our own factory in China. Choose stainless steel, bronze, stone or mixed materials."
           },
           {
             "@type": "ImageObject",
@@ -369,26 +377,26 @@
               },
               {
                 "@type": "Question",
-                "name": "Can I commission a single sculpture from Weieryang Art?",
+                "name": "Can I commission a single sculpture for a hotel?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. There is no minimum order. A single piece can start with a site photo and an approximate size."
+                  "text": "Yes. Our factory has no minimum order. Send a photo of the intended location, the approximate size and the delivery city for an initial review."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Can we use our design or develop one together?",
+                "name": "Can we supply drawings or develop an original design together?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Both routes are available. Our factory can work from drawings you have permission to share, or our team can develop an original design with yours."
+                  "text": "Yes. We accept OEM fabrication from authorized drawings and ODM projects developed with your team. We can sign an NDA before you send restricted files."
                 }
               },
               {
                 "@type": "Question",
-                "name": "When will a person respond to my hotel inquiry?",
+                "name": "When will we receive a reply and a formal quote?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "A member of the team will reply or make a first assessment within one working day. A formal quotation follows once we have reviewed the scope."
+                  "text": "We reply within one business day. A formal quotation follows our review of the design, dimensions, materials and delivery scope."
                 }
               }
             ]
@@ -396,10 +404,46 @@
         ]
       }
     </script>
-    <title>Weieryang Art | Custom Sculpture Factory for Hotels</title>
+    <title>Custom Sculpture Manufacturer for Hotels | WEIERYANG</title>
     <script type="module" crossorigin src="./assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/main-BKGOBvie.css">
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
+  <style>
+      .seo-static-frame { overflow-wrap: anywhere; }
+      .seo-static-frame .seo-fallback h1 { font-size: clamp(30px, 8vw, 92px); line-height: 1.05; }
+      .seo-static-frame img { max-width: 100%; height: auto; }
+      @media (max-width: 760px) {
+        .seo-static-frame .wy-top { position: static; }
+        .seo-static-frame .wy-top-inner, .seo-static-frame .wy-nav { gap: 4px 14px; }
+        .seo-static-frame .seo-fallback { padding-block: 28px 56px; }
+      }
+
+      #project-reading { padding-block: clamp(32px, 5vw, 76px); border-top: 1px solid #49463e; overflow-wrap: anywhere; }
+      #project-reading h2 { margin: 0 0 18px; font: 600 clamp(24px, 3vw, 40px)/1.2 system-ui, sans-serif; letter-spacing: -.035em; }
+      #project-reading p, #project-reading li, #project-reading th, #project-reading td { color: #d1cec5; line-height: 1.65; font-size: 16px; }
+      #project-reading p { max-width: 80ch; margin: 12px 0; }
+      #project-reading a { color: #ffb699; text-decoration: underline; text-underline-offset: .18em; }
+      #project-reading #faq { margin-top: 36px; max-width: 84ch; }
+      #project-reading details { border-top: 1px solid #49463e; }
+      #project-reading summary { padding: 16px 0; font-weight: 650; line-height: 1.45; cursor: pointer; }
+      #project-reading details p { margin: 0 0 18px; }
+      .plaza-study { margin: 24px 0; }
+      .plaza-study img { display: block; width: 100%; }
+      .site-shell .insights-visual h2 { max-width: 10ch; }
+      .site-shell .hero-content { min-width: 0; }
+      @media (max-width: 480px) and (max-height: 700px) {
+        .site-shell .atelier-hero .hero-content { padding-top: calc(var(--header-height) + 72px); padding-bottom: 156px; }
+        .site-shell .atelier-hero .hero-content::before {
+          content: ""; position: absolute; inset: 0 -16px; z-index: -1; pointer-events: none;
+          background: linear-gradient(transparent 12%, rgb(0 0 0 / 50%) 38%, rgb(0 0 0 / 35%) 65%, transparent);
+        }
+        .site-shell .atelier-hero .hero-actions { margin-top: 16px; }
+        .site-shell .atelier-hero .hero-body { margin-top: 12px; line-height: 1.45; }
+      }
+      @media (min-width: 861px) and (min-height: 541px) {
+        .site-shell #project-reading { padding-inline-end: 56px; }
+      }
+    </style>
 </head>
   <body style="margin:0;background:#0b0b09;color:#f0eee8">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV6T388X"
@@ -410,7 +454,12 @@
         <main class="seo-fallback" data-seo-fallback="true">
       <nav aria-label="Breadcrumb"><a href="/">Home</a></nav>
       <h1 data-project-heading><span>Custom Sculpture for</span> <span>Hotels &amp; Architecture.</span></h1>
-      <p data-project-intro>Weieryang Art fabricates custom sculpture in 316L stainless steel, bronze and stone for hotels, lobbies and public spaces worldwide.</p>
+      <p data-project-intro>We make custom sculptures for hotels and public spaces in our own factory in China. Choose stainless steel, bronze, stone or mixed materials.</p>
+      <p><a href="/commission/">Request a project review</a> · <a href="/materials/">Compare materials and finishes</a></p>
+      <figure class="plaza-study">
+        <img src="./seo-media/hero-plaza-night-v3.webp" alt="Night concept study of a curved metal sculpture in a landscaped plaza" width="1672" height="941" loading="eager" fetchpriority="high" decoding="async">
+        <figcaption>Plaza concept study at night.</figcaption>
+      </figure>
 
       <section class="workshop-evidence workshop-evidence-compact" id="workshop-preview" aria-labelledby="workshop-preview-title"><header class="workshop-heading"><p class="workshop-eyebrow">WEIERYANG / FABRICATION RECORDS</p><h2 id="workshop-preview-title">A closer look inside our workshop.</h2><p>View the workshop, curved metal components and a reflective form in progress. Bring your drawings, finish direction and project scope into the discussion.</p></header><div class="workshop-preview-layout"><figure class="workshop-preview-main"><img src="./seo-media/factory-workshop-overview.webp" srcset="seo-media/factory-workshop-overview-640w.webp 640w, seo-media/factory-workshop-overview-960w.webp 960w, seo-media/factory-workshop-overview.webp 1600w" sizes="(max-width: 767px) calc(100vw - 36px), 57vw" width="1600" height="1200" alt="Overview of the WEIERYANG workshop with worktables, sheet metal and equipment" loading="lazy" decoding="async" /><figcaption>WEIERYANG workshop record: worktables, sheet metal and equipment along the workshop aisle.</figcaption></figure><div class="workshop-preview-secondary"><figure><img src="./seo-media/factory-curved-metal-components.webp" srcset="seo-media/factory-curved-metal-components-640w.webp 640w, seo-media/factory-curved-metal-components-960w.webp 960w, seo-media/factory-curved-metal-components.webp 1600w" sizes="(max-width: 767px) calc(50vw - 27px), 30vw" width="1600" height="1200" alt="Rows of curved metal components on worktables in the WEIERYANG workshop" loading="lazy" decoding="async" /><figcaption>WEIERYANG fabrication record: curved metal components arranged on worktables.</figcaption></figure><figure><img src="./seo-media/factory-reflective-form-detail.webp" srcset="seo-media/factory-reflective-form-detail-640w.webp 640w, seo-media/factory-reflective-form-detail-960w.webp 960w, seo-media/factory-reflective-form-detail.webp 1600w" sizes="(max-width: 767px) calc(50vw - 27px), 30vw" width="1600" height="900" alt="Reflective abstract form with curved openings during WEIERYANG fabrication" loading="lazy" decoding="async" /><figcaption>WEIERYANG fabrication record: reflective surfaces and openings on an abstract form in progress.</figcaption></figure></div></div><footer class="workshop-footer"><p>Look along the edge of the curved form to see where the highlight widens and narrows. That is a useful view to request when reviewing a polished surface.</p><a class="workshop-cta" href="/process/#factory-workshop">Explore the workshop and fabrication records</a></footer></section>
 
@@ -425,8 +474,8 @@
         <ul><li>Garden sculpture for private landscapes and parks</li><li>Public art for civic plazas and cultural districts</li><li>Resort and water feature sculpture for hospitality projects</li></ul>
       </section>
       <section>
-        <h2>Material proof</h2>
-        <ul><li>Bronze for warmth, patina, and touch</li><li>316L stainless steel for public and coastal exposure</li><li>Stone and hybrid routes for grounded outdoor work</li></ul>
+        <h2>Material choices</h2>
+        <ul><li>Bronze for warmth, patina, and touch</li><li>304 or 316L stainless steel, with the grade selected for site exposure</li><li>Granite and mixed materials for outdoor settings</li></ul>
       </section>
       <section>
         <h2>Commission path</h2>
@@ -444,19 +493,24 @@
 
 
 <section id="project-reading" class="section-shell wy-section" data-project-reading>
-<h2>Choose a starting point for your project</h2>
-<p>If you are buying for a hotel, start with the <a href="/resort-sculpture/">hotel sculpture collection</a>. A photograph from the doorway tells a designer how guests first see the work. A plan helps a contractor see where the base meets the building. Both are useful when the purchasing team asks for a quote.</p>
-<p>For a public plaza or a private garden, compare <a href="/materials/">bronze, stainless steel, stone and weathering steel</a> in the intended setting. Mixed materials are also an option. Our workshop photographs show pieces in fabrication. The flying-bird photographs show a separate moment in a project, when the landmark was being assembled and lifted on site.</p>
+<h2>What to send for a sculpture quote</h2>
+<p>For a <a href="/resort-sculpture/">hotel lobby or resort entrance</a>, send a view from the guest approach. Mark the sculpture and base on a plan so the designer and installer can check circulation together.</p>
+<ul>
+  <li><strong>Size and site.</strong> Give the quantity, approximate height, width and depth with units, and the delivery city.</li>
+  <li><strong>Material and finish.</strong> List them separately. For example, specify 304 or 316L stainless steel, then a brushed or mirror finish. <a href="/materials/">Compare materials and finishes</a>.</li>
+  <li><strong>Delivery.</strong> Identify the receiving point, lifting access and local installer. Use the <a href="/custom-outdoor-sculpture-supplier/#us-procurement">hotel procurement checklist</a> to compare quotes.</li>
+</ul>
+<p><a href="/commission/">Send your project brief</a> with a sketch or site photo. Budget is optional.</p>
 <section id="faq" aria-labelledby="faq-title">
 <h2 id="faq-title">Working with the studio</h2>
 <details data-faq-source="Q01"><summary>Who can bring a project to weieryang?</summary>
 <p>We work with hotel purchasing teams, designers, contractors, developers, suppliers and private owners. Tell us who will approve the artwork and where it will be seen.</p></details>
-<details data-faq-source="Q09"><summary>Can I commission a single sculpture from Weieryang Art?</summary>
-<p>Yes. There is no minimum order. A single piece can start with a site photo and an approximate size.</p></details>
-<details data-faq-source="Q05"><summary>Can we use our design or develop one together?</summary>
-<p>Both routes are available. Our factory can work from drawings you have permission to share, or our team can develop an original design with yours.</p></details>
-<details data-faq-source="Q11"><summary>When will a person respond to my hotel inquiry?</summary>
-<p>A member of the team will reply or make a first assessment within one working day. A formal quotation follows once we have reviewed the scope.</p></details>
+<details data-faq-source="Q09"><summary>Can I commission a single sculpture for a hotel?</summary>
+<p>Yes. Our factory has no minimum order. Send a photo of the intended location, the approximate size and the delivery city for an initial review.</p></details>
+<details data-faq-source="Q05"><summary>Can we supply drawings or develop an original design together?</summary>
+<p>Yes. We accept OEM fabrication from authorized drawings and ODM projects developed with your team. We can sign an NDA before you send restricted files.</p></details>
+<details data-faq-source="Q11"><summary>When will we receive a reply and a formal quote?</summary>
+<p>We reply within one business day. A formal quotation follows our review of the design, dimensions, materials and delivery scope.</p></details>
 </section>
 </section>
 <section>
@@ -469,7 +523,7 @@
 <div><h2>WEIERYANG</h2><p>Custom sculpture for hotels, resorts and public spaces. Design, fabrication, export packing and overseas installation guidance.</p><p>International project inquiries welcome. Delivery and local installation responsibilities are agreed for each commission.</p></div>
 <div><h2>Applications</h2><a href="/sculptures/">All sculpture applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a><a href="/custom-sculpture/">Custom sculpture</a><a href="/garden-sculpture/">Garden sculpture</a><a href="/public-art/">Public art</a><a href="/water-feature-sculpture/">Water feature sculpture</a></div>
 <div><h2>Materials &amp; evidence</h2><a href="/stainless-steel-sculpture/">Stainless steel</a><a href="/bronze-sculpture/">Bronze</a><a href="/stone-sculpture/">Stone</a><a href="/projects/">Projects &amp; reference studies</a><a href="/process/">Process</a><a href="/insights/">Buyer guides</a><a href="/faq/">Commission FAQ</a></div>
-<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Architectural%20%26%20Custom%20Metal%20Sculpture%20Studio%20%7C%20WEIERYANG%0Ahttps%3A%2F%2Fweieryangart.com%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
+<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Architectural%20%26%20Custom%20Metal%20Sculpture%20Studio%20%7C%20WEIERYANG%0Ahttps%3A%2F%2Fweieryangart.com%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="https://www.youtube.com/@weieryang">YouTube</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
 </div></footer>
       </div>
     </div>
@@ -480,6 +534,7 @@
   (() => {
     const root = document.getElementById('root');
     const reading = root.querySelector('[data-project-reading]');
+    const intro = root.querySelector('[data-project-intro]').textContent;
     if (!reading) return;
     let scheduled = false;
     function update() {
@@ -496,6 +551,16 @@
         if (main.contains(reading)) reading.remove();
         return;
       }
+      const lead = main.querySelector('.hero-body');
+      const note = main.querySelector('.hero-cta-note');
+      const reply = 'First reply within one business day · NDA available';
+      const checks = ['Single pieces welcome', 'OEM and ODM available', 'Formal quote after scope review'];
+      main.querySelectorAll('.assurance-strip p').forEach((item, i) => {
+        const label = item.lastChild;
+        if (checks[i] && label?.nodeType === Node.TEXT_NODE && label.data !== checks[i]) label.data = checks[i];
+      });
+      if (lead && lead.textContent !== intro) lead.textContent = intro;
+      if (note && note.textContent !== reply) note.textContent = reply;
       if (!main.contains(reading)) {
         const end = main.querySelector(':scope > .qualification-band, :scope > footer');
         main.insertBefore(reading, end);

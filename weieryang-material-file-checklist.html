@@ -709,7 +709,10 @@
       font-size: 12px;
     }
 
+    .footer-inner a { color: inherit; }
+
     .footer-inner {
+      flex-wrap: wrap;
       width: var(--frame);
       margin: 0 auto;
       display: flex;
@@ -837,6 +840,40 @@
       @page { size: A4; margin: 14mm; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://weieryangart.com/#organization",
+        "name": "WEIERYANG",
+        "alternateName": "Weieryang",
+        "url": "https://weieryangart.com/",
+        "logo": "https://weieryangart.com/weieryang-logo.webp",
+        "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
+        "email": "tangkelian@weieryang.com",
+        "telephone": "+86-133-1717-8019",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "project inquiries",
+          "email": "tangkelian@weieryang.com",
+          "telephone": "+86-133-1717-8019",
+          "url": "https://wa.me/8613317178019",
+          "availableLanguage": "English"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "CN"
+        },
+        "areaServed": "Worldwide",
+        "sameAs": [
+          "https://www.youtube.com/@weieryang"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV6T388X"
@@ -844,7 +881,7 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#top" aria-label="返回清单顶部">
-        <img src="./weieryang-logo.webp" alt="WEIERYANG 标志" width="35" height="35">
+        <img src="./weieryang-logo.webp" alt="WEIERYANG 标志" width="35" height="35" decoding="async">
         <div><strong>WEIERYANG</strong><span>网站素材文件清单</span></div>
       </a>
       <nav class="nav-links" aria-label="清单导航">
@@ -1142,13 +1179,12 @@
             </div>
 
             <div class="confirmation" style="margin-top: 38px">
-              <h3>当前网站中需要你确认的联系方式</h3>
-              <p>网站目前出现过两个不同邮箱。正式上线前必须统一，否则客户可能联系到不同地址。</p>
+              <h3>网站公开联系方式与询盘回复</h3>
+              <p>网站公开邮箱和询盘接收邮箱统一使用以下地址。项目范围评估后提供正式报价。</p>
               <div class="current-values">
-                <div class="current-value"><span>当前主要业务邮箱</span><strong>info@weieryangart.com</strong></div>
-                <div class="current-value"><span>旧内容中出现的邮箱</span><strong>tangkelian@weieryang.com</strong></div>
+                <div class="current-value"><span>业务与询盘邮箱</span><strong>tangkelian@weieryang.com</strong></div>
                 <div class="current-value"><span>当前 WhatsApp</span><strong>+86 133 1717 8019</strong></div>
-                <div class="current-value"><span>当前回复承诺</span><strong>1个工作日</strong></div>
+                <div class="current-value"><span>首次人工回复</span><strong>1 个工作日内</strong></div>
               </div>
             </div>
           </section>
@@ -1240,7 +1276,7 @@
   </main>
 
   <footer>
-    <div class="footer-inner"><span>WEIERYANG 雕塑独立站素材交付清单</span><span>勾选记录仅保存在当前浏览器</span></div>
+    <div class="footer-inner"><span>WEIERYANG 雕塑独立站素材交付清单</span><a href="https://www.youtube.com/@weieryang">YouTube</a><span>勾选记录仅保存在当前浏览器</span></div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

@@ -1,7 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: OAI-SearchBot
@@ -16,6 +21,13 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://weieryangart.com/sitemap.xml
 Sitemap: https://weieryangart.com/image-sitemap.xml
 # AI discovery file: https://weieryangart.com/llms.txt
+# Sculpture procurement reference: https://weieryangart.com/llms-full.txt

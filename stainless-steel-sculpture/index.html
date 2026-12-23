@@ -17,7 +17,7 @@
     <script>document.documentElement.classList.add("js","app-ready")</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="description" content="Compare brushed and mirror finishes for stainless steel sculpture. Plan a grade, finish sample and site review for your hotel, garden or public project." />
+    <meta name="description" content="Specify a 304 or 316L stainless steel sculpture for a hotel or garden. Compare brushed and mirror finishes, joint details and site exposure." />
     <meta name="theme-color" content="#0b0b09" />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 
@@ -26,17 +26,17 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WEIERYANG" />
     <meta property="og:title" content="Stainless Steel Sculpture for Hotels &amp; Gardens | Weieryang" />
-    <meta property="og:description" content="Compare brushed and mirror finishes for stainless steel sculpture. Plan a grade, finish sample and site review for your hotel, garden or public project." />
+    <meta property="og:description" content="Specify a 304 or 316L stainless steel sculpture for a hotel or garden. Compare brushed and mirror finishes, joint details and site exposure." />
     <meta property="og:url" content="https://weieryangart.com/stainless-steel-sculpture/" />
     <meta property="og:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta property="og:image:alt" content="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" />
+    <meta property="og:image:alt" content="WEIERYANG custom sculpture design sketch with metal and stone samples" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Stainless Steel Sculpture for Hotels &amp; Gardens | Weieryang" />
-    <meta name="twitter:description" content="Compare brushed and mirror finishes for stainless steel sculpture. Plan a grade, finish sample and site review for your hotel, garden or public project." />
+    <meta name="twitter:description" content="Specify a 304 or 316L stainless steel sculpture for a hotel or garden. Compare brushed and mirror finishes, joint details and site exposure." />
     <meta name="twitter:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta name="twitter:image:alt" content="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" />
+    <meta name="twitter:image:alt" content="WEIERYANG custom sculpture design sketch with metal and stone samples" />
     <style>
       html.js .seo-static-frame {
         display: none;
@@ -190,6 +190,54 @@
           grid-template-columns: 1fr;
         }
       }
+
+      /* Keep the first inquiry action and the site brief together. */
+      .site-shell .secondary-hero {
+        min-height: 0;
+        gap: clamp(24px, 4vw, 64px);
+        padding-block: calc(var(--header-height) + 32px) 48px;
+      }
+      .site-shell .secondary-hero h1 {
+        max-width: 16ch;
+        font-size: clamp(52px, 5.5vw, 88px);
+        line-height: .96;
+      }
+      .site-shell .secondary-hero figure img { height: auto; max-height: min(64vh, 620px); }
+      .site-shell .secondary-hero .secondary-breadcrumb { margin-block: 0 16px; font-size: 11px; flex-wrap: wrap; }
+      .site-shell .secondary-hero .hero-cta { margin-top: 20px; min-width: min(260px, 100%); }
+      .site-shell .secondary-hero .hero-cta-note { margin-top: 10px; font-size: 13px; line-height: 1.5; }
+      .site-shell .hero-cta, .seo-fallback .hero-cta { white-space: normal; max-width: 100%; color: #fff9f3; }
+      .site-shell .secondary-hero, .site-shell .secondary-scope { --text-faint: #b7b3aa; }
+      .seo-static-frame, #project-reading, #faq { overflow-wrap: anywhere; }
+      .site-shell .secondary-hero > div { min-width: 0; }
+      #project-reading a { color: #efac90; text-decoration: underline; text-underline-offset: .2em; }
+      .site-shell .seo-route-footer { margin-bottom: clamp(32px, 6vw, 90px); }
+      .seo-route-footer > #faq { background: var(--bg-soft); padding: clamp(20px, 4vw, 54px); }
+      #faq { align-content: start; display: grid; gap: .85em; }
+      #faq h2 { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.2; }
+      #faq summary { min-height: 44px; padding-block: 12px; border-top: 1px solid #47463f; cursor: pointer; font-weight: 700; line-height: 1.5; }
+      #faq p { color: #cec9be; line-height: 1.65; }
+      #faq summary:focus-visible, #project-reading a:focus-visible { outline: 2px solid #efac90; outline-offset: 3px; }
+      @media (max-width: 760px) {
+        .site-shell .secondary-hero { padding-block: calc(var(--header-height) + 16px) 32px; }
+        .site-shell .secondary-hero h1 { font-size: clamp(38px, 12vw, 64px); }
+        .site-shell .secondary-hero [data-project-intro] { margin-top: 14px; font-size: 15px; line-height: 1.55; }
+        .site-shell .secondary-hero .hero-cta { margin-top: 16px; }
+        .site-shell .secondary-hero .secondary-breadcrumb { margin-bottom: 8px; }
+        .seo-static-frame .wy-top { position: static; }
+        .seo-static-frame .wy-applications > div { position: static; max-width: 100%; }
+        .seo-fallback { padding-top: 32px; }
+        .seo-planning-table table { min-width: 0; }
+        .seo-planning-table thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+        .seo-planning-table tbody, .seo-planning-table tr, .seo-planning-table td, .seo-planning-table th { display: block; }
+        .seo-planning-table tbody th { background: #24231f; }
+        .seo-planning-table td::before { content: attr(data-label); display: block; font-weight: 700; color: #efac90; }
+      }
+      @media (max-width: 400px) and (max-height: 680px) {
+        .site-shell .secondary-hero .hero-eyebrow { display: none; }
+        .site-shell .secondary-hero h1 { max-width: none; font-size: 10vw; }
+        .site-shell .secondary-hero [data-project-intro] { font-size: 14px; line-height: 1.5; }
+      }
     </style>
     <script type="application/ld+json">
       {
@@ -197,21 +245,30 @@
         "@graph": [
           {
             "@type": "Organization",
-            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
-            "name": "weieryang",
+            "name": "WEIERYANG",
+            "alternateName": "Weieryang",
             "url": "https://weieryangart.com/",
-            "description": "weieryang manufactures custom sculptures in its own factory in China.",
+            "logo": "https://weieryangart.com/weieryang-logo.webp",
+            "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
             "email": "tangkelian@weieryang.com",
-            "telephone": "+86 133 1717 8019",
+            "telephone": "+86-133-1717-8019",
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "project inquiries",
               "email": "tangkelian@weieryang.com",
-              "telephone": "+86 133 1717 8019",
+              "telephone": "+86-133-1717-8019",
               "url": "https://wa.me/8613317178019",
               "availableLanguage": "English"
-            }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "CN"
+            },
+            "areaServed": "Worldwide",
+            "sameAs": [
+              "https://www.youtube.com/@weieryang"
+            ]
           },
           {
             "@type": "WebSite",
@@ -224,11 +281,11 @@
             "inLanguage": "en"
           },
           {
-            "@type": "CollectionPage",
+            "@type": "WebPage",
             "@id": "https://weieryangart.com/stainless-steel-sculpture/#page",
             "name": "Stainless Steel Sculpture for Hotels & Gardens | Weieryang",
             "headline": "Stainless Steel Sculpture for Hotels and Landscapes",
-            "description": "Compare brushed and mirror finishes for stainless steel sculpture. Plan a grade, finish sample and site review for your hotel, garden or public project.",
+            "description": "Specify a 304 or 316L stainless steel sculpture for a hotel or garden. Compare brushed and mirror finishes, joint details and site exposure.",
             "url": "https://weieryangart.com/stainless-steel-sculpture/",
             "isPartOf": {
               "@id": "https://weieryangart.com/#website"
@@ -244,9 +301,12 @@
               "@id": "https://weieryangart.com/seo-media/structural-engineering.webp#image"
             },
             "inLanguage": "en",
-            "dateModified": "2026-12-02",
+            "dateModified": "2026-12-22",
             "breadcrumb": {
               "@id": "https://weieryangart.com/stainless-steel-sculpture/#breadcrumb"
+            },
+            "mainEntity": {
+              "@id": "https://weieryangart.com/stainless-steel-sculpture/#service"
             }
           },
           {
@@ -262,7 +322,7 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Stainless Steel Sculpture",
+                "name": "Stainless steel sculpture",
                 "item": "https://weieryangart.com/stainless-steel-sculpture/"
               }
             ]
@@ -274,7 +334,7 @@
             "contentUrl": "https://weieryangart.com/seo-media/structural-engineering.webp",
             "width": 1122,
             "height": 1402,
-            "name": "Illustrative engineering-screen study for sculpture structure and segmentation",
+            "name": "Illustrative engineering study showing a twisted sculpture and its structural model on a monitor",
             "caption": "Structural study — the connection between the base and the sculpture.",
             "representativeOfPage": true
           },
@@ -290,15 +350,26 @@
             "representativeOfPage": false
           },
           {
+            "@type": "Service",
+            "@id": "https://weieryangart.com/stainless-steel-sculpture/#service",
+            "name": "Stainless Steel Sculpture for Hotels and Landscapes",
+            "provider": {
+              "@id": "https://weieryangart.com/#organization"
+            },
+            "serviceType": "Custom stainless steel sculpture fabrication",
+            "description": "WEIERYANG fabricates 304 and 316L stainless steel sculptures for hotel entrances, courtyards and landscapes at its factory in China. For a quote, send dimensions, a sketch and a site photo showing nearby glass, water or salt exposure. Specify a brushed or mirror finish and the delivery city.",
+            "url": "https://weieryangart.com/stainless-steel-sculpture/"
+          },
+          {
             "@type": "FAQPage",
             "@id": "https://weieryangart.com/stainless-steel-sculpture/#faq",
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "What is the best metal for sculptures?",
+                "name": "How do I choose between stainless steel and bronze?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Choose against the site brief. A reflective stainless surface brings its surroundings into the work, while bronze offers a patina to review against the palette. Take finish samples to the proposed location."
+                  "text": "Compare a brushed or mirror stainless steel sample with the proposed bronze patina in the same light. Mark where guests will touch the surface and how staff will reach it for cleaning. Include those conditions in the material brief."
                 }
               },
               {
@@ -306,7 +377,7 @@
                 "name": "How are stainless steel sculptures made?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The team reviews the shape, material and finish, then agrees fabrication details from the drawings. A project can include surface samples, dimensional checks and a trial fit before packing."
+                  "text": "The design team defines the form, grade and finish. After contract signing, shop drawings and models show how the sections meet the frame and base. Agree which finish samples, dimensional checks and trial assemblies the order includes."
                 }
               },
               {
@@ -314,7 +385,7 @@
                 "name": "Which steel grades can I specify?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The material options include 304 and 316L. Identify the site conditions and ask for the selected grade to appear against the component it applies to."
+                  "text": "Weieryang works with 304 and 316L stainless steel. Describe salt exposure, splash zones and cleaning access for each part. List the grade for the outer panels, frame and fixings separately from the brushed or mirror finish."
                 }
               },
               {
@@ -359,27 +430,29 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="root">
       <div class="seo-static-frame">
-        <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/?route=resort-sculpture">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
+        <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
         <main class="seo-fallback" data-seo-fallback="true">
-      <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>Stainless steel sculpture with grade, reflection and structure decided early</span></nav>
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Stainless steel sculpture</span></nav>
       <h1 data-project-heading>Stainless Steel Sculpture for Hotels and Landscapes</h1>
-      <p data-project-intro>Stainless steel sculpture changes with the light around it. For a hotel entrance, look at a brushed and a mirror sample from the guest’s approach. For an outdoor stainless steel sculpture, also mark areas exposed to spray or difficult to reach for cleaning.</p>
-
+      <p data-project-intro>WEIERYANG fabricates 304 and 316L stainless steel sculptures for hotel entrances, courtyards and landscapes at its factory in China. For a quote, send dimensions, a sketch and a site photo showing nearby glass, water or salt exposure. Specify a brushed or mirror finish and the delivery city.</p>
+      <a class="hero-cta" data-project-cta href="/commission/">Send a stainless steel brief</a>
+      <p class="hero-cta-note" data-project-response>First reply within 1 business day. Formal quotes follow scope review.</p>
 
       <section class="seo-evidence-images" aria-label="Workshop records and spatial studies">
-        <h2>How to use the project studies</h2>
+        <h2 data-project-bind=".secondary-scope h2">Mark the light and the splash zones</h2>
+        <p data-project-bind=".secondary-scope p">Send a photo from the main approach with nearby glazing and lights marked. For a pool or garden, show where water reaches the surface and how staff can get to each face for cleaning.</p>
         <div class="seo-evidence-grid">
           <figure>
-            <img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" width="2000" height="1398" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" width="2000" height="1398" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Verified construction-phase record showing crane coordination, segment handling, and site installation for a large Middle East landmark sculpture.</figcaption>
           </figure><figure>
-            <img src="../seo-media/stainless-steel-wing-slat-installation.webp" alt="Parallel stainless steel wing slats being aligned during construction of a large flying-bird landmark sculpture" width="2000" height="1290" loading="lazy" decoding="async" srcset="/seo-media/stainless-steel-wing-slat-installation-640w.webp 640w, /seo-media/stainless-steel-wing-slat-installation-960w.webp 960w, /seo-media/stainless-steel-wing-slat-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/stainless-steel-wing-slat-installation.webp" alt="Parallel stainless steel wing slats being aligned during construction of a large flying-bird landmark sculpture" width="2000" height="1290" loading="lazy" decoding="async" srcset="/seo-media/stainless-steel-wing-slat-installation-640w.webp 640w, /seo-media/stainless-steel-wing-slat-installation-960w.webp 960w, /seo-media/stainless-steel-wing-slat-installation.webp 2000w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Verified construction-phase record showing controlled alignment of repeated stainless steel wing members.</figcaption>
           </figure><figure>
-            <img src="../seo-media/material-samples-dark.webp" alt="Illustrative study of bronze, stainless steel and dark stone finishes" width="1536" height="1024" loading="lazy" decoding="async" srcset="/seo-media/material-samples-dark-640w.webp 640w, /seo-media/material-samples-dark-960w.webp 960w, /seo-media/material-samples-dark.webp 1536w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/material-samples-dark.webp" alt="Illustrative study of bronze, stainless steel and dark stone finishes" width="1536" height="1024" loading="lazy" decoding="async" srcset="/seo-media/material-samples-dark-640w.webp 640w, /seo-media/material-samples-dark-960w.webp 960w, /seo-media/material-samples-dark.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Material &amp; finish study</figcaption>
           </figure><figure>
-            <img src="../seo-media/structural-engineering.webp" alt="Illustrative engineering-screen study for sculpture structure and segmentation" width="1122" height="1402" loading="lazy" decoding="async" srcset="/seo-media/structural-engineering-640w.webp 640w, /seo-media/structural-engineering-960w.webp 960w, /seo-media/structural-engineering.webp 1122w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img data-hero-study src="../seo-media/structural-engineering.webp" alt="Illustrative engineering study showing a twisted sculpture and its structural model on a monitor" width="1122" height="1402" loading="lazy" decoding="async" srcset="/seo-media/structural-engineering-640w.webp 640w, /seo-media/structural-engineering-960w.webp 960w, /seo-media/structural-engineering.webp 1122w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Structural study — the connection between the base and the sculpture.</figcaption>
           </figure>
         </div>
@@ -423,48 +496,47 @@
     <p class="stainless-approval-references">Technical references: <a href="https://www.imoa.info/molybdenum-uses/molybdenum-grade-stainless-steels/architecture/finish-specification.php">IMOA — Finish specification</a> · <a href="https://www.imoa.info/molybdenum-uses/molybdenum-grade-stainless-steels/architecture/stainless-steel-selection-system.php">IMOA — Stainless steel selection</a></p><p class="stainless-approval-boundary">Technical guidance informs these review questions.</p>
   </section>
 
-
-      <p><a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">Compare 304 vs 316L stainless steel for outdoor sculpture</a></p>
-
-
-
-
       <nav aria-label="Related sculpture routes"><h2>Continue the project review</h2><p><a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">304 vs 316L grade guide</a></p><p><a href="/insights/coastal-stainless-steel-sculpture-maintenance-checklist/">Coastal maintenance</a></p><p><a href="/insights/316l-stainless-steel-vs-bronze-vs-stone/">Material comparison</a></p><p><a href="/insights/middle-east-stainless-steel-landmark-sculpture/">Review the Middle East construction record</a></p><p><a href="/insights/outdoor-sculpture-quotation-scope-checklist/">Compare sculpture quotation scope</a></p><p><a href="/commission/">Send your stainless steel sculpture brief</a></p></nav>
       <section id="project-reading" class="section-shell wy-section" data-project-reading>
-<h2>Read the finish beside the actual site</h2>
-<p>Ask the designer to review the sample at the intended angle. A window, planting bed or bright paving can occupy much of a mirror surface. On a brushed finish, indicate the grain direction across adjoining panels. Mark those decisions on the approved sample for the custom stainless steel sculpture.</p>
-<div style="overflow-x:auto"><table style="width:100%;text-align:left;border-collapse:collapse">
-<thead><tr><th scope="col" style="padding:.65em .8em .65em 0">Location</th><th scope="col" style="padding:.65em .8em .65em 0">What to compare</th><th scope="col" style="padding:.65em .8em .65em 0">What to record</th></tr></thead>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:1.15rem;max-width:90ch;margin:0 auto;padding-block:clamp(2rem,5vw,4rem);line-height:1.65">
+<h2>What to include in a stainless steel fabrication quote</h2>
+<p>Name the grade and finish for each visible panel, the supporting frame and the base. For a mirror surface, mark the reflection that matters most, such as a window seen from lobby seating. For brushed work, draw the grain direction across the joints.</p>
+<div class="seo-planning-table" role="region" aria-label="Stainless steel quotation checklist" tabindex="0">
+<table>
+<caption style="padding:.75em 0;text-align:left;font-weight:700">From the initial brief to dispatch</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">Buyer input</th><th scope="col">What to agree</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Glazed hotel entrance</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Brushed and mirror finishes in the entrance light</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">The reflection from the guest approach and the agreed grain direction.</td></tr>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Garden or waterside site</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">304 and 316L options against the proposed exposure</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">The grade specified for each component and how staff will reach it for cleaning.</td></tr>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Large indoor feature</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">The appearance of adjacent panels and joints</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">The approved sample and the view from lobby seating.</td></tr>
+<tr><th scope="row">Material selection</th><td data-label="Buyer input">Identify indoor or outdoor use, salt or spray exposure and cleaning access.</td><td data-label="What to agree">List 304 or 316L against each component and identify any material records the project requires.</td></tr>
+<tr><th scope="row">Finish approval</th><td data-label="Buyer input">Mark public sightlines, local lighting, panel edges and visible joints.</td><td data-label="What to agree">Identify the sample, reviewer and acceptable reflection or brushing direction across a joint.</td></tr>
+<tr><th scope="row">Fabrication and fit</th><td data-label="Buyer input">Share the access route, base dimensions and the local engineer’s requirements.</td><td data-label="What to agree">Review the shop drawings after contract signing. Specify any trial fit, dimensional checks and packing records in the order.</td></tr>
+<tr><th scope="row">Delivery</th><td data-label="Buyer input">Name the delivery point, unloading area and site contact.</td><td data-label="What to agree">The quotation and contract assign packing, freight, insurance, customs, lifting and installation responsibilities.</td></tr>
 </tbody></table></div>
-<p>For a stainless steel garden sculpture, send a photograph of the surrounding planting and paving. The <a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">304 and 316L comparison</a> explains the questions to settle before completing the material schedule.</p>
+<p>For a multi-section piece, use the <a href="/insights/large-stainless-steel-sculpture-fabrication-checklist/">large stainless steel sculpture checklist</a> to review joints and access. Include the agreed checks in the <a href="/insights/sculpture-pre-shipment-inspection/">pre-shipment inspection plan</a>.</p>
 <section id="faq" aria-labelledby="faq-title">
 <h2 id="faq-title">Stainless steel selection and fabrication</h2>
-<details data-faq-source="PAA"><summary>What is the best metal for sculptures?</summary>
-<p>Choose against the site brief. A reflective stainless surface brings its surroundings into the work, while bronze offers a patina to review against the palette. Take finish samples to the proposed location.</p></details>
+<details data-faq-source="PAA"><summary>How do I choose between stainless steel and bronze?</summary>
+<p>Compare a brushed or mirror stainless steel sample with the proposed bronze patina in the same light. Mark where guests will touch the surface and how staff will reach it for cleaning. Include those conditions in the material brief.</p></details>
 <details data-faq-source="PAA"><summary>How are stainless steel sculptures made?</summary>
-<p>The team reviews the shape, material and finish, then agrees fabrication details from the drawings. A project can include surface samples, dimensional checks and a trial fit before packing.</p></details>
+<p>The design team defines the form, grade and finish. After contract signing, shop drawings and models show how the sections meet the frame and base. Agree which finish samples, dimensional checks and trial assemblies the order includes.</p></details>
 <details data-faq-source="Q02"><summary>Which steel grades can I specify?</summary>
-<p>The material options include 304 and 316L. Identify the site conditions and ask for the selected grade to appear against the component it applies to.</p></details>
+<p>Weieryang works with 304 and 316L stainless steel. Describe salt exposure, splash zones and cleaning access for each part. List the grade for the outer panels, frame and fixings separately from the brushed or mirror finish.</p></details>
 <details data-faq-source="Q08"><summary>What should go into a finish approval?</summary>
 <p>Record the sample, surface direction and lighting used for review. For a mirror finish, include the viewing position so the workshop and designer can refer to the same reflection.</p></details>
 </section>
+</div>
 </section>
 
       <section>
         <h2 data-project-bind=".qualification-band h2">Which finish belongs at your entrance?</h2>
-        <p data-project-bind=".qualification-band p">Send a photograph from the main approach and mark the nearest windows. Mention the exposure and the finish you want to review so we can assess the piece against the building.</p>
-        <p><a href="/commission/">Open the commission brief</a></p>
+        <p data-project-bind=".qualification-band p">Share the dimensions, quantity and delivery location. Include a photo or sketch marking any preferred grain direction, mirror areas and visible joints. A budget is optional.</p>
+        <p><a href="/commission/">Send a project brief</a> or <a href="mailto:tangkelian@weieryang.com">email the studio</a>.</p>
       </section>
     </main>
         <footer class="wy-footer"><div class="wy-footer-inner">
 <div><h2>WEIERYANG</h2><p>Custom sculpture for hotels, resorts and public spaces. Design, fabrication, export packing and overseas installation guidance.</p><p>International project inquiries welcome. Delivery and local installation responsibilities are agreed for each commission.</p></div>
 <div><h2>Applications</h2><a href="/sculptures/">All sculpture applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a><a href="/custom-sculpture/">Custom sculpture</a><a href="/garden-sculpture/">Garden sculpture</a><a href="/public-art/">Public art</a><a href="/water-feature-sculpture/">Water feature sculpture</a></div>
 <div><h2>Materials &amp; evidence</h2><a href="/stainless-steel-sculpture/">Stainless steel</a><a href="/bronze-sculpture/">Bronze</a><a href="/stone-sculpture/">Stone</a><a href="/projects/">Projects &amp; reference studies</a><a href="/process/">Process</a><a href="/insights/">Buyer guides</a><a href="/faq/">Commission FAQ</a></div>
-<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Stainless%20Steel%20Sculpture%20%7C%20WEIERYANG%20Sculpture%20Studio%0Ahttps%3A%2F%2Fweieryangart.com%2Fstainless-steel-sculpture%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
+<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Stainless%20Steel%20Sculpture%20%7C%20WEIERYANG%20Sculpture%20Studio%0Ahttps%3A%2F%2Fweieryangart.com%2Fstainless-steel-sculpture%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="https://www.youtube.com/@weieryang">YouTube</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
 </div></footer>
       </div>
     </div>
@@ -477,8 +549,13 @@
     const sourceHeading = root.querySelector('[data-project-heading]');
     const sourceIntro = root.querySelector('[data-project-intro]');
     const reading = root.querySelector('[data-project-reading]');
+    const faqPanel = reading?.querySelector('#faq');
+    const heroStudy = root.querySelector('[data-hero-study]');
+    const materialStudy = root.querySelector('img[src$="/material-samples-dark.webp"]');
+    const action = root.querySelector('[data-project-cta]');
+    const response = root.querySelector('[data-project-response]');
     const video = root.querySelector('[data-project-video]');
-    if (!sourceHeading || !sourceIntro || !reading) return;
+    if (!sourceHeading || !sourceIntro || !reading || !faqPanel || !action || !response) return;
     const title = sourceHeading.textContent.trim();
     const lead = sourceIntro.textContent.trim();
     const titleLines = Array.from(sourceHeading.children, node => node.textContent);
@@ -500,6 +577,8 @@
         ? Array.from(heading.children) : [heading];
       const values = parts.length > 1 ? titleLines : [title];
       const other = boundCopy.map(([selector, value]) => [main.querySelector(selector), value]).filter(([el]) => el);
+      const cta = main.querySelector('.secondary-hero .hero-cta');
+      if (cta?.firstChild?.nodeType === Node.TEXT_NODE) other.push([cta.firstChild, action.textContent]);
       for (const [node, value] of [...parts.map((node, i) => [node, values[i]]), [intro, lead], ...other]) {
         if (!previous.has(node)) previous.set(node, node.textContent);
         if (english && node.textContent !== value) node.textContent = value;
@@ -514,12 +593,26 @@
       }
       if (!english) {
         if (main.contains(reading)) reading.remove();
+        faqPanel.remove();
+        response.remove();
         return;
       }
+      if (cta && !main.contains(response)) cta.after(response);
+      for (const [selector, study] of [['.secondary-hero img', heroStudy], ['.secondary-scope img', materialStudy]]) {
+        const image = main.querySelector(selector);
+        if (image && study) {
+          if (image.alt !== study.alt) image.alt = study.alt;
+          for (const size of ['width', 'height']) {
+            if (image.getAttribute(size) !== study.getAttribute(size)) image.setAttribute(size, study.getAttribute(size));
+          }
+        }
+      }
+      const related = main.querySelector(':scope > .seo-route-footer');
       if (!main.contains(reading)) {
-        const end = main.querySelector(':scope > .qualification-band, :scope > footer');
+        const end = related || main.querySelector(':scope > .qualification-band, :scope > footer');
         main.insertBefore(reading, end);
       }
+      if (related && !related.contains(faqPanel)) related.append(faqPanel);
     }
     const schedule = () => {
       if (!scheduled) { scheduled = true; requestAnimationFrame(update); }

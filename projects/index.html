@@ -17,23 +17,23 @@
     <script>document.documentElement.classList.add("js","app-ready")</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="description" content="Explore WEIERYANG sculpture projects for hotels, retail interiors, gardens and public plazas. Compare placement, finishes and fabrication options for your site." />
+    <meta name="description" content="Explore custom sculpture projects for hotel lobbies, retail spaces, gardens and plazas. Compare finishes, placement and installation in project photos." />
     <meta name="theme-color" content="#0b0b09" />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 
     <link rel="canonical" href="https://weieryangart.com/projects/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WEIERYANG" />
-    <meta property="og:title" content="Sculpture Projects for Interiors and Public Spaces | WEIERYANG" />
-    <meta property="og:description" content="Explore WEIERYANG sculpture projects for hotels, retail interiors, gardens and public plazas. Compare placement, finishes and fabrication options for your site." />
+    <meta property="og:title" content="Sculpture Projects for Hotels &amp; Public Spaces | WEIERYANG" />
+    <meta property="og:description" content="Explore custom sculpture projects for hotel lobbies, retail spaces, gardens and plazas. Compare finishes, placement and installation in project photos." />
     <meta property="og:url" content="https://weieryangart.com/projects/" />
     <meta property="og:image" content="https://weieryangart.com/seo-media/middle-east-stainless-steel-landmark-installation.webp" />
     <meta property="og:image:alt" content="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" />
     <meta property="og:image:width" content="2000" />
     <meta property="og:image:height" content="1398" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Sculpture Projects for Interiors and Public Spaces | WEIERYANG" />
-    <meta name="twitter:description" content="Explore WEIERYANG sculpture projects for hotels, retail interiors, gardens and public plazas. Compare placement, finishes and fabrication options for your site." />
+    <meta name="twitter:title" content="Sculpture Projects for Hotels &amp; Public Spaces | WEIERYANG" />
+    <meta name="twitter:description" content="Explore custom sculpture projects for hotel lobbies, retail spaces, gardens and plazas. Compare finishes, placement and installation in project photos." />
     <meta name="twitter:image" content="https://weieryangart.com/seo-media/middle-east-stainless-steel-landmark-installation.webp" />
     <meta name="twitter:image:alt" content="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" />
     <style>
@@ -138,9 +138,10 @@
         margin: 18px 0;
         color: #f0eee8;
         font-family: "Arial Narrow", Impact, sans-serif;
-        font-size: clamp(48px, 8vw, 92px);
+        font-size: clamp(30px, 8vw, 92px);
+        overflow-wrap: anywhere;
         font-weight: 400;
-        line-height: 0.92;
+        line-height: 1.05;
       }
 
       .seo-fallback h2 {
@@ -185,10 +186,19 @@
       }
 
       @media (max-width: 760px) {
+        .seo-static-frame .wy-top { position: static; }
+        .seo-static-frame .seo-fallback { padding-top: 32px; }
         .seo-evidence-grid {
           grid-template-columns: 1fr;
         }
       }
+      .project-studies { padding-bottom: clamp(40px, 6vw, 90px); overflow-wrap: anywhere; }
+      .project-studies h2 { margin-bottom: 22px; }
+      .project-studies ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); column-gap: 42px; padding: 0; list-style: none; }
+      .project-studies li { border-top: 1px solid #4b493d; }
+      .project-studies a { display: grid; row-gap: 5px; padding: 16px 0; line-height: 1.5; text-decoration: none; }
+      .project-studies a span { color: #c7c1b6; font-size: .92rem; font-weight: 400; }
+      .project-studies a:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: .25em; }
     </style>
     <script type="application/ld+json">
       {
@@ -196,41 +206,30 @@
         "@graph": [
           {
             "@type": "Organization",
-            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
             "name": "WEIERYANG",
+            "alternateName": "Weieryang",
             "url": "https://weieryangart.com/",
             "logo": "https://weieryangart.com/weieryang-logo.webp",
-            "description": "WEIERYANG is a sculpture studio and manufacturer based in China. We make custom sculptures from client drawings or develop original designs with designers, contractors, suppliers, developer procurement teams and private owners.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "CN"
-            },
+            "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
             "email": "tangkelian@weieryang.com",
-            "telephone": "+86 133 1717 8019",
-            "areaServed": "Worldwide",
-            "knowsAbout": [
-              "Custom outdoor sculpture",
-              "Custom sculpture from client drawings",
-              "Stainless steel sculpture fabrication",
-              "Structural coordination",
-              "Export packing",
-              "Overseas installation guidance"
-            ],
+            "telephone": "+86-133-1717-8019",
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "project inquiries",
               "email": "tangkelian@weieryang.com",
-              "telephone": "+86 133 1717 8019",
-              "availableLanguage": [
-                "English",
-                "Arabic",
-                "Chinese",
-                "French",
-                "Spanish",
-                "German"
-              ]
-            }
+              "telephone": "+86-133-1717-8019",
+              "url": "https://wa.me/8613317178019",
+              "availableLanguage": "English"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "CN"
+            },
+            "areaServed": "Worldwide",
+            "sameAs": [
+              "https://www.youtube.com/@weieryang"
+            ]
           },
           {
             "@type": "WebSite",
@@ -245,9 +244,10 @@
           {
             "@type": "CollectionPage",
             "@id": "https://weieryangart.com/projects/#page",
-            "name": "Sculpture Projects for Interiors and Public Spaces | WEIERYANG",
+            "name": "Sculpture Projects for Hotels & Public Spaces | WEIERYANG",
             "headline": "Sculpture projects for interiors, gardens and public spaces",
-            "description": "Explore WEIERYANG sculpture projects for hotels, retail interiors, gardens and public plazas. Compare placement, finishes and fabrication options for your site.",
+            "abstract": "WEIERYANG fabricates custom sculpture in China for hotel interiors, gardens and civic spaces. Compare the atrium study with the assembly and lifting photos of a stainless steel bird landmark in the Middle East. For a quote, send the closest example, a site photo, dimensions and delivery location.",
+            "description": "Explore custom sculpture projects for hotel lobbies, retail spaces, gardens and plazas. Compare finishes, placement and installation in project photos.",
             "url": "https://weieryangart.com/projects/",
             "isPartOf": {
               "@id": "https://weieryangart.com/#website"
@@ -267,7 +267,7 @@
               "@id": "https://weieryangart.com/seo-media/middle-east-stainless-steel-landmark-installation.webp#image"
             },
             "inLanguage": "en",
-            "dateModified": "2026-12-03",
+            "dateModified": "2026-12-22",
             "keywords": [
               "sculpture engineering case study",
               "hotel lobby sculpture project",
@@ -293,6 +293,30 @@
               },
               {
                 "@id": "https://weieryangart.com/projects/paired-deer-garden-sculpture/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/gold-abstract-sculpture-fabrication/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/suspended-fish-art-installation/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/petal-form-sculpture-display/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/warm-abstract-sculpture-plinth/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/illuminated-portrait-sculpture-fabrication/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/leaf-face-sculpture-fabrication/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/layered-horse-sculpture-fabrication/#article"
+              },
+              {
+                "@id": "https://weieryangart.com/projects/reflective-horse-sculpture/#article"
               },
               {
                 "@id": "https://weieryangart.com/projects/hotel-lobby-sculpture-engineering-case/#article"
@@ -337,7 +361,7 @@
             "contentUrl": "https://weieryangart.com/seo-media/hotel-engineering-case-overview.webp",
             "width": 1600,
             "height": 900,
-            "name": "Three supplied views of a large mirror stainless steel sculpture inside a commercial atrium",
+            "name": "Three views of a mirror-polished stainless steel bust beneath an atrium skylight",
             "caption": "Spatial & Engineering Study — sightlines across the atrium and reflections in the surrounding architecture.",
             "representativeOfPage": false
           },
@@ -410,7 +434,7 @@
                 "name": "What should I send before requesting a quote?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Send site photos or drawings, approximate dimensions, material direction, destination country, installation access and the required completion date."
+                  "text": "Send a site photo or sketch, rough dimensions, quantity, delivery location and target date. Add a material preference and access limits if known. Budget is optional."
                 }
               },
               {
@@ -418,7 +442,7 @@
                 "name": "Can WEIERYANG review confidential drawings?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Project drawings can be reviewed privately, and an NDA can be discussed before detailed technical review."
+                  "text": "Yes. Start with a sketch or site photo you can share. We can sign an NDA and agree on a transfer method before you send restricted files."
                 }
               },
               {
@@ -426,7 +450,7 @@
                 "name": "Do you support overseas delivery and installation?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The delivery route can include segmentation, trial assembly, export packing, documentation and installation guidance for the local site team."
+                  "text": "Yes. Share the delivery point, unloading access and local installer’s scope. The quotation and contract assign packing, freight, insurance, customs, lifting and installation responsibilities."
                 }
               }
             ]
@@ -434,21 +458,21 @@
         ]
       }
     </script>
-    <title>Sculpture Projects for Interiors and Public Spaces | WEIERYANG</title>
+    <title>Sculpture Projects for Hotels &amp; Public Spaces | WEIERYANG</title>
     <script type="module" crossorigin src="../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../assets/main-BKGOBvie.css">
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
 </head>
   <body style="margin:0;background:#0b0b09;color:#f0eee8">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV6T388X"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
     <div id="root">
       <div class="seo-static-frame">
         <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/?route=resort-sculpture">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
         <main class="seo-fallback" data-seo-fallback="true">
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>Sculpture projects for interiors, gardens and public spaces</span></nav>
       <h1>Sculpture projects for interiors, gardens and public spaces</h1>
-      <p>Explore sculpture made by WEIERYANG, from a blue wall relief and garden deer to interlocking plaza rings. Follow each work from its setting to the decisions that shape a commission.</p>
+      <p data-project-lead>WEIERYANG fabricates custom sculpture in China for hotel interiors, gardens and civic spaces. Compare the atrium study with the assembly and lifting photos of a stainless steel bird landmark in the Middle East. For a quote, send the closest example, a site photo, dimensions and delivery location.</p>
 
 
       <section class="seo-evidence-images" aria-label="Workshop records and spatial studies">
@@ -458,7 +482,7 @@
             <img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" width="2000" height="1398" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
             <figcaption>Verified construction-phase record showing crane coordination, segment handling, and site installation for a large Middle East landmark sculpture.</figcaption>
           </figure><figure>
-            <img src="../seo-media/hotel-engineering-case-overview.webp" alt="Three supplied views of a large mirror stainless steel sculpture inside a commercial atrium" width="1600" height="900" loading="lazy" decoding="async" srcset="/seo-media/hotel-engineering-case-overview-640w.webp 640w, /seo-media/hotel-engineering-case-overview-960w.webp 960w, /seo-media/hotel-engineering-case-overview.webp 1600w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/hotel-engineering-case-overview.webp" alt="Three views of a mirror-polished stainless steel bust beneath an atrium skylight" data-study-alt width="1600" height="900" loading="lazy" decoding="async" srcset="/seo-media/hotel-engineering-case-overview-640w.webp 640w, /seo-media/hotel-engineering-case-overview-960w.webp 960w, /seo-media/hotel-engineering-case-overview.webp 1600w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
             <figcaption>Spatial &amp; Engineering Study — sightlines across the atrium and reflections in the surrounding architecture.</figcaption>
           </figure><figure>
             <img src="../seo-media/large-sculpture-structural-assembly.webp" alt="Large metal landmark sculpture core and segmented wings under construction with temporary access and cranes" width="2000" height="1219" loading="lazy" decoding="async" srcset="/seo-media/large-sculpture-structural-assembly-640w.webp 640w, /seo-media/large-sculpture-structural-assembly-960w.webp 960w, /seo-media/large-sculpture-structural-assembly.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
@@ -487,21 +511,29 @@
 <li><a href="/projects/orange-cat-canopy-sculpture/">An Orange Cat Sculpture Stretched Across a Canopy</a></li>
 <li><a href="/projects/interlocking-ring-plaza-sculpture/">Interlocking Rings on a Circular Plaza Base</a></li>
 <li><a href="/projects/paired-deer-garden-sculpture/">A Pair of Deer Sculptures on a Garden Plinth</a></li></ul></section>
-      <p><a href="/insights/large-hotel-atrium-sculpture-planning-guide/">Plan a large sculpture across a multi-level hotel atrium</a></p><p><a href="/projects/hotel-lobby-sculpture-engineering-case/">Review the hotel lobby sculpture engineering case</a></p><p><a href="/insights/middle-east-stainless-steel-landmark-sculpture/">Read the Middle East landmark construction guide</a></p>
-
-
-
-
+      <section class="project-studies section-shell" lang="en" aria-labelledby="project-studies-title">
+        <h2 id="project-studies-title">Fabrication and display studies</h2>
+        <ul>
+          <li><a href="/projects/gold-abstract-sculpture-fabrication/"><strong>Gold-toned abstract sculpture</strong><span>Reflections and finish samples</span></a></li>
+          <li><a href="/projects/suspended-fish-art-installation/"><strong>Suspended fish installation</strong><span>Ceiling layout and lighting</span></a></li>
+          <li><a href="/projects/petal-form-sculpture-display/"><strong>Perforated petal sculpture</strong><span>Edge details and display footprint</span></a></li>
+          <li><a href="/projects/warm-abstract-sculpture-plinth/"><strong>Abstract sculpture on a plinth</strong><span>Surface samples and base fit</span></a></li>
+          <li><a href="/projects/illuminated-portrait-sculpture-fabrication/"><strong>Illuminated portrait</strong><span>Artwork and electrical connections</span></a></li>
+          <li><a href="/projects/leaf-face-sculpture-fabrication/"><strong>Leaf-face sculpture</strong><span>Painted texture and projecting details</span></a></li>
+          <li><a href="/projects/layered-horse-sculpture-fabrication/"><strong>Layered horse sculpture</strong><span>Profile alignment and base connections</span></a></li>
+          <li><a href="/projects/reflective-horse-sculpture/"><strong>Reflective horse sculpture</strong><span>Outdoor sightlines and clearance</span></a></li>
+        </ul>
+      </section>
 
       <nav aria-label="Related sculpture routes"><h2>Continue the project review</h2><p><a href="/insights/large-hotel-atrium-sculpture-planning-guide/">Large hotel atrium planning guide</a></p><p><a href="/projects/hotel-lobby-sculpture-engineering-case/">Hotel lobby engineering case</a></p><p><a href="/insights/middle-east-stainless-steel-landmark-sculpture/">Read the landmark construction guide</a></p><p><a href="/commission/">Private brief</a></p></nav>
       <section>
-        <h2>FAQ</h2>
-        <article><h3>What should I send before requesting a quote?</h3><p>Send site photos or drawings, approximate dimensions, material direction, destination country, installation access and the required completion date.</p></article><article><h3>Can WEIERYANG review confidential drawings?</h3><p>Yes. Project drawings can be reviewed privately, and an NDA can be discussed before detailed technical review.</p></article><article><h3>Do you support overseas delivery and installation?</h3><p>The delivery route can include segmentation, trial assembly, export packing, documentation and installation guidance for the local site team.</p></article>
+        <h2>Questions about commissioning a sculpture</h2>
+        <article><h3>What should I send before requesting a quote?</h3><p>Send a site photo or sketch, rough dimensions, quantity, delivery location and target date. Add a material preference and access limits if known. Budget is optional.</p></article><article><h3>Can WEIERYANG review confidential drawings?</h3><p>Yes. Start with a sketch or site photo you can share. We can sign an NDA and agree on a transfer method before you send restricted files.</p></article><article><h3>Do you support overseas delivery and installation?</h3><p>Yes. Share the delivery point, unloading access and local installer’s scope. The quotation and contract assign packing, freight, insurance, customs, lifting and installation responsibilities.</p></article>
       </section>
 
       <section>
         <h2>Start a private sculpture brief</h2>
-        <p>Share a sketch or a site photo. Our studio can help define the scale, structure and finish, then prepare a quotation around your site.</p>
+        <p data-project-review>Send a sketch or site photo for an initial review. We reply within 1 business day. A formal quotation follows the scope review.</p>
         <p><a href="/commission/">Open the commission brief</a></p>
       </section>
     </main>
@@ -509,11 +541,46 @@
 <div><h2>WEIERYANG</h2><p>Custom sculpture for hotels, resorts and public spaces. Design, fabrication, export packing and overseas installation guidance.</p><p>International project inquiries welcome. Delivery and local installation responsibilities are agreed for each commission.</p></div>
 <div><h2>Applications</h2><a href="/sculptures/">All sculpture applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a><a href="/custom-sculpture/">Custom sculpture</a><a href="/garden-sculpture/">Garden sculpture</a><a href="/public-art/">Public art</a><a href="/water-feature-sculpture/">Water feature sculpture</a></div>
 <div><h2>Materials &amp; evidence</h2><a href="/stainless-steel-sculpture/">Stainless steel</a><a href="/bronze-sculpture/">Bronze</a><a href="/stone-sculpture/">Stone</a><a href="/projects/">Projects &amp; reference studies</a><a href="/process/">Process</a><a href="/insights/">Buyer guides</a><a href="/faq/">Commission FAQ</a></div>
-<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Sculpture%20Projects%20for%20Interiors%20and%20Public%20Spaces%20%7C%20WEIERYANG%0Ahttps%3A%2F%2Fweieryangart.com%2Fprojects%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
+<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Sculpture%20Projects%20for%20Hotels%20%26%20Public%20Spaces%20%7C%20WEIERYANG%0Ahttps%3A%2F%2Fweieryangart.com%2Fprojects%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="https://www.youtube.com/@weieryang">YouTube</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
 </div></footer>
       </div>
     </div>
   <nav id="wy-contact-rail" aria-label="Contact the studio"><details open><summary><span class="wy-contact-toggle-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg></span><span data-contact-text="toggle">Contact</span></summary><div class="wy-contact-list"><a class="wy-contact-action" data-channel="inquiry" href="/commission/"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="inquiry">Project inquiry</span></span></a><a class="wy-contact-action" data-channel="email" href="mailto:tangkelian@weieryang.com"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="email">Email the studio</span><small>tangkelian@weieryang.com</small></span></a><a class="wy-contact-action" data-channel="phone" href="tel:+8613317178019"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="phone">Call the studio</span><small>+86 133 1717 8019</small></span></a><a class="wy-contact-action" data-channel="whatsapp" href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0Ahttps%3A%2F%2Fweieryangart.com%2Fprojects%2F" target="_blank" rel="noopener noreferrer"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="whatsapp">WhatsApp</span></span></a><details class="wy-wechat"><summary class="wy-contact-action" data-channel="wechat"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M144,140a12,12,0,1,1-12-12A12,12,0,0,1,144,140Zm44-12a12,12,0,1,0,12,12A12,12,0,0,0,188,128Zm51.34,83.47a16,16,0,0,1-19.87,19.87l-24.71-7.27A80,80,0,0,1,86.43,183.42a79,79,0,0,1-25.19-7.35l-24.71,7.27a16,16,0,0,1-19.87-19.87l7.27-24.71A80,80,0,1,1,169.58,72.59a80,80,0,0,1,62.49,114.17ZM81.3,166.3a79.94,79.94,0,0,1,70.38-93.87A64,64,0,0,0,39.55,134.19a8,8,0,0,1,.63,6L32,168l27.76-8.17a8,8,0,0,1,6,.63A63.45,63.45,0,0,0,81.3,166.3Zm135.15,15.89a64,64,0,1,0-26.26,26.26,8,8,0,0,1,6-.63L224,216l-8.17-27.76A8,8,0,0,1,216.45,182.19Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="wechat">WeChat</span></span></summary><div class="wy-wechat-panel"><label for="wy-wechat-number" data-contact-text="find">Search this number in WeChat</label><input id="wy-wechat-number" type="text" dir="ltr" readonly inputmode="none" value="13317178019"><button type="button" data-wy-copy hidden data-contact-text="copy">Copy number</button><span role="status" class="wy-wechat-status"></span></div></details></div></details></nav>
 <script defer src="/contact-rail.js?v=3" data-wy-rail-asset></script>
+<script>
+  // Keep the same study links and inquiry guidance when the interactive view mounts.
+  (() => {
+    const root = document.getElementById('root');
+    const studyAlts = new Map(Array.from(root.querySelectorAll('img[data-study-alt]'),
+      image => [image.src, image.alt]));
+    const studies = root.querySelector('.project-studies');
+    const lead = root.querySelector('[data-project-lead]').textContent;
+    const review = root.querySelector('[data-project-review]').textContent;
+    const answers = new Map(Array.from(root.querySelectorAll('article h3'), heading =>
+      [heading.textContent, heading.nextElementSibling.textContent]));
+    function sync() {
+      const selected = root.querySelector('main.site-shell .studio-work-links');
+      if (!selected) return;
+      if (!studies.isConnected) selected.after(studies);
+      if (!/^en(?:-|$)/i.test(document.documentElement.lang)) return;
+      for (const image of root.querySelectorAll('.project-case-feature img')) {
+        const alt = studyAlts.get(image.src);
+        if (alt && image.alt !== alt) image.alt = alt;
+      }
+      const intro = root.querySelector('.secondary-hero h1 + p');
+      const nextStep = root.querySelector('.qualification-band h2 + p');
+      if (intro) intro.textContent = lead;
+      if (nextStep) nextStep.textContent = review;
+      for (const question of root.querySelectorAll('.seo-faq-visible dt')) {
+        const answer = answers.get(question.textContent);
+        if (answer) question.nextElementSibling.textContent = answer;
+      }
+    }
+    const observer = new MutationObserver(sync);
+    observer.observe(root, {childList: true});
+    observer.observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
+    sync();
+  })();
+</script>
 </body>
 </html>

@@ -364,3 +364,106 @@ body .wy-note{margin-top:42px;border:1px solid #51372e;background:#17100d;paddin
   .study-photo-grid { grid-template-columns: 1fr; }
   .study-photo-grid img { height: auto; max-height: 65vh; }
 }
+
+/* Keep the decision summary and its next action in view on long guides. */
+.wy-page .wy-title h1,
+.wy-page > article > h1,
+.wy-page .wy-hero h1,
+.wy-page .wy-article-hero h1 {
+  max-width: 20ch;
+  font-size: clamp(42px, 5.3vw, 76px);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+.wy-page .wy-title,
+.wy-page .wy-summary {
+  min-width: 0;
+  padding: clamp(24px, 3.6vw, 48px);
+}
+.wy-page .wy-summary { justify-content: center; }
+.wy-article-head > .article-update {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 12px clamp(24px, 3.6vw, 48px);
+  background: var(--paper-soft);
+  color: var(--muted);
+  font-size: 13px;
+}
+.wy-page .wy-breadcrumb,
+.wy-page .wy-meta { color: var(--muted); }
+.wy-page .wy-breadcrumb { flex-wrap: wrap; }
+.wy-page .wy-brief-grid[aria-labelledby] { margin-top: 20px; }
+.wy-page .wy-brief-grid h3 { line-height: 1.35; }
+.wy-page .wy-brief-grid p { font-size: 14px; }
+.wy-nav .wy-applications summary {
+  font-size: 12px;
+  font-weight: 800;
+  color: #c7c2b9;
+}
+.wy-page .wy-summary .wy-brief-link {
+  color: #ef9b7c;
+  font-weight: 800;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 4px;
+  line-height: 1.5;
+  text-decoration-thickness: 1px;
+}
+.wy-page :is(a, summary, [tabindex]):focus-visible,
+.wy-top .wy-nav a:focus-visible,
+.wy-footer a:focus-visible {
+  outline: 2px solid #efb796;
+  outline-offset: 3px;
+}
+@media (max-width: 820px) {
+  body .wy-top { position: relative; }
+  body .wy-top-inner { position: relative; gap: 6px; }
+  .wy-top-inner .wy-language-label { position: absolute; top: 5px; right: 0; }
+  .wy-page .wy-body [id], .wy-page .wy-section[id] { scroll-margin-top: 16px; }
+  .wy-page .wy-title h1,
+  .wy-page > article > h1,
+  .wy-page .wy-hero h1,
+  .wy-page .wy-article-hero h1 { font-size: clamp(34px, 10.6vw, 52px); }
+  .wy-nav .wy-applications summary { font-size: 11px; }
+  body .wy-nav .wy-applications > div { max-width: calc(100vw - 48px); }
+}
+@media (max-width: 480px) {
+  body .wy-top-inner { width: calc(100% - 28px); }
+  body .wy-nav { column-gap: 3px; row-gap: 0; }
+  body .wy-nav > a { padding-inline: 6px; min-height: 40px; }
+  .wy-page .wy-title, .wy-page .wy-summary { padding: 20px; }
+  .wy-page .wy-summary p { line-height: 1.6; margin-bottom: 6px; }
+  .wy-page .wy-note { padding: 20px; }
+  .wy-page .wy-hero { padding: 24px; }
+}
+
+/* Keep the first action within reach on guides with a project brief or worksheet. */
+@media (max-width: 480px) {
+  .wy-page.wy-compact-guide { padding-top: 10px; }
+  .wy-compact-guide .wy-breadcrumb { margin: 0 0 10px; }
+  .wy-compact-guide .wy-title, .wy-compact-guide .wy-summary { padding: 14px; }
+  .wy-compact-guide .wy-title h1 { font-size: clamp(28px, 9vw, 40px); margin-top: 8px; max-width: none; }
+  .wy-compact-guide .wy-meta { margin-top: 10px; gap: 4px 12px; }
+  .wy-compact-guide .wy-summary p { margin: 6px 0 0; line-height: 1.45; }
+  .wy-compact-guide .wy-summary p:first-of-type + p a { font-weight: 800; }
+  .wy-compact-guide .wy-summary .budget-actions { margin-top: 6px; }
+}
+
+@media (max-width: 480px) and (max-height: 720px) {
+  .wy-compact-guide .wy-breadcrumb > a:last-of-type ~ span { display: none; }
+  .wy-compact-guide .wy-article-head { background: #10100e; }
+  .wy-compact-guide .wy-title { display: contents; }
+  .wy-compact-guide .wy-kicker { padding: 8px 14px 0; }
+  .wy-compact-guide .wy-title h1 { padding: 6px 14px; margin: 0; }
+  .wy-compact-guide .wy-meta { order: 1; padding: 4px 14px 10px; margin: 0; }
+  .wy-compact-guide .wy-summary { padding-block: 2px 8px; }
+  .wy-compact-guide .wy-summary strong { display: none; }
+  .wy-compact-guide .wy-summary p { font-size: 14px; }
+}
+
+/* The contact panel stays expanded when its mobile toggle script cannot run. */
+@media (max-width: 480px) and (scripting: none) {
+  .wy-compact-guide ~ #wy-contact-rail { position: static; margin: 16px auto; }
+}

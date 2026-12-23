@@ -23,6 +23,7 @@
 
     <link rel="canonical" href="https://weieryangart.com/sculptures/" />
     <link rel="alternate" type="text/plain" href="https://weieryangart.com/llms.txt">
+    <link rel="preload" as="image" href="/seo-media/hotel-lobby-whale-spatial-reference.webp" imagesrcset="/seo-media/hotel-lobby-whale-spatial-reference-640w.webp 640w, /seo-media/hotel-lobby-whale-spatial-reference-960w.webp 960w, /seo-media/hotel-lobby-whale-spatial-reference.webp 1080w" imagesizes="(max-width: 767px) calc(100vw - 36px), 46vw" fetchpriority="high" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WEIERYANG" />
     <meta property="og:title" content="Custom Outdoor Sculpture by Setting and Material | Weieryang" />
@@ -139,9 +140,10 @@
         margin: 18px 0;
         color: #f0eee8;
         font-family: "Arial Narrow", Impact, sans-serif;
-        font-size: clamp(48px, 8vw, 92px);
+        font-size: clamp(30px, 8vw, 92px);
+        overflow-wrap: anywhere;
         font-weight: 400;
-        line-height: 0.92;
+        line-height: 1.05;
       }
 
       .seo-fallback h2 {
@@ -186,10 +188,40 @@
       }
 
       @media (max-width: 760px) {
+        .seo-static-frame .wy-top { position: static; }
+        .seo-static-frame .seo-fallback { padding-top: 32px; }
         .seo-evidence-grid {
           grid-template-columns: 1fr;
         }
       }
+      #project-reading { padding-bottom: clamp(42px, 6vw, 90px); overflow-wrap: anywhere; }
+      #project-reading h2 { margin: 0 0 20px; font: 500 clamp(28px, 3.4vw, 48px)/1.15 var(--body, sans-serif); }
+      #project-reading p { max-width: 80ch; color: #c7c1b6; line-height: 1.7; }
+      #project-reading a { color: #efb99a; text-decoration: underline; text-underline-offset: .2em; }
+      #sculpture-matrix { scroll-margin-top: 100px; }
+      .matrix-jump { display: inline-block; margin-block: 14px; padding-block: 8px; color: #efb99a; text-decoration: underline; text-underline-offset: .24em; }
+      .matrix-scroll { container-type: inline-size; max-width: 100%; overflow-x: auto; margin-block: 20px; border: 1px solid #4b493d; }
+      .matrix-scroll:focus-visible { outline: 2px solid #efb99a; outline-offset: 3px; }
+      #project-reading table { width: 100%; min-width: 48rem; table-layout: fixed; border-collapse: collapse; text-align: left; }
+      #project-reading caption { text-align: left; color: #f0eee8; background: #24231e; padding: 16px; line-height: 1.6; }
+      #project-reading caption span { display: block; position: sticky; left: 16px; max-width: calc(100cqi - 32px); }
+      #project-reading :is(th, td) { padding: 16px; text-align: left; vertical-align: top; border-top: 1px solid #4b493d; line-height: 1.55; }
+      #project-reading thead th { font-size: .9rem; color: #f0eee8; }
+      #project-reading th:first-child { width: 18%; }
+      #project-reading th:nth-child(2) { width: 21%; }
+      #project-reading td { color: #c7c1b6; }
+      #project-reading .matrix-hint { display: none; }
+      @media (max-width: 860px) {
+        #project-reading .matrix-hint { display: block; font-size: .9rem; }
+        #project-reading :is(th, td) { padding: 12px; }
+      }
+      @media (min-width: 420px) and (max-width: 860px) {
+        #project-reading tr > th:first-child { position: sticky; left: 0; background-color: #191914; box-shadow: 1px 0 #4b493d; }
+      }
+      #project-reading nav { display: flex; flex-wrap: wrap; gap: 12px 26px; margin: 20px 0 42px; }
+      #project-reading details { border-top: 1px solid #4b493d; }
+      #project-reading summary { padding: 18px 0; cursor: pointer; line-height: 1.5; }
+      #project-reading details p { margin: 0 0 24px; }
     </style>
     <script type="application/ld+json">
       {
@@ -197,21 +229,30 @@
         "@graph": [
           {
             "@type": "Organization",
-            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
-            "name": "weieryang",
+            "name": "WEIERYANG",
+            "alternateName": "Weieryang",
             "url": "https://weieryangart.com/",
-            "description": "weieryang manufactures custom sculptures in its own factory in China.",
+            "logo": "https://weieryangart.com/weieryang-logo.webp",
+            "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
             "email": "tangkelian@weieryang.com",
-            "telephone": "+86 133 1717 8019",
+            "telephone": "+86-133-1717-8019",
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "project inquiries",
               "email": "tangkelian@weieryang.com",
-              "telephone": "+86 133 1717 8019",
+              "telephone": "+86-133-1717-8019",
               "url": "https://wa.me/8613317178019",
               "availableLanguage": "English"
-            }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "CN"
+            },
+            "areaServed": "Worldwide",
+            "sameAs": [
+              "https://www.youtube.com/@weieryang"
+            ]
           },
           {
             "@type": "WebSite",
@@ -229,7 +270,7 @@
             "name": "Custom Outdoor Sculpture by Setting and Material | Weieryang",
             "headline": "Custom Outdoor Sculpture by Setting and Material",
             "description": "Compare custom outdoor sculpture for hotel entrances, public plazas and gardens. Browse existing work and narrow the material, surface and site brief.",
-            "abstract": "Choose a custom outdoor sculpture by deciding where it will first come into view. A piece beside a garden path invites a close look at texture. At a hotel entrance or across a public square, start with the outline and its relationship to the surrounding buildings.",
+            "abstract": "WEIERYANG makes custom sculpture in its own factory in China for hotel entrances, gardens and public plazas. For a quote, send a site photo or an authorized drawing, the approximate dimensions, quantity and delivery city. Mark where visitors will first see the work and how close they can get.",
             "url": "https://weieryangart.com/sculptures/",
             "isPartOf": {
               "@id": "https://weieryangart.com/#website"
@@ -249,7 +290,7 @@
               "@id": "https://weieryangart.com/seo-media/hotel-lobby-whale-spatial-reference.webp#image"
             },
             "inLanguage": "en",
-            "dateModified": "2026-12-02",
+            "dateModified": "2026-12-22",
             "mainEntity": {
               "@id": "https://weieryangart.com/sculptures/#applications"
             },
@@ -270,7 +311,7 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Sculpture for Hotels, Retail & Public Spaces",
+                "name": "Custom sculpture collection",
                 "item": "https://weieryangart.com/sculptures/"
               }
             ]
@@ -326,7 +367,7 @@
             "contentUrl": "https://weieryangart.com/seo-media/hotel-atrium-sculpture-multilevel-reference.webp",
             "width": 1200,
             "height": 1600,
-            "name": "Slender vertical installation viewed within a multi-level commercial atrium",
+            "name": "Atrium reference showing a pink sculpture stretching between levels of a shopping center",
             "caption": "Commercial-atrium reference: the full vertical composition against surrounding floors.",
             "representativeOfPage": false
           },
@@ -411,34 +452,34 @@
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "What is the best material for statues?",
+                "name": "How do I choose between stone, bronze and stainless steel?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Begin with the effect the design needs. Stone can carry a carved surface, bronze a patina, and stainless steel a brushed or mirror finish. Compare the options beside the materials already present at the site."
+                  "text": "Choose stone for a carved surface, bronze for a patina or stainless steel for a brushed or mirror finish. Compare samples in the light where visitors will see the piece and record the selected finish separately from the material."
                 }
               },
               {
                 "@type": "Question",
-                "name": "What are some good sculptures for outdoors?",
+                "name": "How do I choose the size of an outdoor sculpture?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Consider a landmark seen across an arrival court, a figure beside a path or a work that frames a gathering space. The size and position should follow how people approach and move around it."
+                  "text": "Mark the first clear view and the closest approach on a plan. Compare the outline against the building from a distance, then check the base and any projections against paths, doors and vehicle routes."
                 }
               },
               {
                 "@type": "Question",
-                "name": "What material is best for outdoor statues?",
+                "name": "What site details affect outdoor durability?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Exposure and care access help narrow the choice. Discuss granite, bronze, weathering steel or a specified grade of stainless steel with the team, and agree the exact material for the commission."
+                  "text": "Describe salt exposure, irrigation, splash zones and drainage at the base. Include how the site team will reach the surface for cleaning so the material, finish and care plan can be reviewed together."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Which material is best for outdoor sculpture durability?",
+                "name": "Can I commission a single piece from a sketch?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Review the material together with the finish, base, drainage and planned maintenance. Record the agreed selection and care responsibilities for the actual exposure and site."
+                  "text": "Yes. WEIERYANG accepts single-piece orders with no minimum quantity. Send a sketch you can share or a photo of the site. We can agree an NDA before you send confidential drawings. Shop drawings and models follow the contract."
                 }
               }
             ]
@@ -453,22 +494,24 @@
 </head>
   <body style="margin:0;background:#0b0b09;color:#f0eee8">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV6T388X"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
     <div id="root">
       <div class="seo-static-frame">
         <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/?route=resort-sculpture">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
         <main class="seo-fallback" data-seo-fallback="true">
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>Custom sculpture collection</span></nav>
-      <section id="applications" class="seo-application-index"><p>Sculpture for your project</p><h1 data-project-heading>Custom Outdoor Sculpture by Setting and Material</h1><p data-project-intro>Choose a custom outdoor sculpture by deciding where it will first come into view. A piece beside a garden path invites a close look at texture. At a hotel entrance or across a public square, start with the outline and its relationship to the surrounding buildings.</p><div class="seo-catalog-grid"><article class="seo-catalog-card"><h2><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a></h2><figure><img src="../seo-media/hotel-lobby-whale-spatial-reference.webp" alt="Reflective whale-form sculpture in a commercial interior with a water basin" width="1080" height="1440" loading="lazy" decoding="async" srcset="/seo-media/hotel-lobby-whale-spatial-reference-640w.webp 640w, /seo-media/hotel-lobby-whale-spatial-reference-960w.webp 960w, /seo-media/hotel-lobby-whale-spatial-reference.webp 1080w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>Spatial &amp; Engineering Study</strong> — The route between the sculpture and the water’s edge.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(1) .application-card-copy &gt; p">At a hotel, compare the silhouette from the vehicle approach with the detail a guest sees at reception. Select the view that will govern the design.</p><a href="/resort-sculpture/">Explore this application: Hotels &amp; Commercial Spaces</a></article><article class="seo-catalog-card"><h2><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a></h2><figure><img src="../seo-media/workshop-metal-hands-overview.webp" alt="Overall arrangement of hand-shaped sculptural forms during WEIERYANG fabrication" width="1080" height="1439" loading="lazy" decoding="async" srcset="/seo-media/workshop-metal-hands-overview-640w.webp 640w, /seo-media/workshop-metal-hands-overview-960w.webp 960w, /seo-media/workshop-metal-hands-overview.webp 1080w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>WEIERYANG workshop</strong> — WEIERYANG fabrication record: an overall view of the hand-form arrangement.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(2) .application-card-copy &gt; p">For a restaurant or shopfront, mark the entrance, queue and seating. The chosen piece should have a clear place in that arrangement.</p><a href="/retail-restaurant-sculpture/">Explore this application: Retail &amp; Dining Spaces</a></article><article class="seo-catalog-card"><h2><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a></h2><figure><img src="../seo-media/workshop-painted-portrait-overview.webp" alt="Painted portrait sculpture during WEIERYANG fabrication" width="1200" height="1600" loading="lazy" decoding="async" srcset="/seo-media/workshop-painted-portrait-overview-640w.webp 640w, /seo-media/workshop-painted-portrait-overview-960w.webp 960w, /seo-media/workshop-painted-portrait-overview.webp 1200w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>WEIERYANG workshop</strong> — WEIERYANG fabrication record: portrait form and painted colour areas.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(3) .application-card-copy &gt; p">For a themed destination, identify the outline or gesture that visitors should recognize as they move between spaces.</p><a href="/themed-art-installations/">Explore this application: Tourism &amp; Themed Art Installations</a></article><article class="seo-catalog-card"><h2><a href="/landscape-public-art/">Landscape &amp; Public Art</a></h2><figure><img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Flying-bird landmark sculpture during installation at a Middle East public site" width="2000" height="1398" loading="lazy" decoding="async" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>On-site installation</strong> — Lifting a wing section into position at the Middle East site.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(4) .application-card-copy &gt; p">Use a wide photograph of the park or plaza. Mark the first sightline and where a pedestrian can come close enough to see the surface.</p><a href="/landscape-public-art/">Explore this application: Landscape &amp; Public Art</a></article></div></section><h2>Find a direction. Make it belong to your site.</h2><p>Explore four sculpture settings, from a suspended atrium piece to a public landmark. Choose a direction and share the site where you imagine it.</p>
+      <section id="applications" class="seo-application-index"><p>Sculpture for your project</p><h1 data-project-heading>Custom Outdoor Sculpture by Setting and Material</h1><p data-project-intro>WEIERYANG makes custom sculpture in its own factory in China for hotel entrances, gardens and public plazas. For a quote, send a site photo or an authorized drawing, the approximate dimensions, quantity and delivery city. Mark where visitors will first see the work and how close they can get.</p>
+      <a class="matrix-jump" href="#sculpture-matrix">Compare materials by setting ↓</a>
+      <div class="seo-catalog-grid"><article class="seo-catalog-card"><h2><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a></h2><figure><img src="../seo-media/hotel-lobby-whale-spatial-reference.webp" alt="Reflective whale-form sculpture in a commercial interior with a water basin" width="1080" height="1440" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/hotel-lobby-whale-spatial-reference-640w.webp 640w, /seo-media/hotel-lobby-whale-spatial-reference-960w.webp 960w, /seo-media/hotel-lobby-whale-spatial-reference.webp 1080w" sizes="(max-width: 767px) calc(100vw - 36px), 46vw" /><figcaption><strong>Spatial &amp; Engineering Study</strong> — The route between the sculpture and the water’s edge.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(1) .application-card-copy &gt; p">At a hotel, compare the silhouette from the vehicle approach with the detail a guest sees at reception. Select the view that will govern the design.</p><a href="/resort-sculpture/">Explore this application: Hotels &amp; Commercial Spaces</a></article><article class="seo-catalog-card"><h2><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a></h2><figure><img src="../seo-media/workshop-metal-hands-overview.webp" alt="Overall arrangement of hand-shaped sculptural forms during WEIERYANG fabrication" width="1080" height="1439" loading="lazy" decoding="async" srcset="/seo-media/workshop-metal-hands-overview-640w.webp 640w, /seo-media/workshop-metal-hands-overview-960w.webp 960w, /seo-media/workshop-metal-hands-overview.webp 1080w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>WEIERYANG workshop</strong> — WEIERYANG fabrication record: an overall view of the hand-form arrangement.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(2) .application-card-copy &gt; p">For a restaurant or shopfront, mark the entrance, queue and seating. The chosen piece should have a clear place in that arrangement.</p><a href="/retail-restaurant-sculpture/">Explore this application: Retail &amp; Dining Spaces</a></article><article class="seo-catalog-card"><h2><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a></h2><figure><img src="../seo-media/workshop-painted-portrait-overview.webp" alt="Painted portrait sculpture during WEIERYANG fabrication" width="1200" height="1600" loading="lazy" decoding="async" srcset="/seo-media/workshop-painted-portrait-overview-640w.webp 640w, /seo-media/workshop-painted-portrait-overview-960w.webp 960w, /seo-media/workshop-painted-portrait-overview.webp 1200w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>WEIERYANG workshop</strong> — WEIERYANG fabrication record: portrait form and painted colour areas.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(3) .application-card-copy &gt; p">For a themed destination, identify the outline or gesture that visitors should recognize as they move between spaces.</p><a href="/themed-art-installations/">Explore this application: Tourism &amp; Themed Art Installations</a></article><article class="seo-catalog-card"><h2><a href="/landscape-public-art/">Landscape &amp; Public Art</a></h2><figure><img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Flying-bird landmark sculpture during installation at a Middle East public site" width="2000" height="1398" loading="lazy" decoding="async" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption><strong>On-site installation</strong> — Lifting a wing section into position at the Middle East site.</figcaption></figure><p data-project-bind="#applications .application-card:nth-of-type(4) .application-card-copy &gt; p">Use a wide photograph of the park or plaza. Mark the first sightline and where a pedestrian can come close enough to see the surface.</p><a href="/landscape-public-art/">Explore this application: Landscape &amp; Public Art</a></article></div></section><h2>Find a direction. Make it belong to your site.</h2><p>Explore four sculpture settings, from a suspended atrium piece to a public landmark. Choose a direction and share the site where you imagine it.</p>
       <section class="seo-catalog-grid" aria-label="Custom sculpture directions">
         <article class="seo-catalog-card">
           <p>Lobby / water feature</p><h2><a href="/sculptures/mirror-lobby-sculpture/">Mirror sculpture for a lobby or water feature</a></h2>
-          <figure><img src="../seo-media/hotel-lobby-whale-spatial-reference.webp" alt="Reflective whale-form sculpture, suspended spheres and water basin in a glazed commercial interior" width="1080" height="1440" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/hotel-lobby-whale-spatial-reference-640w.webp 640w, /seo-media/hotel-lobby-whale-spatial-reference-960w.webp 960w, /seo-media/hotel-lobby-whale-spatial-reference.webp 1080w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption>Commercial-space reference: complete view of the sculpture, water basin and surrounding circulation.</figcaption></figure>
+          <figure><img src="../seo-media/hotel-lobby-whale-spatial-reference.webp" alt="Reflective whale-form sculpture, suspended spheres and water basin in a glazed commercial interior" width="1080" height="1440" loading="lazy" decoding="async" srcset="/seo-media/hotel-lobby-whale-spatial-reference-640w.webp 640w, /seo-media/hotel-lobby-whale-spatial-reference-960w.webp 960w, /seo-media/hotel-lobby-whale-spatial-reference.webp 1080w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption>Commercial-space reference: complete view of the sculpture, water basin and surrounding circulation.</figcaption></figure>
           <p>A reflective focal point needs room to work. Start with guest circulation, the water edge and the surrounding architecture, then develop a distinct sculpture for your lobby.</p><p>Spatial &amp; Engineering Study — the reflective whale form, basin and guest route.</p>
           <a href="/sculptures/mirror-lobby-sculpture/">Review this direction</a>
         </article><article class="seo-catalog-card">
           <p>Atrium / interior landmark</p><h2><a href="/sculptures/vertical-atrium-sculpture/">Vertical sculpture for a multi-level atrium</a></h2>
-          <figure><img src="../seo-media/hotel-atrium-sculpture-multilevel-reference.webp" alt="Slender vertical installation viewed within a multi-level commercial atrium" width="1200" height="1600" loading="lazy" decoding="async" srcset="/seo-media/hotel-atrium-sculpture-multilevel-reference-640w.webp 640w, /seo-media/hotel-atrium-sculpture-multilevel-reference-960w.webp 960w, /seo-media/hotel-atrium-sculpture-multilevel-reference.webp 1200w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption>Commercial-atrium reference: the full vertical composition against surrounding floors.</figcaption></figure>
+          <figure><img src="../seo-media/hotel-atrium-sculpture-multilevel-reference.webp" alt="Atrium reference showing a pink sculpture stretching between levels of a shopping center" data-study-alt width="1200" height="1600" loading="lazy" decoding="async" srcset="/seo-media/hotel-atrium-sculpture-multilevel-reference-640w.webp 640w, /seo-media/hotel-atrium-sculpture-multilevel-reference-960w.webp 960w, /seo-media/hotel-atrium-sculpture-multilevel-reference.webp 1200w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption>Commercial-atrium reference: the full vertical composition against surrounding floors.</figcaption></figure>
           <p>An atrium sculpture is seen from several floors at once. Develop its silhouette and scale with the building team, with clearances, structural interfaces and installation access considered together.</p><p>Spatial &amp; Engineering Study — views from the ground floor and upper galleries.</p>
           <a href="/sculptures/vertical-atrium-sculpture/">Review this direction</a>
         </article><article class="seo-catalog-card">
@@ -487,31 +530,77 @@
       <p><a href="/resort-sculpture/">Review the hotel and resort sculpture service</a></p>
 
 <section id="project-reading" class="section-shell wy-section" data-project-reading>
-<h2>Compare material routes across the collection</h2>
-<p>Use the work above to separate the form you like from the finish you need. With custom outdoor metal sculptures, for example, a similar outline can have a brushed steel surface, a mirror finish or a bronze patina. Bring the preferred surface sample back to the site before approving it.</p>
-<div style="overflow-x:auto"><table style="width:100%;text-align:left;border-collapse:collapse">
-<thead><tr><th scope="col" style="padding:.65em .8em .65em 0">Setting</th><th scope="col" style="padding:.65em .8em .65em 0">Direction to explore</th><th scope="col" style="padding:.65em .8em .65em 0">What to bring to review</th></tr></thead>
-<tbody>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Open hotel approach</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Stainless steel when reflection is part of the design</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Photographs of the buildings and sky that the piece would reflect.</td></tr>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Enclosed garden</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Bronze or carved stone for close viewing</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">The path, planting colours and the surface immediately around the base.</td></tr>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Public landscape</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Weathering steel, stone or a mixed-material form</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">A plan of the long views, the plinth and the surrounding paving.</td></tr>
-<tr><th scope="row" style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">Retail or themed entrance</th><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">An original sculptural form with a finish sample</td><td style="vertical-align:top;padding:.65em .8em .65em 0;border-top:1px solid currentColor">The arrival sequence and the part of the outline that identifies the piece at a distance.</td></tr>
-</tbody></table></div>
-<p>When comparing custom outdoor statues, keep one reference for the shape and another for the surface. To narrow a custom outdoor sculpture brief, move from this collection to <a href="/materials/">material choices</a> or send <a href="/commission/">the proposed location</a>.</p>
-<nav aria-label="Sculpture buying guides" style="font-family:inherit; display:flex; flex-wrap:wrap; gap:.35em 1em; border-top:1px solid currentColor; padding-top:.6em; overflow-wrap:anywhere">
-  <a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">grade of stainless steel</a>
-  <a href="/insights/how-to-commission-custom-outdoor-sculpture/">custom outdoor sculpture brief</a>
+<h2 id="sculpture-matrix">Sculpture materials and specifications by setting</h2>
+<p>Start with the view, then specify the material and finish separately. Use the last column to mark up a drawing or prepare a site photo for a quote.</p>
+<p class="matrix-hint">Scroll across the table for finish and fabrication details.</p>
+<div class="matrix-scroll" role="region" aria-labelledby="sculpture-matrix" tabindex="0">
+  <table>
+    <caption><span>Single-piece custom orders · 15–30 days production lead time · <a href="/custom-outdoor-sculpture-supplier/#drawing-to-fabrication">OEM from authorized drawings or ODM from a concept</a></span></caption>
+    <thead>
+      <tr>
+        <th scope="col">Sculpture and setting</th>
+        <th scope="col">Material options</th>
+        <th scope="col">Finish and site conditions</th>
+        <th scope="col">Production brief</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><a href="/resort-sculpture/">Hotel lobby or atrium</a></th>
+        <td><a href="/stainless-steel-sculpture/">304 or 316L stainless steel</a></td>
+        <td>Compare a brushed sample with a <a href="/sculptures/mirror-lobby-sculpture/">mirror finish</a> from reception and nearby seats.</td>
+        <td>Mark the floor footprint and upper-level views on a section, as in the <a href="/projects/hotel-lobby-sculpture-engineering-case/">atrium study</a>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/sculptures/tree-canopy-sculpture/">Resort entrance canopy</a></th>
+        <td>Stainless steel or mixed materials</td>
+        <td>Check glare from the approach and compare surface samples against planting and paving.</td>
+        <td>Show the crown width, guest path and vehicle lane on the <a href="/insights/hotel-arrival-sculpture-site-brief/">arrival plan</a>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/garden-sculpture/">Garden figures</a></th>
+        <td><a href="/bronze-sculpture/">Cast bronze</a> or <a href="/stone-sculpture/">carved granite</a></td>
+        <td>Compare bronze patina or honed stone at close range. Mark irrigation and drainage at the base.</td>
+        <td>Specify each figure, spacing and plinth size. See the <a href="/projects/paired-deer-garden-sculpture/">paired deer study</a>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/water-feature-sculpture/">Poolside or water feature</a></th>
+        <td>316L stainless steel or stone</td>
+        <td>Map wet and dry faces. Check how staff can reach a polished surface for cleaning.</td>
+        <td>Draw the waterline and access points. Assign the <a href="/insights/water-feature-sculpture-oem-scope/">artwork and basin scope</a>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/public-art/">Public plaza or landmark</a></th>
+        <td><a href="/materials/#project-reading">Weathering steel</a>, granite or stainless steel</td>
+        <td>Trace runoff from weathering steel across paving. Review reflective surfaces from the approach.</td>
+        <td>Mark the base, transport sections and lifting area. See the <a href="/insights/middle-east-stainless-steel-landmark-sculpture/">bird landmark assembly</a>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/retail-restaurant-sculpture/">Retail or restaurant wall</a></th>
+        <td>Bronze, stainless steel or mixed materials</td>
+        <td>Compare color, sheen and the shadow cast by the relief under the planned lighting.</td>
+        <td>Send a wall elevation with panel joints and fixing zones. Compare the <a href="/projects/blue-disc-wall-sculpture/">blue disc wall study</a>.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p><a href="/materials/">Compare sculpture materials</a> or <a href="/commission/">send a site photo for review</a>. Include approximate dimensions and the delivery city. We reply within 1 business day and prepare a formal quotation after reviewing the scope.</p>
+<nav aria-label="Sculpture buying guides">
+  <a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">Compare 304 and 316L outdoors</a>
+  <a href="/insights/material-led-sculpture-review-2026/">Review outdoor materials by exposure</a>
+  <a href="/ru/interior-sculpture/" lang="ru" hreflang="ru">Интерьерная скульптура на заказ</a>
+  <a href="/insights/how-to-commission-custom-outdoor-sculpture/">Prepare an outdoor sculpture brief</a>
 </nav>
 <section id="faq" aria-labelledby="faq-title">
 <h2 id="faq-title">Choosing a work from the collection</h2>
-<details data-faq-source="PAA"><summary>What is the best material for statues?</summary>
-<p>Begin with the effect the design needs. Stone can carry a carved surface, bronze a patina, and stainless steel a brushed or mirror finish. Compare the options beside the materials already present at the site.</p></details>
-<details data-faq-source="PAA"><summary>What are some good sculptures for outdoors?</summary>
-<p>Consider a landmark seen across an arrival court, a figure beside a path or a work that frames a gathering space. The size and position should follow how people approach and move around it.</p></details>
-<details data-faq-source="PAA"><summary>What material is best for outdoor statues?</summary>
-<p>Exposure and care access help narrow the choice. Discuss granite, bronze, weathering steel or a specified grade of stainless steel with the team, and agree the exact material for the commission.</p></details>
-<details data-faq-source="PAA"><summary>Which material is best for outdoor sculpture durability?</summary>
-<p>Review the material together with the finish, base, drainage and planned maintenance. Record the agreed selection and care responsibilities for the actual exposure and site.</p></details>
+<details><summary>How do I choose between stone, bronze and stainless steel?</summary>
+<p>Choose stone for a carved surface, bronze for a patina or stainless steel for a brushed or mirror finish. Compare samples in the light where visitors will see the piece and record the selected finish separately from the material.</p></details>
+<details><summary>How do I choose the size of an outdoor sculpture?</summary>
+<p>Mark the first clear view and the closest approach on a plan. Compare the outline against the building from a distance, then check the base and any projections against paths, doors and vehicle routes.</p></details>
+<details><summary>What site details affect outdoor durability?</summary>
+<p>Describe salt exposure, irrigation, splash zones and drainage at the base. Include how the site team will reach the surface for cleaning so the material, finish and care plan can be reviewed together.</p></details>
+<details><summary>Can I commission a single piece from a sketch?</summary>
+<p>Yes. WEIERYANG accepts single-piece orders with no minimum quantity. Send a sketch you can share or a photo of the site. We can agree an NDA before you send confidential drawings. Shop drawings and models follow the contract.</p></details>
 </section>
 </section>
 </main>
@@ -519,7 +608,7 @@
 <div><h2>WEIERYANG</h2><p>Custom sculpture for hotels, resorts and public spaces. Design, fabrication, export packing and overseas installation guidance.</p><p>International project inquiries welcome. Delivery and local installation responsibilities are agreed for each commission.</p></div>
 <div><h2>Applications</h2><a href="/sculptures/">All sculpture applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a><a href="/custom-sculpture/">Custom sculpture</a><a href="/garden-sculpture/">Garden sculpture</a><a href="/public-art/">Public art</a><a href="/water-feature-sculpture/">Water feature sculpture</a></div>
 <div><h2>Materials &amp; evidence</h2><a href="/stainless-steel-sculpture/">Stainless steel</a><a href="/bronze-sculpture/">Bronze</a><a href="/stone-sculpture/">Stone</a><a href="/projects/">Projects &amp; reference studies</a><a href="/process/">Process</a><a href="/insights/">Buyer guides</a><a href="/faq/">Commission FAQ</a></div>
-<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Sculpture%20for%20Hotels%2C%20Retail%20%26%20Public%20Spaces%20%7C%20WEIERYANG%0Ahttps%3A%2F%2Fweieryangart.com%2Fsculptures%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
+<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Sculpture%20for%20Hotels%2C%20Retail%20%26%20Public%20Spaces%20%7C%20WEIERYANG%0Ahttps%3A%2F%2Fweieryangart.com%2Fsculptures%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="https://www.youtube.com/@weieryang">YouTube</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
 </div></footer>
       </div>
     </div>
@@ -529,9 +618,12 @@
   // React mounts over the server-rendered main. Use the same editorial nodes in the English view.
   (() => {
     const root = document.getElementById('root');
+    const studyAlts = new Map(Array.from(root.querySelectorAll('img[data-study-alt]'),
+      image => [image.src, image.alt]));
     const sourceHeading = root.querySelector('[data-project-heading]');
     const sourceIntro = root.querySelector('[data-project-intro]');
     const reading = root.querySelector('[data-project-reading]');
+    const matrixLink = root.querySelector('.matrix-jump');
     if (!sourceHeading || !sourceIntro || !reading) return;
     const title = sourceHeading.textContent.trim();
     const lead = sourceIntro.textContent.trim();
@@ -543,6 +635,11 @@
       scheduled = false;
       const main = root.querySelector('main.site-shell');
       if (!main) return;
+      const leadImage = main.querySelector('.application-browser img');
+      if (leadImage && leadImage.fetchPriority !== 'high') {
+        leadImage.fetchPriority = 'high';
+        leadImage.loading = 'eager';
+      }
       const heading = main.querySelector('h1');
       if (!heading) return;
       const intro = heading.parentElement.querySelector('.hero-body') || heading.nextElementSibling;
@@ -565,8 +662,14 @@
         else faq.style.removeProperty('display');
       }
       if (!english) {
+        matrixLink.remove();
         if (main.contains(reading)) reading.remove();
         return;
+      }
+      if (!main.contains(matrixLink)) intro.after(matrixLink);
+      for (const image of root.querySelectorAll('.collection-directions img')) {
+        const alt = studyAlts.get(image.src);
+        if (alt && image.alt !== alt) image.alt = alt;
       }
       if (!main.contains(reading)) {
         const end = main.querySelector(':scope > .qualification-band, :scope > footer');
