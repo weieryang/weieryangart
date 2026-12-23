@@ -38,4 +38,70 @@
       yandexMetricaId: counterId(config.yandexMetricaId) ?? counterId(meta("wy-yandex-metrica-id")),
     });
   };
+
+  // Reuse the static channel link when the app replaces the initial footer.
+  document.addEventListener("readystatechange", () => {
+    const root = document.getElementById("root");
+    const channel = root?.querySelector('footer.wy-footer a[href="https://www.youtube.com/@weieryang"]');
+    if (!channel) return;
+    function syncChannel() {
+      const contact = root.querySelector('footer.site-footer .footer-links a[href^="mailto:"]');
+      if (contact && !contact.parentElement.contains(channel)) contact.after(channel);
+    }
+    new MutationObserver(syncChannel).observe(root, { childList: true });
+    syncChannel();
+  }, { once: true });
+
+  // These routes supply their English copy in HTML. Read it before the
+  // application module replaces the static view, then reuse the existing UI.
+  if (!document.currentScript?.hasAttribute("data-project-copy")) return;
+  document.addEventListener("readystatechange", () => {
+    const root = document.getElementById("root");
+    const source = root?.querySelector(".seo-fallback");
+    if (!source) return;
+    const heading = source.querySelector("h1").textContent.trim();
+    const lead = source.querySelector("h1 + p").textContent.trim();
+    const alt = source.querySelector("img")?.alt;
+    const note = source.querySelector("[data-project-brief]");
+    const answers = Array.from(source.querySelectorAll("[data-project-faq] article"), article =>
+      [article.querySelector("h3").textContent, article.querySelector("p").textContent]);
+    const original = new WeakMap();
+
+    function applyCopy() {
+      const main = root.querySelector(":scope > main.site-shell");
+      const title = main?.querySelector("h1");
+      if (!title) return;
+      const english = /^en(?:-|$)/i.test(document.documentElement.lang);
+      function set(node, value, key = "textContent") {
+        if (!node || !value) return;
+        if (english) {
+          if (!original.has(node)) original.set(node, node[key]);
+          if (node[key] !== value) node[key] = value;
+        } else if (original.has(node) && node[key] === value) {
+          node[key] = original.get(node);
+        }
+      }
+      set(title, heading);
+      set(title.nextElementSibling, lead);
+      const hero = title.closest("section");
+      set(hero?.querySelector("img"), alt, "alt");
+      if (note) {
+        if (!english) note.remove();
+        else if (!main.contains(note)) hero?.after(note);
+      }
+      const rows = main.querySelectorAll(".seo-faq-visible dl > div, .application-faq details");
+      if (rows.length === answers.length) {
+        rows.forEach((row, i) => {
+          set(row.querySelector("dt, summary"), answers[i][0]);
+          set(row.querySelector("dd, p"), answers[i][1]);
+        });
+      }
+    }
+    // Only the root mount and language switches need a refresh. Form input
+    // and the content of open disclosures are left alone.
+    const observer = new MutationObserver(applyCopy);
+    observer.observe(root, { childList: true });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    applyCopy();
+  }, { once: true });
 })();

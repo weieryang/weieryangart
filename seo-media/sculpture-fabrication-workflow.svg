@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1600" height="1200" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">From a sculpture drawing to an export crate</title>
+  <desc id="description">Review the authorized drawing and overall dimensions. Fabricate the approved form, check the agreed details before shipment and prepare the sculpture for export packing.</desc>
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="0.86" y2="1">
+      <stop stop-color="#f4bd9f"/>
+      <stop offset=".35" stop-color="#c86a46"/>
+      <stop offset=".7" stop-color="#773b2b"/>
+      <stop offset="1" stop-color="#da8860"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#894a36"/>
+      <stop offset=".6" stop-color="#f5b58c"/>
+      <stop offset="1" stop-color="#aa5436"/>
+    </linearGradient>
+    <path id="outline" fill-rule="evenodd" d="M-39 61C-82 22-48-34 34-71
+      C10-20 99 11 18 61Z M-17 38C24 22 7 0 5-21C-22-1-37 21-17 38Z"/>
+    <g id="form" stroke="#f4bc9a" stroke-width="2.2">
+      <use xlink:href="#outline" fill="url(#bronze)"/>
+      <path d="M-39 61C-88 6 0-44 34-71C-48-34-82 22-39 61Z" fill="url(#edge)"/>
+      <path d="M5-21C7 0 24 22-17 38C19 38 46 16 5-21Z" fill="#49291e"/>
+      <path d="M34-71C0-23 106 8-39 61H18C99 11 10-20 34-71Z" fill="url(#edge)"/>
+    </g>
+    <g id="plinth" stroke="#e5dfd1" stroke-width="3">
+      <path fill="#24231e" d="M-69 61H55V75H-69Z"/>
+      <path fill="#484339" d="M55 61L73 53V67L55 75Z"/>
+      <path fill="#34332d" d="M-69 61L-51 53H73L55 61Z"/>
+    </g>
+    <clipPath id="top"><path d="M-80-80H80V-39L-80-23Z"/></clipPath>
+    <clipPath id="bottom"><path d="M-80-23L80-39V80H-80Z"/></clipPath>
+    <g id="arrow" fill="none" stroke="#e98b67" stroke-width="4">
+      <path d="M-23 0H23M9-13L23 0L9 13"/>
+    </g>
+  </defs>
+  <rect width="800" height="600" fill="#141411"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#45423a" stroke-width="2" d="M24 300H776M400 24V94M400 166V268M400 332V394M400 466V576"/>
+    <use xlink:href="#arrow" x="400" y="130"/>
+    <use xlink:href="#arrow" x="400" y="430"/>
+    <g transform="translate(200 126)">
+      <path stroke="#6c665b" stroke-width="2.5" d="M-92-78H-101V96H79V86"/>
+      <path fill="#201f1b" stroke="#e5dfd1" stroke-width="3" d="M-90-89H56L90-55V85H-90Z"/>
+      <path stroke="#e5dfd1" stroke-width="3" d="M56-89V-55H90"/>
+      <g transform="translate(9 -7) scale(.78)" stroke="#f4a886" stroke-width="3.8">
+        <use xlink:href="#outline"/>
+        <path d="M34-71C0-23 106 8-39 61M5-21C46 16 19 38-17 38"/>
+        <use xlink:href="#plinth"/>
+      </g>
+      <path stroke="#9c9689" stroke-width="1.8" stroke-dasharray="5 6" d="M9-76V63M-72-63H30M-72 51H-49"/>
+      <path stroke="#e5dfd1" stroke-width="2.8" d="M-60-63V51M-67-56L-60-63L-53-56M-67 44L-60 51L-53 44M-42 69H65M-36 63L-42 69L-36 75M59 63L65 69L59 75"/>
+    </g>
+    <g transform="translate(605 143) scale(1.1)">
+      <use xlink:href="#plinth"/>
+      <use xlink:href="#form" clip-path="url(#bottom)"/>
+      <use xlink:href="#form" clip-path="url(#top)" transform="translate(0 -22)"/>
+      <path stroke="#f4bc9a" stroke-width="2.4" d="M-32-28L33-34M-32-50L33-56"/>
+      <path stroke="#b7afa2" stroke-width="2.5" stroke-dasharray="4 6" d="M-32-33V-47M33-39V-53"/>
+      <path stroke="#e5dfd1" stroke-width="3" d="M-66-56V-9M-76-19L-66-9L-56-19M67-67V-20M57-30L67-20L77-30"/>
+    </g>
+    <g transform="translate(174 425) scale(1.16)">
+      <use xlink:href="#plinth"/>
+      <use xlink:href="#form"/>
+      <g transform="translate(50 -2)">
+        <path stroke="#141411" stroke-width="16" d="M23 23L56 56"/>
+        <path stroke="#e5dfd1" stroke-width="9" d="M23 23L56 56"/>
+        <circle r="37" fill="#141411" stroke="#f1eee6" stroke-width="4"/>
+        <path stroke="#f2a07c" stroke-width="5.5" d="M-17 0L-5 12L18-12"/>
+      </g>
+    </g>
+    <g transform="translate(600 427)" stroke="#e5dfd1" stroke-width="3">
+      <path fill="#27241f" d="M-89-53L-32-81L89-61V57L32 85L-89 65Z"/>
+      <path fill="#443b31" d="M-89-53L-32-81L89-61L32-33Z"/>
+      <path fill="#38332a" d="M32-33L89-61V57L32 85Z"/>
+      <g stroke="#8e8372" stroke-width="2">
+        <path d="M-70-63L51-43M-51-72L70-52M-49-46V71M-9-40V78M51-42V75M70-52V66"/>
+      </g>
+      <path d="M-89-53L32-33L89-61M32-33V85M-89 53L32 73L89 45M-89-41L32-21L89-49"/>
+      <path fill="#723d2b" stroke="#f4ab84" d="M-78-39L-63-37L21 55V71L10 69L-78-28Z"/>
+      <path fill="#9b5337" stroke="#f4ab84" d="M-78 43L7-25L21-23V-12L-64 57L-78 55Z"/>
+      <path stroke="#f1eee6" stroke-width="3.5" d="M52 30V-8M45 5L52-8L59-2M71 21V-17M64-4L71-17L78-11M45 42L78 26"/>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700" font-size="34">
+    <g fill="#e88e6b">
+      <text x="28" y="58">01</text>
+      <text x="430" y="58">02</text>
+      <text x="28" y="358">03</text>
+      <text x="430" y="358">04</text>
+    </g>
+    <g fill="#f1eee6" text-anchor="middle">
+      <text x="200" y="268">Drawing review</text>
+      <text x="600" y="268">Fabrication</text>
+      <text x="200" y="568">Inspection</text>
+      <text x="600" y="568">Export packing</text>
+    </g>
+  </g>
+</svg>

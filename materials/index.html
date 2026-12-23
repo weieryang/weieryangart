@@ -17,25 +17,26 @@
     <script>document.documentElement.classList.add("js","app-ready")</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="description" content="Sculpture material routes for bronze, stainless steel, stone, corten, patina, reflection, drainage, and outdoor exposure." />
+    <meta name="description" content="Compare bronze, 304 and 316L stainless steel, granite and weathering steel for custom sculpture. Review finish samples, site exposure and quote scope." />
     <meta name="theme-color" content="#0b0b09" />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 
     <link rel="canonical" href="https://weieryangart.com/materials/" />
+    <link rel="alternate" type="text/plain" href="https://weieryangart.com/llms.txt">
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WEIERYANG" />
-    <meta property="og:title" content="Sculpture Materials | WEIERYANG Sculpture Studio" />
-    <meta property="og:description" content="Sculpture material routes for bronze, stainless steel, stone, corten, patina, reflection, drainage, and outdoor exposure." />
+    <meta property="og:title" content="Compare Sculpture Materials and Finishes | WEIERYANG" />
+    <meta property="og:description" content="Compare bronze, 304 and 316L stainless steel, granite and weathering steel for custom sculpture. Review finish samples, site exposure and quote scope." />
     <meta property="og:url" content="https://weieryangart.com/materials/" />
     <meta property="og:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta property="og:image:alt" content="Illustrative study of bronze, stainless steel and dark stone finishes" />
+    <meta property="og:image:alt" content="WEIERYANG custom sculpture design sketch with metal and stone samples" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Sculpture Materials | WEIERYANG Sculpture Studio" />
-    <meta name="twitter:description" content="Sculpture material routes for bronze, stainless steel, stone, corten, patina, reflection, drainage, and outdoor exposure." />
+    <meta name="twitter:title" content="Compare Sculpture Materials and Finishes | WEIERYANG" />
+    <meta name="twitter:description" content="Compare bronze, 304 and 316L stainless steel, granite and weathering steel for custom sculpture. Review finish samples, site exposure and quote scope." />
     <meta name="twitter:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta name="twitter:image:alt" content="Illustrative study of bronze, stainless steel and dark stone finishes" />
+    <meta name="twitter:image:alt" content="WEIERYANG custom sculpture design sketch with metal and stone samples" />
     <style>
       html.js .seo-static-frame {
         display: none;
@@ -189,6 +190,58 @@
           grid-template-columns: 1fr;
         }
       }
+
+      /* Keep the first inquiry action and the site brief together. */
+      .site-shell .secondary-hero {
+        min-height: 0;
+        gap: clamp(24px, 4vw, 64px);
+        padding-block: calc(var(--header-height) + 32px) 48px;
+      }
+      .site-shell .secondary-hero h1 {
+        max-width: 16ch;
+        font-size: clamp(52px, 5.5vw, 88px);
+        line-height: .96;
+      }
+      .site-shell .secondary-hero figure img { height: auto; max-height: min(64vh, 620px); }
+      .site-shell .secondary-hero .secondary-breadcrumb { margin-block: 0 16px; font-size: 11px; flex-wrap: wrap; }
+      .site-shell .secondary-hero .hero-cta { margin-top: 20px; min-width: min(260px, 100%); }
+      .site-shell .secondary-hero .hero-cta-note { margin-top: 10px; font-size: 13px; line-height: 1.5; }
+      .site-shell .hero-cta, .seo-fallback .hero-cta { white-space: normal; max-width: 100%; color: #fff9f3; }
+      .site-shell .secondary-hero, .site-shell .secondary-scope { --text-faint: #b7b3aa; }
+      .seo-static-frame, #project-reading, #faq { overflow-wrap: anywhere; }
+      .site-shell .secondary-hero > div { min-width: 0; }
+      .site-shell #project-reading + .seo-route-content { display: none; }
+      @media (min-width: 761px) {
+        #project-reading th[scope="row"] { min-width: 9rem; overflow-wrap: normal; }
+      }
+      #project-reading a { color: #efac90; text-decoration: underline; text-underline-offset: .2em; }
+      .site-shell .seo-route-footer { margin-bottom: clamp(32px, 6vw, 90px); }
+      .seo-route-footer > #faq { background: var(--bg-soft); padding: clamp(20px, 4vw, 54px); }
+      #faq { align-content: start; display: grid; gap: .85em; }
+      #faq h2 { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.2; }
+      #faq summary { min-height: 44px; padding-block: 12px; border-top: 1px solid #47463f; cursor: pointer; font-weight: 700; line-height: 1.5; }
+      #faq p { color: #cec9be; line-height: 1.65; }
+      #faq summary:focus-visible, #project-reading a:focus-visible { outline: 2px solid #efac90; outline-offset: 3px; }
+      @media (max-width: 760px) {
+        .site-shell .secondary-hero { padding-block: calc(var(--header-height) + 16px) 32px; }
+        .site-shell .secondary-hero h1 { font-size: clamp(38px, 12vw, 64px); }
+        .site-shell .secondary-hero [data-project-intro] { margin-top: 14px; font-size: 15px; line-height: 1.55; }
+        .site-shell .secondary-hero .hero-cta { margin-top: 16px; }
+        .site-shell .secondary-hero .secondary-breadcrumb { margin-bottom: 8px; }
+        .seo-static-frame .wy-top { position: static; }
+        .seo-static-frame .wy-applications > div { position: static; max-width: 100%; }
+        .seo-fallback { padding-top: 32px; }
+        .seo-planning-table table { min-width: 0; }
+        .seo-planning-table thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+        .seo-planning-table tbody, .seo-planning-table tr, .seo-planning-table td, .seo-planning-table th { display: block; }
+        .seo-planning-table tbody th { background: #24231f; }
+        .seo-planning-table td::before { content: attr(data-label); display: block; font-weight: 700; color: #efac90; }
+      }
+      @media (max-width: 400px) and (max-height: 680px) {
+        .site-shell .secondary-hero .hero-eyebrow { display: none; }
+        .site-shell .secondary-hero h1 { max-width: none; font-size: 10vw; }
+        .site-shell .secondary-hero [data-project-intro] { font-size: 14px; line-height: 1.5; }
+      }
     </style>
     <script type="application/ld+json">
       {
@@ -196,47 +249,36 @@
         "@graph": [
           {
             "@type": "Organization",
-            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
             "name": "WEIERYANG",
+            "alternateName": "Weieryang",
             "url": "https://weieryangart.com/",
             "logo": "https://weieryangart.com/weieryang-logo.webp",
-            "description": "WEIERYANG is a sculpture studio and manufacturer based in China. We make custom sculptures from client drawings or develop original designs with designers, contractors, suppliers, developer procurement teams and private owners.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "CN"
-            },
+            "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
             "email": "tangkelian@weieryang.com",
-            "telephone": "+86 133 1717 8019",
-            "areaServed": "Worldwide",
-            "knowsAbout": [
-              "Custom outdoor sculpture",
-              "Custom sculpture from client drawings",
-              "Stainless steel sculpture fabrication",
-              "Structural coordination",
-              "Export packing",
-              "Overseas installation guidance"
-            ],
+            "telephone": "+86-133-1717-8019",
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "project inquiries",
               "email": "tangkelian@weieryang.com",
-              "telephone": "+86 133 1717 8019",
-              "availableLanguage": [
-                "English",
-                "Arabic",
-                "Chinese",
-                "French",
-                "Spanish",
-                "German"
-              ]
-            }
+              "telephone": "+86-133-1717-8019",
+              "url": "https://wa.me/8613317178019",
+              "availableLanguage": "English"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "CN"
+            },
+            "areaServed": "Worldwide",
+            "sameAs": [
+              "https://www.youtube.com/@weieryang"
+            ]
           },
           {
             "@type": "WebSite",
             "@id": "https://weieryangart.com/#website",
             "url": "https://weieryangart.com/",
-            "name": "WEIERYANG",
+            "name": "weieryang",
             "publisher": {
               "@id": "https://weieryangart.com/#organization"
             },
@@ -245,16 +287,24 @@
           {
             "@type": "CollectionPage",
             "@id": "https://weieryangart.com/materials/#page",
-            "name": "Sculpture Materials | WEIERYANG Sculpture Studio",
-            "headline": "Material decisions for bronze, stainless steel, stone and hybrids",
-            "description": "Sculpture material routes for bronze, stainless steel, stone, corten, patina, reflection, drainage, and outdoor exposure.",
+            "name": "Compare Sculpture Materials and Finishes | WEIERYANG",
+            "headline": "Sculpture Materials and Finishes",
+            "description": "Compare bronze, 304 and 316L stainless steel, granite and weathering steel for custom sculpture. Review finish samples, site exposure and quote scope.",
             "url": "https://weieryangart.com/materials/",
             "isPartOf": {
               "@id": "https://weieryangart.com/#website"
             },
-            "about": {
-              "@id": "https://weieryangart.com/#organization"
-            },
+            "about": [
+              {
+                "@id": "https://weieryangart.com/bronze-sculpture/#service"
+              },
+              {
+                "@id": "https://weieryangart.com/stainless-steel-sculpture/#service"
+              },
+              {
+                "@id": "https://weieryangart.com/stone-sculpture/#service"
+              }
+            ],
             "image": [
               "https://weieryangart.com/seo-media/material-samples-dark.webp",
               "https://weieryangart.com/seo-media/material-swatch-strip.webp",
@@ -264,7 +314,10 @@
               "@id": "https://weieryangart.com/seo-media/material-samples-dark.webp#image"
             },
             "inLanguage": "en",
-            "dateModified": "2026-12-02"
+            "dateModified": "2026-12-02",
+            "breadcrumb": {
+              "@id": "https://weieryangart.com/materials/#breadcrumb"
+            }
           },
           {
             "@type": "BreadcrumbList",
@@ -278,10 +331,11 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Material decisions for bronze, stainless steel, stone and hybrids",
+                "name": "Sculpture materials",
                 "item": "https://weieryangart.com/materials/"
               }
-            ]
+            ],
+            "@id": "https://weieryangart.com/materials/#breadcrumb"
           },
           {
             "@type": "ImageObject",
@@ -322,26 +376,42 @@
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "What should I send before requesting a quote?",
+                "name": "Which sculpture materials can I specify?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Send site photos or drawings, approximate dimensions, material direction, destination country, installation access and the required completion date."
+                  "text": "Weieryang works with bronze, 304 and 316L stainless steel, stone including granite, weathering steel and combinations of these materials. For mixed work, identify the material of the sculpture, frame and base separately."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Can WEIERYANG review confidential drawings?",
+                "name": "How should a hotel team approve a finish?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Project drawings can be reviewed privately, and an NDA can be discussed before detailed technical review."
+                  "text": "Label the sample with the material and finish, then view it beside the actual paving or wall under daytime and evening light. Record the accepted sample, viewing position and approver in the project documents."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Do you support overseas delivery and installation?",
+                "name": "What can I send for a first review?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The delivery route can include segmentation, trial assembly, export packing, documentation and installation guidance for the local site team."
+                  "text": "One authorized drawing, sketch or site photo is enough to start. Include the approximate size, quantity, destination and exposure. We accept single pieces with no minimum order quantity. A budget is optional."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When are shop drawings and models provided?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We provide shop drawings and models after contract signing. The contract sets design rights. We can agree an NDA and a transfer method before you share restricted files."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who arranges international delivery and lifting?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The quotation and contract assign packing, freight, insurance, customs clearance, unloading, lifting and local installation. Name the delivery point and site contact so the quote can distinguish delivery from placement on the base."
                 }
               }
             ]
@@ -349,7 +419,7 @@
         ]
       }
     </script>
-    <title>Sculpture Materials | WEIERYANG Sculpture Studio</title>
+    <title>Compare Sculpture Materials and Finishes | WEIERYANG</title>
     <script type="module" crossorigin src="../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../assets/main-BKGOBvie.css">
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
@@ -359,69 +429,155 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="root">
       <div class="seo-static-frame">
-        <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/?route=resort-sculpture">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
+        <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
         <main class="seo-fallback" data-seo-fallback="true">
-      <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>Material decisions for bronze, stainless steel, stone and hybrids</span></nav>
-      <h1>Material decisions for bronze, stainless steel, stone and hybrids</h1>
-      <p>Materials decide whether a sculpture survives its site with dignity. Bronze, stainless steel, stone, corten, patina, reflection, drainage, touch and exposure are project decisions made before final decoration.</p>
-
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Sculpture materials</span></nav>
+      <h1 data-project-heading>Sculpture Materials and Finishes</h1>
+      <p data-project-intro>Choose a sculpture material for the site, then specify the finish separately. Weieryang works in bronze, 304 and 316L stainless steel, stone including granite, weathering steel and mixed materials.</p>
+      <a class="hero-cta" data-project-cta href="/commission/">Request a material review</a>
+      <p class="hero-cta-note" data-project-response>First reply within 1 business day. Formal quotes follow scope review.</p>
 
       <section class="seo-evidence-images" aria-label="Workshop records and spatial studies">
-        <h2>How to use the project studies</h2>
+        <h2 data-project-bind=".secondary-scope h2">Review the finish in the intended light</h2>
+        <p data-project-bind=".secondary-scope p">For a hotel entrance, compare samples from the arrival path and the nearest seating. Record the sample identifier, viewing direction and lighting so the designer and buyer can approve the same finish.</p>
         <div class="seo-evidence-grid">
           <figure>
-            <img src="../seo-media/material-samples-dark.webp" alt="Illustrative study of bronze, stainless steel and dark stone finishes" width="1536" height="1024" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/material-samples-dark-640w.webp 640w, /seo-media/material-samples-dark-960w.webp 960w, /seo-media/material-samples-dark.webp 1536w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img data-hero-study src="../seo-media/material-samples-dark.webp" alt="Illustrative study of bronze, stainless steel and dark stone finishes" width="1536" height="1024" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/material-samples-dark-640w.webp 640w, /seo-media/material-samples-dark-960w.webp 960w, /seo-media/material-samples-dark.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Material &amp; finish study</figcaption>
           </figure><figure>
-            <img src="../seo-media/material-swatch-strip.webp" alt="Sculpture material swatch strip with bronze, stone, stainless, and textured surface samples" width="1600" height="711" loading="lazy" decoding="async" srcset="/seo-media/material-swatch-strip-640w.webp 640w, /seo-media/material-swatch-strip-960w.webp 960w, /seo-media/material-swatch-strip.webp 1600w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/material-swatch-strip.webp" alt="Sculpture material swatch strip with bronze, stone, stainless, and textured surface samples" width="1600" height="711" loading="lazy" decoding="async" srcset="/seo-media/material-swatch-strip-640w.webp 640w, /seo-media/material-swatch-strip-960w.webp 960w, /seo-media/material-swatch-strip.webp 1600w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Finish study — compare sheen and texture in the intended light.</figcaption>
           </figure><figure>
-            <img src="../seo-media/studio-material-desk.webp" alt="Illustrative sculpture material desk study with stone, bronze and drawing references" width="1536" height="1024" loading="lazy" decoding="async" srcset="/seo-media/studio-material-desk-640w.webp 640w, /seo-media/studio-material-desk-960w.webp 960w, /seo-media/studio-material-desk.webp 1536w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/studio-material-desk.webp" alt="Illustrative sculpture material desk study with stone, bronze and drawing references" width="1536" height="1024" loading="lazy" decoding="async" srcset="/seo-media/studio-material-desk-640w.webp 640w, /seo-media/studio-material-desk-960w.webp 960w, /seo-media/studio-material-desk.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Atelier study — drawings and finishes at the material desk.</figcaption>
           </figure>
         </div>
       </section>
 
-      <section>
-        <h2>Bronze</h2>
-        <ul><li>Warmth, patina and touch</li><li>Garden and water-feature routes</li><li>Stone or stainless pairings</li></ul>
-      </section>
-      <section>
-        <h2>Stainless steel</h2>
-        <ul><li>316L options for coastal exposure</li><li>Brushed or controlled reflection</li><li>Structure, welds and public durability</li></ul>
-      </section>
-      <section>
-        <h2>Stone and hybrids</h2>
-        <ul><li>Mass, texture and grounding</li><li>Stone bases and plinths</li><li>Drainage and weathering behaviour</li></ul>
-      </section>
-
-
-      <p><a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">Compare 304 vs 316L stainless steel for outdoor sculpture</a></p>
-
-
-
-
       <nav aria-label="Related sculpture routes"><h2>Continue the project review</h2><p><a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">304 vs 316L grade guide</a></p><p><a href="/stainless-steel-sculpture/">Stainless steel sculpture</a></p><p><a href="/insights/316l-stainless-steel-vs-bronze-vs-stone/">Material comparison</a></p></nav>
-      <section>
-        <h2>FAQ</h2>
-        <article><h3>What should I send before requesting a quote?</h3><p>Send site photos or drawings, approximate dimensions, material direction, destination country, installation access and the required completion date.</p></article><article><h3>Can WEIERYANG review confidential drawings?</h3><p>Yes. Project drawings can be reviewed privately, and an NDA can be discussed before detailed technical review.</p></article><article><h3>Do you support overseas delivery and installation?</h3><p>The delivery route can include segmentation, trial assembly, export packing, documentation and installation guidance for the local site team.</p></article>
+
+      <section id="project-reading" class="section-shell wy-section" data-project-reading>
+        <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:1.15rem;max-width:90ch;margin:0 auto;padding-block:clamp(2rem,5vw,4rem);line-height:1.65">
+          <h2>What to specify for each sculpture material</h2>
+          <p>A bronze color describes an appearance. To price a cast bronze figure on a granite plinth, list the metal, patina, stone and base finish separately. Compare the <a href="/insights/material-led-sculpture-review-2026/">material selection criteria</a> for each component and use the same breakdown for each bid.</p>
+          <div class="seo-planning-table" role="region" aria-label="Sculpture material comparison" tabindex="0">
+            <table>
+              <caption style="padding:.75em 0;text-align:left;font-weight:700">Material, finish and site details for a quotation</caption>
+              <thead><tr><th scope="col">Material</th><th scope="col">What to specify</th><th scope="col">What to check on site</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="/bronze-sculpture/">Bronze</a></th><td data-label="What to specify">Identify the cast parts, patina color and highlighted edges.</td><td data-label="What to check on site">Mark areas visitors can touch. Check the color against planting and paving.</td></tr>
+                <tr><th scope="row"><a href="/stainless-steel-sculpture/">Stainless steel</a></th><td data-label="What to specify">List 304 or 316L by component. Specify brushing direction or the reflection expected from a mirror finish.</td><td data-label="What to check on site">Record salt or water exposure, nearby glazing and access for cleaning.</td></tr>
+                <tr><th scope="row"><a href="/stone-sculpture/">Stone and granite</a></th><td data-label="What to specify">Show the carving and plinth separately. Mark visible faces and the range of grain and color on the sample.</td><td data-label="What to check on site">Check bearing surfaces, drainage and the lifting route to the base.</td></tr>
+                <tr><th scope="row">Weathering steel</th><td data-label="What to specify">Identify exposed faces and the intended appearance as the surface weathers.</td><td data-label="What to check on site">Trace runoff toward paving, planting and drains. Flag adjacent finishes that need protection.</td></tr>
+                <tr><th scope="row">Mixed materials</th><td data-label="What to specify">Name each material and finish on the same drawing. Mark every visible joint.</td><td data-label="What to check on site">Identify who supplies the base, joins the sections and maintains each surface.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>For a project beside a pool or fountain, use the <a href="/insights/water-feature-sculpture-material-checklist/">water feature material checklist</a> to mark splash zones and cleaning access. For a multi-piece order, agree <a href="/insights/sculpture-oem-prototypes-finish-samples-first-piece/">which samples and prototypes to approve</a> before fabrication.</p>
+          <section id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Material selection and ordering questions</h2>
+            <details><summary>Which sculpture materials can I specify?</summary><p>Weieryang works with bronze, 304 and 316L stainless steel, stone including granite, weathering steel and combinations of these materials. For mixed work, identify the material of the sculpture, frame and base separately.</p></details>
+            <details><summary>How should a hotel team approve a finish?</summary><p>Label the sample with the material and finish, then view it beside the actual paving or wall under daytime and evening light. Record the accepted sample, viewing position and approver in the project documents.</p></details>
+            <details><summary>What can I send for a first review?</summary><p>One authorized drawing, sketch or site photo is enough to start. Include the approximate size, quantity, destination and exposure. We accept single pieces with no minimum order quantity. A budget is optional.</p></details>
+            <details><summary>When are shop drawings and models provided?</summary><p>We provide shop drawings and models after contract signing. The contract sets design rights. We can agree an NDA and a transfer method before you share restricted files.</p></details>
+            <details><summary>Who arranges international delivery and lifting?</summary><p>The quotation and contract assign packing, freight, insurance, customs clearance, unloading, lifting and local installation. Name the delivery point and site contact so the quote can distinguish delivery from placement on the base.</p></details>
+          </section>
+        </div>
       </section>
 
       <section>
-        <h2>Start a private sculpture brief</h2>
-        <p>Share a sketch or a site photo. Our studio can help define the scale, structure and finish, then prepare a quotation around your site.</p>
-        <p><a href="/commission/">Open the commission brief</a></p>
+        <h2 data-project-bind=".qualification-band h2">Request a sculpture material review</h2>
+        <p data-project-bind=".qualification-band p">Send an authorized sketch or site photo, approximate dimensions, quantity and destination. Include nearby finishes, exposure to water and any cleaning restrictions. Your budget is optional.</p>
+        <p><a href="/commission/">Send a project brief</a> or <a href="mailto:tangkelian@weieryang.com">email the studio</a>.</p>
       </section>
     </main>
         <footer class="wy-footer"><div class="wy-footer-inner">
 <div><h2>WEIERYANG</h2><p>Custom sculpture for hotels, resorts and public spaces. Design, fabrication, export packing and overseas installation guidance.</p><p>International project inquiries welcome. Delivery and local installation responsibilities are agreed for each commission.</p></div>
 <div><h2>Applications</h2><a href="/sculptures/">All sculpture applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a><a href="/custom-sculpture/">Custom sculpture</a><a href="/garden-sculpture/">Garden sculpture</a><a href="/public-art/">Public art</a><a href="/water-feature-sculpture/">Water feature sculpture</a></div>
 <div><h2>Materials &amp; evidence</h2><a href="/stainless-steel-sculpture/">Stainless steel</a><a href="/bronze-sculpture/">Bronze</a><a href="/stone-sculpture/">Stone</a><a href="/projects/">Projects &amp; reference studies</a><a href="/process/">Process</a><a href="/insights/">Buyer guides</a><a href="/faq/">Commission FAQ</a></div>
-<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Sculpture%20Materials%20%7C%20WEIERYANG%20Sculpture%20Studio%0Ahttps%3A%2F%2Fweieryangart.com%2Fmaterials%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
+<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Sculpture%20Materials%20%7C%20WEIERYANG%20Sculpture%20Studio%0Ahttps%3A%2F%2Fweieryangart.com%2Fmaterials%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="https://www.youtube.com/@weieryang">YouTube</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
 </div></footer>
       </div>
     </div>
   <nav id="wy-contact-rail" aria-label="Contact the studio"><details open><summary><span class="wy-contact-toggle-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg></span><span data-contact-text="toggle">Contact</span></summary><div class="wy-contact-list"><a class="wy-contact-action" data-channel="inquiry" href="/commission/"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="inquiry">Project inquiry</span></span></a><a class="wy-contact-action" data-channel="email" href="mailto:tangkelian@weieryang.com"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="email">Email the studio</span><small>tangkelian@weieryang.com</small></span></a><a class="wy-contact-action" data-channel="phone" href="tel:+8613317178019"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="phone">Call the studio</span><small>+86 133 1717 8019</small></span></a><a class="wy-contact-action" data-channel="whatsapp" href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0Ahttps%3A%2F%2Fweieryangart.com%2Fmaterials%2F" target="_blank" rel="noopener noreferrer"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="whatsapp">WhatsApp</span></span></a><details class="wy-wechat"><summary class="wy-contact-action" data-channel="wechat"><span class="wy-contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M144,140a12,12,0,1,1-12-12A12,12,0,0,1,144,140Zm44-12a12,12,0,1,0,12,12A12,12,0,0,0,188,128Zm51.34,83.47a16,16,0,0,1-19.87,19.87l-24.71-7.27A80,80,0,0,1,86.43,183.42a79,79,0,0,1-25.19-7.35l-24.71,7.27a16,16,0,0,1-19.87-19.87l7.27-24.71A80,80,0,1,1,169.58,72.59a80,80,0,0,1,62.49,114.17ZM81.3,166.3a79.94,79.94,0,0,1,70.38-93.87A64,64,0,0,0,39.55,134.19a8,8,0,0,1,.63,6L32,168l27.76-8.17a8,8,0,0,1,6,.63A63.45,63.45,0,0,0,81.3,166.3Zm135.15,15.89a64,64,0,1,0-26.26,26.26,8,8,0,0,1,6-.63L224,216l-8.17-27.76A8,8,0,0,1,216.45,182.19Z"></path></svg></span><span class="wy-contact-label"><span data-contact-text="wechat">WeChat</span></span></summary><div class="wy-wechat-panel"><label for="wy-wechat-number" data-contact-text="find">Search this number in WeChat</label><input id="wy-wechat-number" type="text" dir="ltr" readonly inputmode="none" value="13317178019"><button type="button" data-wy-copy hidden data-contact-text="copy">Copy number</button><span role="status" class="wy-wechat-status"></span></div></details></div></details></nav>
 <script defer src="/contact-rail.js?v=3" data-wy-rail-asset></script>
+<script>
+  // React mounts over the server-rendered main. Use the same editorial nodes in the English view.
+  (() => {
+    const root = document.getElementById('root');
+    const sourceHeading = root.querySelector('[data-project-heading]');
+    const sourceIntro = root.querySelector('[data-project-intro]');
+    const reading = root.querySelector('[data-project-reading]');
+    const faqPanel = reading?.querySelector('#faq');
+    const heroStudy = root.querySelector('[data-hero-study]');
+    const materialStudy = root.querySelector('img[src$="/material-samples-dark.webp"]');
+    const action = root.querySelector('[data-project-cta]');
+    const response = root.querySelector('[data-project-response]');
+    if (!sourceHeading || !sourceIntro || !reading || !faqPanel || !action || !response) return;
+    const title = sourceHeading.textContent.trim();
+    const lead = sourceIntro.textContent.trim();
+    const titleLines = Array.from(sourceHeading.children, node => node.textContent);
+    const boundCopy = Array.from(root.querySelectorAll('[data-project-bind]'), el => [el.dataset.projectBind, el.textContent]);
+    const previous = new WeakMap();
+    let scheduled = false;
+    function update() {
+      scheduled = false;
+      const main = root.querySelector('main.site-shell');
+      if (!main) return;
+      const heading = main.querySelector('h1');
+      if (!heading) return;
+      const intro = heading.parentElement.querySelector('.hero-body') || heading.nextElementSibling;
+      if (!intro || intro.tagName !== 'P') return;
+      const english = /^en(?:-|$)/i.test(document.documentElement.lang);
+      const parts = titleLines.length && heading.children.length === titleLines.length
+        ? Array.from(heading.children) : [heading];
+      const values = parts.length > 1 ? titleLines : [title];
+      const other = boundCopy.map(([selector, value]) => [main.querySelector(selector), value]).filter(([el]) => el);
+      const cta = main.querySelector('.secondary-hero .hero-cta');
+      if (cta?.firstChild?.nodeType === Node.TEXT_NODE) other.push([cta.firstChild, action.textContent]);
+      for (const [node, value] of [...parts.map((node, i) => [node, values[i]]), [intro, lead], ...other]) {
+        if (!previous.has(node)) previous.set(node, node.textContent);
+        if (english && node.textContent !== value) node.textContent = value;
+        if (!english && node.textContent === value) node.textContent = previous.get(node);
+      }
+      if (english) intro.setAttribute('data-project-intro', '');
+      else intro.removeAttribute('data-project-intro');
+      for (const faq of main.querySelectorAll('.seo-faq-visible,.application-faq')) {
+        faq.hidden = english;
+        if (english) faq.style.setProperty('display', 'none');
+        else faq.style.removeProperty('display');
+      }
+      if (!english) {
+        if (main.contains(reading)) reading.remove();
+        faqPanel.remove();
+        response.remove();
+        return;
+      }
+      if (cta && !main.contains(response)) cta.after(response);
+      for (const [selector, study] of [['.secondary-hero img', heroStudy], ['.secondary-scope img', materialStudy]]) {
+        const image = main.querySelector(selector);
+        if (image && study) {
+          if (image.alt !== study.alt) image.alt = study.alt;
+          for (const size of ['width', 'height']) {
+            if (image.getAttribute(size) !== study.getAttribute(size)) image.setAttribute(size, study.getAttribute(size));
+          }
+        }
+      }
+      const related = main.querySelector(':scope > .seo-route-footer');
+      if (!main.contains(reading)) {
+        const end = main.querySelector(':scope > .seo-route-content') || related || main.querySelector(':scope > .qualification-band, :scope > footer');
+        main.insertBefore(reading, end);
+      }
+      if (related && !related.contains(faqPanel)) related.append(faqPanel);
+    }
+    const schedule = () => {
+      if (!scheduled) { scheduled = true; requestAnimationFrame(update); }
+    };
+    const observer = new MutationObserver(schedule);
+    observer.observe(root, {childList:true, subtree:true, characterData:true});
+    observer.observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+    schedule();
+  })();
+</script>
 </body>
 </html>

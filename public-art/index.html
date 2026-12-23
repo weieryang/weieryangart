@@ -17,7 +17,7 @@
     <script>document.documentElement.classList.add("js","app-ready")</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="description" content="Plan public art fabrication from authorized drawings or a shared concept. Define the sample, site interfaces and handover before requesting a quote." />
+    <meta name="description" content="Request public artwork fabrication from authorized drawings or a shared concept. Compare materials, base details, site assembly and delivery in each bid." />
     <meta name="theme-color" content="#0b0b09" />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 
@@ -25,18 +25,18 @@
     <link rel="alternate" type="text/plain" href="https://weieryangart.com/llms.txt">
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WEIERYANG" />
-    <meta property="og:title" content="Public Art Fabrication for Plazas and Landscapes | Weieryang" />
-    <meta property="og:description" content="Plan public art fabrication from authorized drawings or a shared concept. Define the sample, site interfaces and handover before requesting a quote." />
+    <meta property="og:title" content="Public Artwork Fabrication for Plazas &amp; Parks | Weieryang" />
+    <meta property="og:description" content="Request public artwork fabrication from authorized drawings or a shared concept. Compare materials, base details, site assembly and delivery in each bid." />
     <meta property="og:url" content="https://weieryangart.com/public-art/" />
     <meta property="og:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta property="og:image:alt" content="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" />
+    <meta property="og:image:alt" content="WEIERYANG custom sculpture design sketch with metal and stone samples" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Public Art Fabrication for Plazas and Landscapes | Weieryang" />
-    <meta name="twitter:description" content="Plan public art fabrication from authorized drawings or a shared concept. Define the sample, site interfaces and handover before requesting a quote." />
+    <meta name="twitter:title" content="Public Artwork Fabrication for Plazas &amp; Parks | Weieryang" />
+    <meta name="twitter:description" content="Request public artwork fabrication from authorized drawings or a shared concept. Compare materials, base details, site assembly and delivery in each bid." />
     <meta name="twitter:image" content="https://weieryangart.com/og-image.jpg" />
-    <meta name="twitter:image:alt" content="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" />
+    <meta name="twitter:image:alt" content="WEIERYANG custom sculpture design sketch with metal and stone samples" />
     <style>
       html.js .seo-static-frame {
         display: none;
@@ -190,6 +190,62 @@
           grid-template-columns: 1fr;
         }
       }
+
+      /* Keep the first inquiry action and the site brief together. */
+      .site-shell .secondary-hero {
+        min-height: 0;
+        gap: clamp(24px, 4vw, 64px);
+        padding-block: calc(var(--header-height) + 32px) 48px;
+      }
+      .site-shell .secondary-hero h1 {
+        max-width: 16ch;
+        font-size: clamp(52px, 5.5vw, 88px);
+        line-height: .96;
+      }
+      .site-shell .secondary-hero figure img { height: auto; max-height: min(64vh, 620px); }
+      .site-shell .secondary-hero .secondary-breadcrumb { margin-block: 0 16px; font-size: 11px; flex-wrap: wrap; }
+      .site-shell .secondary-hero .hero-cta { margin-top: 20px; min-width: min(260px, 100%); }
+      .site-shell .secondary-hero .hero-cta-note { margin-top: 10px; font-size: 13px; line-height: 1.5; }
+      .site-shell .hero-cta, .seo-fallback .hero-cta { white-space: normal; max-width: 100%; color: #fff9f3; }
+      .site-shell .secondary-hero, .site-shell .secondary-scope { --text-faint: #b7b3aa; }
+      .seo-static-frame, #project-reading, #faq { overflow-wrap: anywhere; }
+      .site-shell .secondary-hero > div { min-width: 0; }
+      #project-reading a { color: #efac90; text-decoration: underline; text-underline-offset: .2em; }
+      .site-shell .seo-route-footer { margin-bottom: clamp(32px, 6vw, 90px); }
+      .seo-route-footer > #faq { background: var(--bg-soft); padding: clamp(20px, 4vw, 54px); }
+      #faq { align-content: start; display: grid; gap: .85em; }
+      #faq h2 { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.2; }
+      #faq summary { min-height: 44px; padding-block: 12px; border-top: 1px solid #47463f; cursor: pointer; font-weight: 700; line-height: 1.5; }
+      #faq p { color: #cec9be; line-height: 1.65; }
+      #faq summary:focus-visible, #project-reading a:focus-visible { outline: 2px solid #efac90; outline-offset: 3px; }
+      @media (max-width: 760px) {
+        .site-shell .secondary-hero { padding-block: calc(var(--header-height) + 16px) 32px; }
+        .site-shell .secondary-hero h1 { font-size: clamp(38px, 12vw, 64px); }
+        .site-shell .secondary-hero [data-project-intro] { margin-top: 14px; font-size: 15px; line-height: 1.55; }
+        .site-shell .secondary-hero .hero-cta { margin-top: 16px; }
+        .site-shell .secondary-hero .secondary-breadcrumb { margin-bottom: 8px; }
+        .seo-static-frame .wy-top { position: static; }
+        .seo-static-frame .wy-applications > div { position: static; max-width: 100%; }
+        .seo-fallback { padding-top: 32px; }
+        .seo-planning-table table { min-width: 0; }
+        .seo-planning-table thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+        .seo-planning-table tbody, .seo-planning-table tr, .seo-planning-table td, .seo-planning-table th { display: block; }
+        .seo-planning-table tbody th { background: #24231f; }
+        .seo-planning-table td::before { content: attr(data-label); display: block; font-weight: 700; color: #efac90; }
+      }
+      @media (max-width: 480px) and (scripting: none) {
+        .seo-static-frame .wy-top-inner { padding-block: 10px; gap: 4px; }
+        .seo-static-frame .wy-nav { font-size: 13px; gap: 0 10px; }
+        .seo-static-frame .seo-fallback { padding-top: 14px; }
+        .seo-fallback h1 { margin: 10px 0; font-size: 30px; line-height: 1.05; }
+        .seo-fallback [data-project-intro] { font-size: 14px; line-height: 1.45; margin-bottom: 8px; }
+        body > #wy-contact-rail { position: static; margin: 16px auto; }
+      }
+      @media (max-width: 400px) and (max-height: 680px) {
+        .site-shell .secondary-hero .hero-eyebrow { display: none; }
+        .site-shell .secondary-hero h1 { max-width: none; font-size: 10vw; }
+        .site-shell .secondary-hero [data-project-intro] { font-size: 14px; line-height: 1.5; }
+      }
     </style>
     <script type="application/ld+json">
       {
@@ -197,21 +253,30 @@
         "@graph": [
           {
             "@type": "Organization",
-            "sameAs": ["https://www.youtube.com/@weieryang"],
             "@id": "https://weieryangart.com/#organization",
-            "name": "weieryang",
+            "name": "WEIERYANG",
+            "alternateName": "Weieryang",
             "url": "https://weieryangart.com/",
-            "description": "weieryang manufactures custom sculptures in its own factory in China.",
+            "logo": "https://weieryangart.com/weieryang-logo.webp",
+            "description": "WEIERYANG fabricates custom sculptures in its own factory in China for hotels, resorts, commercial interiors, landscapes and public spaces.",
             "email": "tangkelian@weieryang.com",
-            "telephone": "+86 133 1717 8019",
+            "telephone": "+86-133-1717-8019",
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "project inquiries",
               "email": "tangkelian@weieryang.com",
-              "telephone": "+86 133 1717 8019",
+              "telephone": "+86-133-1717-8019",
               "url": "https://wa.me/8613317178019",
               "availableLanguage": "English"
-            }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "CN"
+            },
+            "areaServed": "Worldwide",
+            "sameAs": [
+              "https://www.youtube.com/@weieryang"
+            ]
           },
           {
             "@type": "WebSite",
@@ -226,9 +291,9 @@
           {
             "@type": "WebPage",
             "@id": "https://weieryangart.com/public-art/#page",
-            "name": "Public Art Fabrication for Plazas and Landscapes | Weieryang",
+            "name": "Public Artwork Fabrication for Plazas & Parks | Weieryang",
             "headline": "Public Art Fabrication for Plazas and Landscapes",
-            "description": "Plan public art fabrication from authorized drawings or a shared concept. Define the sample, site interfaces and handover before requesting a quote.",
+            "description": "Request public artwork fabrication from authorized drawings or a shared concept. Compare materials, base details, site assembly and delivery in each bid.",
             "url": "https://weieryangart.com/public-art/",
             "isPartOf": {
               "@id": "https://weieryangart.com/#website"
@@ -244,7 +309,7 @@
               "@id": "https://weieryangart.com/seo-media/structural-engineering.webp#image"
             },
             "inLanguage": "en",
-            "dateModified": "2026-12-16",
+            "dateModified": "2026-12-22",
             "mainEntity": {
               "@id": "https://weieryangart.com/public-art/#service"
             },
@@ -265,7 +330,7 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Public Art Sculpture",
+                "name": "Public art fabrication",
                 "item": "https://weieryangart.com/public-art/"
               }
             ]
@@ -277,7 +342,7 @@
             "contentUrl": "https://weieryangart.com/seo-media/structural-engineering.webp",
             "width": 1122,
             "height": 1402,
-            "name": "Illustrative engineering-screen study for sculpture structure and segmentation",
+            "name": "Illustrative engineering study showing a twisted sculpture and its structural model on a monitor",
             "caption": "Structural study — the connection between the base and the sculpture.",
             "representativeOfPage": true
           },
@@ -300,7 +365,7 @@
               "@id": "https://weieryangart.com/#organization"
             },
             "serviceType": "Custom public art design and fabrication",
-            "description": "Public art fabrication starts with two views of the same place. Show the approach from across the plaza and the point where someone can reach the work. Send both with the artist’s brief so we can review the form, base and proposed material together.",
+            "description": "WEIERYANG fabricates public art for plazas, parks and streetscapes at its factory in China. For a fabrication quote, send an authorized drawing or maquette photo, overall dimensions, preferred material and a site plan. Mark the proposed base, delivery access and space available for assembly.",
             "url": "https://weieryangart.com/public-art/"
           },
           {
@@ -344,7 +409,7 @@
         ]
       }
     </script>
-    <title>Public Art Fabrication for Plazas and Landscapes | Weieryang</title>
+    <title>Public Artwork Fabrication for Plazas &amp; Parks | Weieryang</title>
     <script type="module" crossorigin src="../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../assets/main-BKGOBvie.css">
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
@@ -354,30 +419,32 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="root">
       <div class="seo-static-frame">
-        <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/?route=resort-sculpture">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
+        <header class="wy-top"><div class="wy-top-inner"><a class="wy-brand" href="/" aria-label="WEIERYANG home">WEIERYANG</a><nav class="wy-nav" aria-label="Main navigation"><details class="wy-applications"><summary>Applications</summary><div><a href="/sculptures/">All applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a></div></details><a href="/projects/">Projects &amp; studies</a><a href="/materials/">Materials</a><a href="/process/">Process</a><a href="/insights/">Insights</a><a href="mailto:tangkelian@weieryang.com">Contact Us</a><a href="/commission/">Project brief</a><span class="wy-language-label" lang="en" title="This guide is in English. Other interface languages are available on the studio homepage.">EN</span></nav></div><style id="weieryang-application-navigation-style">.wy-applications{position:relative}.wy-applications summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:6px}.wy-applications summary:after{content:"▾"}.wy-applications summary::-webkit-details-marker{display:none}.wy-applications>div{position:absolute;inset-inline-start:0;top:100%;width:310px;max-width:calc(100vw - 36px);padding:10px;background:#141411;border:1px solid #4b493d;box-shadow:0 12px 30px #0008;z-index:70;display:grid;gap:2px}.wy-applications>div a{padding:10px 12px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;line-height:1.5}.wy-applications a:hover{background:#292821}.wy-applications summary:focus-visible,.wy-applications a:focus-visible{outline:2px solid #c69566;outline-offset:2px}</style></header>
         <main class="seo-fallback" data-seo-fallback="true">
-      <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>Permanent public art with engineering and material proof</span></nav>
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Public art fabrication</span></nav>
       <h1 data-project-heading>Public Art Fabrication for Plazas and Landscapes</h1>
-      <p data-project-intro>Public art fabrication starts with two views of the same place. Show the approach from across the plaza and the point where someone can reach the work. Send both with the artist’s brief so we can review the form, base and proposed material together.</p>
-
+      <p data-project-intro>WEIERYANG fabricates public art for plazas, parks and streetscapes at its factory in China. For a fabrication quote, send an authorized drawing or maquette photo, overall dimensions, preferred material and a site plan. Mark the proposed base, delivery access and space available for assembly.</p>
+      <a class="hero-cta" data-project-cta href="/commission/">Submit a public art brief</a>
+      <p class="hero-cta-note" data-project-response>First reply within 1 business day. Formal quotes follow scope review.</p>
 
       <section class="seo-evidence-images" aria-label="Workshop records and spatial studies">
-        <h2>How to use the project studies</h2>
+        <h2 data-project-bind=".secondary-scope h2">Review the artwork from two distances</h2>
+        <p data-project-bind=".secondary-scope p">Show the approach from across the plaza and the point where a visitor can reach the work. Mark visible joints and edges on both views before agreeing where to divide the sculpture for transport.</p>
         <div class="seo-evidence-grid">
           <figure>
-            <img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" width="2000" height="1398" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Large stainless steel flying-bird landmark sculpture being lifted into position by cranes at a Middle East public plaza" width="2000" height="1398" loading="eager" decoding="async" fetchpriority="high" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Verified construction-phase record showing crane coordination, segment handling, and site installation for a large Middle East landmark sculpture.</figcaption>
           </figure><figure>
-            <img src="../seo-media/large-sculpture-structural-assembly.webp" alt="Large metal landmark sculpture core and segmented wings under construction with temporary access and cranes" width="2000" height="1219" loading="lazy" decoding="async" srcset="/seo-media/large-sculpture-structural-assembly-640w.webp 640w, /seo-media/large-sculpture-structural-assembly-960w.webp 960w, /seo-media/large-sculpture-structural-assembly.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/large-sculpture-structural-assembly.webp" alt="Large metal landmark sculpture core and segmented wings under construction with temporary access and cranes" width="2000" height="1219" loading="lazy" decoding="async" srcset="/seo-media/large-sculpture-structural-assembly-640w.webp 640w, /seo-media/large-sculpture-structural-assembly-960w.webp 960w, /seo-media/large-sculpture-structural-assembly.webp 2000w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Verified work-in-progress record showing the structural core, segmented form, temporary access, and crane coordination.</figcaption>
           </figure><figure>
-            <img src="../seo-media/stainless-steel-wing-slat-installation.webp" alt="Parallel stainless steel wing slats being aligned during construction of a large flying-bird landmark sculpture" width="2000" height="1290" loading="lazy" decoding="async" srcset="/seo-media/stainless-steel-wing-slat-installation-640w.webp 640w, /seo-media/stainless-steel-wing-slat-installation-960w.webp 960w, /seo-media/stainless-steel-wing-slat-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/stainless-steel-wing-slat-installation.webp" alt="Parallel stainless steel wing slats being aligned during construction of a large flying-bird landmark sculpture" width="2000" height="1290" loading="lazy" decoding="async" srcset="/seo-media/stainless-steel-wing-slat-installation-640w.webp 640w, /seo-media/stainless-steel-wing-slat-installation-960w.webp 960w, /seo-media/stainless-steel-wing-slat-installation.webp 2000w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Verified construction-phase record showing controlled alignment of repeated stainless steel wing members.</figcaption>
           </figure><figure>
-            <img src="../seo-media/structural-engineering.webp" alt="Illustrative engineering-screen study for sculpture structure and segmentation" width="1122" height="1402" loading="lazy" decoding="async" srcset="/seo-media/structural-engineering-640w.webp 640w, /seo-media/structural-engineering-960w.webp 960w, /seo-media/structural-engineering.webp 1122w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img data-hero-study src="../seo-media/structural-engineering.webp" alt="Illustrative engineering study showing a twisted sculpture and its structural model on a monitor" width="1122" height="1402" loading="lazy" decoding="async" srcset="/seo-media/structural-engineering-640w.webp 640w, /seo-media/structural-engineering-960w.webp 960w, /seo-media/structural-engineering.webp 1122w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Structural study — the connection between the base and the sculpture.</figcaption>
           </figure><figure>
-            <img src="../seo-media/material-samples-dark.webp" alt="Illustrative study of bronze, stainless steel and dark stone finishes" width="1536" height="1024" loading="lazy" decoding="async" srcset="/seo-media/material-samples-dark-640w.webp 640w, /seo-media/material-samples-dark-960w.webp 960w, /seo-media/material-samples-dark.webp 1536w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
+            <img src="../seo-media/material-samples-dark.webp" alt="Illustrative study of bronze, stainless steel and dark stone finishes" width="1536" height="1024" loading="lazy" decoding="async" srcset="/seo-media/material-samples-dark-640w.webp 640w, /seo-media/material-samples-dark-960w.webp 960w, /seo-media/material-samples-dark.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1160px) calc(33.333vw - 23px), 364px" />
             <figcaption>Material &amp; finish study</figcaption>
           </figure>
         </div>
@@ -396,37 +463,31 @@
         <ul><li>Site drawings and photographs</li><li>Target dimensions and viewing distance</li><li>Local climate, access and deadline</li></ul>
       </section>
 
-
-
-
-
-
-
       <nav aria-label="Related sculpture routes"><h2>Continue the project review</h2><p><a href="/stainless-steel-sculpture/">Stainless steel sculpture</a></p><p><a href="/custom-sculpture/">Custom sculpture</a></p><p><a href="/projects/">Project evidence</a></p></nav>
       <section id="project-reading" class="section-shell wy-section" data-project-reading>
 <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:1.15rem;max-width:90ch;margin:0 auto;padding-block:clamp(2rem,5vw,4rem);line-height:1.65;overflow-wrap:anywhere">
-<h2>From the artist’s maquette to a public art fabrication package</h2>
-<p>For public art sculpture commissions, name the person who can authorize a change to the silhouette. Our factory in China can follow the artist’s authorized drawings or develop an original proposal with the design team. In a civic tender, reconcile the artist’s view with the survey origin, orientation and units before bidders price the work.</p>
+<h2>Public artwork fabrication from maquette to site assembly</h2>
+<p>Our factory in China fabricates public artwork in bronze, stainless steel, stone, weathering steel and mixed materials. Use the <a href="/sculptures/#sculpture-matrix">material and setting table</a> to shortlist options, then mark the material and finish for each section on the elevation. For a civic tender, match the artist’s view to the site survey and name the person who can approve changes to the silhouette.</p>
 <h3>Translate the form at full size</h3>
 <p>A maquette records intent in three dimensions. Enlargement also magnifies a thumb mark, a slight asymmetry or a gap between elements. Identify which details carry the artist’s expression and which were part of making the model. With a digital file, identify the revision, units, front view and finished ground level. Supply an elevation with one controlling dimension so each team can check the file on import. Detailed fabrication drawings and models follow contract signing.</p>
-<p>Mark where the outline first appears above the plaza and where people can approach a joint. Overlay segment breaks on both views. A joint behind a fold may be hidden from the arrival path and accessible from the rear. In a mixed-use development, check the view from upper-floor windows and nearby seating.</p>
-<h3>Pricing custom public art sculpture fabrication</h3>
+<p>Mark where the outline first appears above the plaza and where people can approach a joint. Overlay segment breaks on both views. In the <a href="/sculptures/bird-landmark-sculpture/">bird landmark study</a>, follow the line of each wing to see where the assembly crew worked. A joint behind a fold may be hidden from the arrival path and accessible from the rear. In a mixed-use development, check the view from upper-floor windows and nearby seating.</p>
+<h3>How the delivery route affects the fabrication bid</h3>
 <p>For a civic or plaza landmark, the largest feasible section depends on the route between the workshop and its final position. Supply the loading-bay opening, access turns and available laydown area. Ask the fabricator to mark the divisions and identify how the frame and outer surface meet at each one. The consultant checks the load path, base reactions and interface with the local foundation. The artist checks the effect on the line of the work.</p>
-<p>Municipal bids for the same outline may assume different locations for final assembly. Request separate allowances for site welding, polishing or concealed bolting. Identify the drawing revision and the party responsible for local surface work, including any access required after paving.</p>
+<p>When <a href="/insights/outdoor-sculpture-quotation-scope-checklist/">comparing fabrication bids</a>, check where each bidder expects to complete final assembly. Request separate allowances for site welding, polishing or concealed bolting. Identify the drawing revision and the party responsible for local surface work, including any access required after paving.</p>
 <div class="seo-planning-table" style="overflow-x:auto" role="region" aria-label="Public art fabrication package and stakeholder matrix" tabindex="0">
 <table style="overflow-wrap:normal">
 <caption style="padding:.75em 0;text-align:left;font-weight:700">Public art fabrication package and stakeholder matrix</caption>
 <thead><tr><th scope="col">Stage</th><th scope="col">Fabrication deliverable</th><th scope="col">Local team or consultant input</th><th scope="col">Key approval gate</th></tr></thead>
 <tbody>
-<tr><th scope="row">Design translation</th><td>Scaled elevations and a record of the maquette or file revision used to develop the form.</td><td>Artist confirms intent. Surveyor identifies site north, coordinates and finished ground.</td><td>Artist and client accept the outline in its site orientation.</td></tr>
-<tr><th scope="row">Structural design and segmentation</th><td>Proposed frame, section breaks, connection access and loads at support points.</td><td>Structural consultant reviews reactions and foundations. Installer checks the largest section against the route.</td><td>Team agrees base interfaces and joint locations before manufacture.</td></tr>
-<tr><th scope="row">Surface and sample sign-off</th><td>Identified sample with a representative join, edge or change in texture.</td><td>Art consultant reviews the finish in plaza light. Operator identifies public-touch areas.</td><td>Named reviewer signs the sample and records acceptable variation.</td></tr>
-<tr><th scope="row">Trial assembly and export</th><td>Marked sections, fit photographs, crate register and proposed unpacking order.</td><td>Receiving crew confirms storage, truck position and which section the first lift requires.</td><td>Recorded fit and release of the packing list for dispatch.</td></tr>
-<tr><th scope="row">Local site handover</th><td>Assembly references, finish record and an agreed list of inspection points.</td><td>Contractor returns the as-built positions. Owner reviews appearance, access and outstanding work.</td><td>Signed handover with an owner for each closeout item.</td></tr>
+<tr><th scope="row">Design translation</th><td data-label="Fabrication deliverable">Scaled elevations and a record of the maquette or file revision used to develop the form.</td><td data-label="Local team or consultant input">Artist confirms intent. Surveyor identifies site north, coordinates and finished ground.</td><td data-label="Key approval gate">Artist and client accept the outline in its site orientation.</td></tr>
+<tr><th scope="row">Structural design and segmentation</th><td data-label="Fabrication deliverable">Proposed frame, section breaks, connection access and loads at support points.</td><td data-label="Local team or consultant input">Structural consultant reviews reactions and foundations. Installer checks the largest section against the route.</td><td data-label="Key approval gate">Team agrees base interfaces and joint locations before manufacture.</td></tr>
+<tr><th scope="row">Surface and sample sign-off</th><td data-label="Fabrication deliverable">Identified sample with a representative join, edge or change in texture.</td><td data-label="Local team or consultant input">Art consultant reviews the finish in plaza light. Operator identifies public-touch areas.</td><td data-label="Key approval gate">Named reviewer signs the sample and records acceptable variation.</td></tr>
+<tr><th scope="row">Trial assembly and export</th><td data-label="Fabrication deliverable">Marked sections, fit photographs, crate register and proposed unpacking order.</td><td data-label="Local team or consultant input">Receiving crew confirms storage, truck position and which section the first lift requires.</td><td data-label="Key approval gate">Recorded fit and release of the packing list for dispatch.</td></tr>
+<tr><th scope="row">Local site handover</th><td data-label="Fabrication deliverable">Assembly references, finish record and an agreed list of inspection points.</td><td data-label="Local team or consultant input">Contractor returns the as-built positions. Owner reviews appearance, access and outstanding work.</td><td data-label="Key approval gate">Signed handover with an owner for each closeout item.</td></tr>
 </tbody></table></div>
 <h3>Use the workshop trial to rehearse the site connection</h3>
-<p>Choose a trial assembly that answers the difficult fit question. For repeated wing members, that might be the spacing seen along their tips. For a piece spanning two separate footings, it might be the relationship between the feet on a common datum. Mark the assembled sections and photograph each mating face before separation. The Middle East flying-bird photographs on this page record the landmark during assembly and lifting. The plaza concept images show the design stage.</p>
-<p>Ask the workshop to map those marks onto a crate list. Put hardware and finish protection for the first connection where the installer can reach them when that crate opens. Agree who receives the shipment, checks the seals and photographs the sections before moving them into position. The formal quotation and contract allocate packing, freight, insurance, customs clearance, unloading, lifting and installation for the destination.</p>
+<p>Choose a trial assembly that answers the difficult fit question. For repeated wing members, that might be the spacing seen along their tips. For a piece spanning two separate footings, it might be the relationship between the feet on a common datum. Mark the assembled sections and photograph each mating face before separation. The Middle East flying-bird photographs record the same landmark during assembly and lifting.</p>
+<p>Ask the workshop to map those marks onto a crate list. Put hardware and finish protection for the first connection where the installer can reach them when that crate opens. Agree who receives the shipment, checks the seals and photographs the sections before moving them into position. For international delivery, the quote and contract specify who handles packing, freight, insurance, customs clearance, unloading, lifting and site assembly.</p>
 <h3>Hand the artwork over to the people who operate the plaza</h3>
 <p>Give the owner an orientation drawing, the finish reference and a map of accessible fixings. Walk the work with the facilities lead while the installer can identify concealed joints. If planting or lighting masks an access cover, assign the correction before acceptance.</p>
 <nav aria-label="Public art fabrication buying guides" style="font-family:inherit;display:flex;flex-wrap:wrap;gap:.35em 1em;border-top:1px solid currentColor;padding-top:.6em;overflow-wrap:anywhere">
@@ -435,7 +496,7 @@
   <a href="/insights/overseas-sculpture-installation-checklist/">Overseas sculpture installation checklist</a>
   <a href="/commission/">Send a public art tender brief</a>
 </nav>
-<section id="faq" aria-labelledby="faq-title" style="display:grid;gap:.85em">
+<section id="faq" aria-labelledby="faq-title">
 <h2 id="faq-title">Public art project questions</h2>
 <details data-faq-source="PAA"><summary>What does public art fabrication include?</summary><p>It translates an approved artwork into parts that can be made, transported and installed at the agreed location. The tender should list the frame, outer surfaces, connections, trial assembly and handover records included in the price.</p></details>
 <details data-faq-source="Q12"><summary>What should an artist send for an initial fabrication review?</summary><p>Send an authorized image of the maquette or a drawing with the intended size, main viewing direction and site. For a digital model, identify its units and revision. An NDA can be agreed before restricted material is shared.</p></details>
@@ -447,15 +508,15 @@
 
       <section>
         <h2 data-project-bind=".qualification-band h2">Where will the public first see the work?</h2>
-        <p data-project-bind=".qualification-band p">Mark the long view on the site plan and name the party reviewing the base. An artist’s elevation helps connect those site decisions to the intended outline.</p>
-        <p><a href="/commission/">Open the commission brief</a></p>
+        <p data-project-bind=".qualification-band p">Share the artist’s authorized elevation, the site plan and the delivery point. Identify who will approve changes to the form and who will review the foundation. We can agree an NDA before you share restricted files.</p>
+        <p><a href="/commission/">Send a project brief</a> or <a href="mailto:tangkelian@weieryang.com">email the studio</a>.</p>
       </section>
     </main>
         <footer class="wy-footer"><div class="wy-footer-inner">
 <div><h2>WEIERYANG</h2><p>Custom sculpture for hotels, resorts and public spaces. Design, fabrication, export packing and overseas installation guidance.</p><p>International project inquiries welcome. Delivery and local installation responsibilities are agreed for each commission.</p></div>
 <div><h2>Applications</h2><a href="/sculptures/">All sculpture applications</a><a href="/resort-sculpture/">Hotels &amp; Commercial Spaces</a><a href="/retail-restaurant-sculpture/">Retail &amp; Dining Spaces</a><a href="/themed-art-installations/">Tourism &amp; Themed Art Installations</a><a href="/landscape-public-art/">Landscape &amp; Public Art</a><a href="/custom-sculpture/">Custom sculpture</a><a href="/garden-sculpture/">Garden sculpture</a><a href="/public-art/">Public art</a><a href="/water-feature-sculpture/">Water feature sculpture</a></div>
 <div><h2>Materials &amp; evidence</h2><a href="/stainless-steel-sculpture/">Stainless steel</a><a href="/bronze-sculpture/">Bronze</a><a href="/stone-sculpture/">Stone</a><a href="/projects/">Projects &amp; reference studies</a><a href="/process/">Process</a><a href="/insights/">Buyer guides</a><a href="/faq/">Commission FAQ</a></div>
-<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Public%20Art%20Sculpture%20%7C%20WEIERYANG%20Sculpture%20Studio%0Ahttps%3A%2F%2Fweieryangart.com%2Fpublic-art%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
+<div><h2>Project entry</h2><a href="/custom-outdoor-sculpture-supplier/#us-procurement">International procurement checklist</a><a href="/commission/">Request a project review</a><a href="mailto:tangkelian@weieryang.com">Contact Us — email</a><a href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20sculpture%20project.%0APage%3A%20Public%20Art%20Sculpture%20%7C%20WEIERYANG%20Sculpture%20Studio%0Ahttps%3A%2F%2Fweieryangart.com%2Fpublic-art%2F" rel="noreferrer" target="_blank">WhatsApp (optional)</a><a href="https://www.youtube.com/@weieryang">YouTube</a><a href="/privacy/">Privacy &amp; project information</a><p>weieryangart.com</p></div>
 </div></footer>
       </div>
     </div>
@@ -468,7 +529,12 @@
     const sourceHeading = root.querySelector('[data-project-heading]');
     const sourceIntro = root.querySelector('[data-project-intro]');
     const reading = root.querySelector('[data-project-reading]');
-    if (!sourceHeading || !sourceIntro || !reading) return;
+    const faqPanel = reading?.querySelector('#faq');
+    const heroStudy = root.querySelector('[data-hero-study]');
+    const materialStudy = root.querySelector('img[src$="/material-samples-dark.webp"]');
+    const action = root.querySelector('[data-project-cta]');
+    const response = root.querySelector('[data-project-response]');
+    if (!sourceHeading || !sourceIntro || !reading || !faqPanel || !action || !response) return;
     const title = sourceHeading.textContent.trim();
     const lead = sourceIntro.textContent.trim();
     const titleLines = Array.from(sourceHeading.children, node => node.textContent);
@@ -488,6 +554,8 @@
         ? Array.from(heading.children) : [heading];
       const values = parts.length > 1 ? titleLines : [title];
       const other = boundCopy.map(([selector, value]) => [main.querySelector(selector), value]).filter(([el]) => el);
+      const cta = main.querySelector('.secondary-hero .hero-cta');
+      if (cta?.firstChild?.nodeType === Node.TEXT_NODE) other.push([cta.firstChild, action.textContent]);
       for (const [node, value] of [...parts.map((node, i) => [node, values[i]]), [intro, lead], ...other]) {
         if (!previous.has(node)) previous.set(node, node.textContent);
         if (english && node.textContent !== value) node.textContent = value;
@@ -502,12 +570,26 @@
       }
       if (!english) {
         if (main.contains(reading)) reading.remove();
+        faqPanel.remove();
+        response.remove();
         return;
       }
+      if (cta && !main.contains(response)) cta.after(response);
+      for (const [selector, study] of [['.secondary-hero img', heroStudy], ['.secondary-scope img', materialStudy]]) {
+        const image = main.querySelector(selector);
+        if (image && study) {
+          if (image.alt !== study.alt) image.alt = study.alt;
+          for (const size of ['width', 'height']) {
+            if (image.getAttribute(size) !== study.getAttribute(size)) image.setAttribute(size, study.getAttribute(size));
+          }
+        }
+      }
+      const related = main.querySelector(':scope > .seo-route-footer');
       if (!main.contains(reading)) {
-        const end = main.querySelector(':scope > .qualification-band, :scope > footer');
+        const end = related || main.querySelector(':scope > .qualification-band, :scope > footer');
         main.insertBefore(reading, end);
       }
+      if (related && !related.contains(faqPanel)) related.append(faqPanel);
     }
     const schedule = () => {
       if (!scheduled) { scheduled = true; requestAnimationFrame(update); }
