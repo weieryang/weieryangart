@@ -13,6 +13,18 @@
 }
 
 wy-quick-inquiry { display: block; }
+#quick-project-review .quick-trust-bar {
+  margin: 0 0 clamp(18px, 2vw, 28px);
+  padding-block-end: 14px;
+  border-bottom: 1px solid var(--review-line);
+  color: var(--review-ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+/* These pages carry their evaluation terms in the bar above the form. */
+[data-project-quick-inquiry] :is(wy-quick-inquiry > h2 + p, .quick-promise) { display: none; }
 #quick-project-review [hidden] { display: none; }
 #quick-project-review h2 {
   margin: 0 0 clamp(18px, 2.2vw, 32px);

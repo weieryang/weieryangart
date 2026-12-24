@@ -5,27 +5,43 @@ Disallow: /*?*&lang=
 
 User-agent: GPTBot
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 User-agent: Bingbot
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?*&lang=
 
 Sitemap: https://weieryangart.com/sitemap.xml
 Sitemap: https://weieryangart.com/image-sitemap.xml
