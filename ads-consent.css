@@ -15,6 +15,7 @@
 body:has(#wy-ads-consent-panel:not([hidden])):not(:has(.mobile-menu.is-open, dialog[open])) #wy-contact-rail { display: block; }
 @media (max-width: 860px), (max-height: 540px) {
   .wy-ads-consent, .wy-ads-settings { inset-inline-end: auto; left: max(16px, env(safe-area-inset-left)); }
+  body:has(.wy-ads-settings:not([hidden])) footer:not(.workshop-footer) { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
   body:has(#wy-contact-rail) .wy-ads-consent { bottom: calc(72px + env(safe-area-inset-bottom)); }
   body:has(#wy-ads-consent-panel:not([hidden])) #wy-contact-rail { bottom: calc(12px + env(safe-area-inset-bottom)); }
 }
