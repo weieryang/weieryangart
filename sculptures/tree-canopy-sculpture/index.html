@@ -377,6 +377,8 @@
     <title>Custom Tree &amp; Canopy Sculpture Manufacturer | WEIERYANG</title>
     <script type="module" crossorigin src="../../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../../assets/main-BKGOBvie.css">
+    <link rel="stylesheet" href="/quick-inquiry.css">
+    <script type="module" src="/quick-inquiry.js"></script>
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
   <style>
       .seo-static-frame, #project-reading, [data-project-faq] { min-width: 0; overflow-wrap: anywhere; }
@@ -468,6 +470,17 @@
         </div>
         <p>On the <a href="/insights/custom-metal-tree-sculpture-oem-brief/">branch assembly drawing</a>, flag the sections extending over the drive. If the drive must stay open, map a possible assembly position in the <a href="/garden-sculpture/">adjoining garden</a> and ask the installer to review the route from there.</p>
     </section>
+
+      <section id="quick-project-review" class="quick-inquiry section-shell" data-project-quick-inquiry aria-labelledby="quick-review-heading" lang="en" dir="ltr">
+        <p class="quick-trust-bar">First evaluation within 1 working day · No MOQ · NDA available before sharing drawings · Start with a sketch or site photo</p>
+        <wy-quick-inquiry data-route="tree-canopy-sculpture">
+          <h2 id="quick-review-heading">Quick Project Review</h2>
+          <p>First evaluation within 1 working day · No MOQ · NDA available before sharing drawings · Start with a sketch or site photo</p>
+          <p><a href="mailto:tangkelian@weieryang.com">Email your project brief</a></p>
+          <a class="quick-whatsapp" href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20tree%20canopy%20sculpture%20for%20our%20entrance.%0Ahttps%3A%2F%2Fweieryangart.com%2Fsculptures%2Ftree-canopy-sculpture%2F" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel">Chat on WhatsApp</a>
+          <a class="quick-full-brief" href="/commission/?route=tree-canopy-sculpture#project-details">Need full engineering specs? Open the full project brief</a>
+        </wy-quick-inquiry>
+      </section>
     <section aria-labelledby="collection-studio-evidence-title"><h2 id="collection-studio-evidence-title" data-collection-copy="#collection-studio-evidence-title">Planning the order of overhead assembly</h2>
       <figure><img src="../../seo-media/middle-east-stainless-steel-landmark-installation.webp" alt="Verified construction-phase flying-bird sculpture being lifted at a Middle East public site" width="2000" height="1398" loading="lazy" decoding="async" srcset="/seo-media/middle-east-stainless-steel-landmark-installation-640w.webp 640w, /seo-media/middle-east-stainless-steel-landmark-installation-960w.webp 960w, /seo-media/middle-east-stainless-steel-landmark-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" /><figcaption>Verified construction record</figcaption></figure>
       <p data-collection-copy="#collection-studio-evidence-title + p">In this separate Middle East installation record, the crane holds a bird section while the crew brings the adjoining faces into alignment.</p>
@@ -498,7 +511,7 @@
     </section>
     <section><h2>Request a project review</h2>
       <p data-collection-copy=".collection-inquiry header h2 + p">Share an arrival photo and a plan showing paths, vehicle lanes and the proposed base. Add the available height and the widest spread the site can accommodate.</p>
-      <p data-collection-copy=".collection-inquiry header h2 + p + p">Single-piece orders are welcome. Budget is optional. We reply within 1 business day and provide a formal quotation after reviewing the scope.</p><p><a href="/commission/?route=tree-canopy-sculpture">Request a project assessment</a></p></section>
+      <p data-collection-copy=".collection-inquiry header h2 + p + p">For one canopy, we can assess the concept within one working day. The span of the branches and the amount of assembly at the entrance inform the quote. A budget figure is optional.</p><p><a href="/commission/?route=tree-canopy-sculpture">Request a project assessment</a></p></section>
     <nav aria-label="Related sculpture guides"><h2>Continue the project review</h2><p><a href="/insights/hotel-arrival-sculpture-site-brief/">Arrival sculpture site brief</a></p><p><a href="/garden-sculpture/">Landscape sculpture service</a></p><p><a href="/insights/304-vs-316l-stainless-steel-outdoor-sculpture/">Outdoor steel selection</a></p></nav>
   </main>
         <footer class="wy-footer"><div class="wy-footer-inner">
@@ -516,18 +529,23 @@
   (() => {
     const root = document.getElementById('root');
     const reading = root.querySelector('[data-project-reading]');
+    const quickInquiry = root.querySelector('[data-project-quick-inquiry]');
     const faq = root.querySelector('[data-project-faq]');
     const copy = Array.from(root.querySelectorAll('[data-collection-copy]'),
       node => [node.dataset.collectionCopy, node.textContent]);
     function sync() {
       const main = root.querySelector('main.site-shell');
       if (!main) return;
+      if (quickInquiry && !main.contains(quickInquiry)) {
+        const end = main.querySelector(':scope > .collection-studio-evidence') || main.querySelector(':scope > .qualification-band, :scope > footer');
+        main.insertBefore(quickInquiry, end);
+      }
       if (!/^en(?:-|$)/i.test(document.documentElement.lang)) {
         reading.remove();
         faq.remove();
         return;
       }
-      if (!main.contains(reading)) main.querySelector('.collection-studio-evidence')?.before(reading);
+      if (!main.contains(reading)) (quickInquiry || main.querySelector('.collection-studio-evidence'))?.before(reading);
       if (!main.contains(faq)) main.querySelector('.collection-faq')?.before(faq);
       for (const [selector, text] of copy) {
         const target = root.querySelector(selector);

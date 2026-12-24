@@ -20,6 +20,46 @@ const settings = {
     path: "/custom-outdoor-sculpture-supplier/", scope: "custom-outdoor-sculpture",
     greeting: "Hello WEIERYANG, I would like to discuss an OEM / ODM custom outdoor sculpture project.",
   },
+  "stainless-steel-sculpture": {
+    path: "/stainless-steel-sculpture/", scope: "custom-outdoor-sculpture",
+    greeting: "Hello WEIERYANG, I would like to review a grade and finish for a stainless steel sculpture.",
+  },
+  "bronze-sculpture": {
+    path: "/bronze-sculpture/", scope: "custom-outdoor-sculpture",
+    greeting: "Hello WEIERYANG, I would like to discuss a bronze sculpture and patina for our site.",
+  },
+  "stone-sculpture": {
+    path: "/stone-sculpture/", scope: "custom-outdoor-sculpture",
+    greeting: "Hello WEIERYANG, I would like to discuss a carved stone sculpture and its plinth.",
+  },
+  "public-art": {
+    path: "/public-art/", scope: "public-art",
+    greeting: "Hello WEIERYANG, I would like to review a public artwork for our plaza or park.",
+  },
+  "garden-sculpture": {
+    path: "/garden-sculpture/", scope: "resort-landscape-poolside",
+    greeting: "Hello WEIERYANG, I would like to plan a sculpture for a garden landscape.",
+  },
+  "water-feature-sculpture": {
+    path: "/water-feature-sculpture/", scope: "water-feature",
+    greeting: "Hello WEIERYANG, I would like to review a sculpture for a pool or fountain.",
+  },
+  "mirror-lobby-sculpture": {
+    path: "/sculptures/mirror-lobby-sculpture/", scope: "hotel-lobby-atrium",
+    greeting: "Hello WEIERYANG, I would like to review a mirror-finish sculpture for our lobby.",
+  },
+  "vertical-atrium-sculpture": {
+    path: "/sculptures/vertical-atrium-sculpture/", scope: "hotel-lobby-atrium",
+    greeting: "Hello WEIERYANG, I would like to plan a vertical sculpture for our atrium.",
+  },
+  "tree-canopy-sculpture": {
+    path: "/sculptures/tree-canopy-sculpture/", scope: "hotel-resort-entrance",
+    greeting: "Hello WEIERYANG, I would like to discuss a tree canopy sculpture for our entrance.",
+  },
+  "bird-landmark-sculpture": {
+    path: "/sculptures/bird-landmark-sculpture/", scope: "public-art",
+    greeting: "Hello WEIERYANG, I would like to discuss a bird landmark sculpture for a public space.",
+  },
 };
 const scopes = [
   ["hotel-lobby-atrium", "Hotel lobby / atrium", "Интерьерная скульптура для лобби / атриума"],
@@ -158,7 +198,7 @@ function reportConfirmedInquiry(reference, projectType, language, route, email) 
 
 function mountQuickInquiry(host) {
   const route = host.dataset.route;
-  const config = settings[route];
+  const config = settings[route] || settings["custom-sculpture"];
   let language;
   let t;
   const whatsapp = "https://wa.me/8613317178019?text=" +

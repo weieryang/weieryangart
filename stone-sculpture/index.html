@@ -416,6 +416,8 @@
     <title>Custom Stone Sculpture for Gardens and Plazas | Weieryang</title>
     <script type="module" crossorigin src="../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../assets/main-BKGOBvie.css">
+    <link rel="stylesheet" href="/quick-inquiry.css">
+    <script type="module" src="/quick-inquiry.js"></script>
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
 </head>
   <body style="margin:0;background:#0b0b09;color:#f0eee8">
@@ -502,6 +504,17 @@
 </div>
 </section>
 
+      <section id="quick-project-review" class="quick-inquiry section-shell" data-project-quick-inquiry aria-labelledby="quick-review-heading" lang="en" dir="ltr">
+        <p class="quick-trust-bar">First evaluation within 1 working day · No MOQ · NDA available before sharing drawings · Start with a sketch or site photo</p>
+        <wy-quick-inquiry data-route="stone-sculpture">
+          <h2 id="quick-review-heading">Quick Project Review</h2>
+          <p>First evaluation within 1 working day · No MOQ · NDA available before sharing drawings · Start with a sketch or site photo</p>
+          <p><a href="mailto:tangkelian@weieryang.com">Email your project brief</a></p>
+          <a class="quick-whatsapp" href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20discuss%20a%20carved%20stone%20sculpture%20and%20its%20plinth.%0Ahttps%3A%2F%2Fweieryangart.com%2Fstone-sculpture%2F" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel">Chat on WhatsApp</a>
+          <a class="quick-full-brief" href="/commission/?route=stone-sculpture#project-details">Need full engineering specs? Open the full project brief</a>
+        </wy-quick-inquiry>
+      </section>
+
       <section>
         <h2 data-project-bind=".qualification-band h2">Mark the stone and its base on the same plan</h2>
         <p data-project-bind=".qualification-band p">Send a sketch with dimensions, the proposed stone and a photo of the paving. Include the delivery location, the narrowest opening on the route and who will prepare the foundation.</p>
@@ -525,6 +538,7 @@
     const sourceHeading = root.querySelector('[data-project-heading]');
     const sourceIntro = root.querySelector('[data-project-intro]');
     const reading = root.querySelector('[data-project-reading]');
+    const quickInquiry = root.querySelector('[data-project-quick-inquiry]');
     const faqPanel = reading?.querySelector('#faq');
     const heroStudy = root.querySelector('[data-hero-study]');
     const materialStudy = root.querySelector('img[src$="/material-samples-dark.webp"]');
@@ -541,6 +555,11 @@
       scheduled = false;
       const main = root.querySelector('main.site-shell');
       if (!main) return;
+      const related = main.querySelector(':scope > .seo-route-footer');
+      if (quickInquiry && !main.contains(quickInquiry)) {
+        const end = related || main.querySelector(':scope > .qualification-band, :scope > footer');
+        main.insertBefore(quickInquiry, end);
+      }
       const heading = main.querySelector('h1');
       if (!heading) return;
       const intro = heading.parentElement.querySelector('.hero-body') || heading.nextElementSibling;
@@ -580,11 +599,7 @@
           }
         }
       }
-      const related = main.querySelector(':scope > .seo-route-footer');
-      if (!main.contains(reading)) {
-        const end = related || main.querySelector(':scope > .qualification-band, :scope > footer');
-        main.insertBefore(reading, end);
-      }
+      if (!main.contains(reading)) main.insertBefore(reading, quickInquiry || related);
       if (related && !related.contains(faqPanel)) related.append(faqPanel);
     }
     const schedule = () => {

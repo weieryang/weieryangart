@@ -372,6 +372,8 @@
     <title>Custom Garden Sculpture for Estates &amp; Resorts | WEIERYANG</title>
     <script type="module" crossorigin src="../assets/main-BZegl6rn.js"></script>
     <link rel="stylesheet" crossorigin href="../assets/main-BKGOBvie.css">
+    <link rel="stylesheet" href="/quick-inquiry.css">
+    <script type="module" src="/quick-inquiry.js"></script>
   <link rel="stylesheet" href="/contact-rail.css?v=2" data-wy-rail-asset>
   <style>
       .seo-static-frame .seo-fallback h1 { font-size: clamp(30px, 8vw, 92px); line-height: 1.05; }
@@ -536,6 +538,17 @@
           <p>Send the marked plan with your <a href="/commission/">garden commission brief</a>. Include the delivery city and the garden opening date. Allow separate time for design review, freight and local placement alongside the 15–30 days of production.</p>
       </section>
 
+      <section id="quick-project-review" class="quick-inquiry section-shell" data-project-quick-inquiry aria-labelledby="quick-review-heading" lang="en" dir="ltr">
+        <p class="quick-trust-bar">First evaluation within 1 working day · No MOQ · NDA available before sharing drawings · Start with a sketch or site photo</p>
+        <wy-quick-inquiry data-route="garden-sculpture">
+          <h2 id="quick-review-heading">Quick Project Review</h2>
+          <p>First evaluation within 1 working day · No MOQ · NDA available before sharing drawings · Start with a sketch or site photo</p>
+          <p><a href="mailto:tangkelian@weieryang.com">Email your project brief</a></p>
+          <a class="quick-whatsapp" href="https://wa.me/8613317178019?text=Hello%20WEIERYANG%2C%20I%20would%20like%20to%20plan%20a%20sculpture%20for%20a%20garden%20landscape.%0Ahttps%3A%2F%2Fweieryangart.com%2Fgarden-sculpture%2F" target="_blank" rel="noopener noreferrer" data-cta-location="quick_inquiry_panel">Chat on WhatsApp</a>
+          <a class="quick-full-brief" href="/commission/?route=garden-sculpture#project-details">Need full engineering specs? Open the full project brief</a>
+        </wy-quick-inquiry>
+      </section>
+
       <nav aria-label="Related sculpture routes"><h2>Continue the project review</h2><p><a href="/resort-sculpture/">Resort sculpture</a></p><p><a href="/water-feature-sculpture/">Water feature sculpture</a></p><p><a href="/bronze-sculpture/">Bronze sculpture</a></p></nav>
       <section data-project-faq aria-labelledby="faq-title">
         <h2 id="faq-title">Garden commissioning questions</h2>
@@ -584,16 +597,21 @@
   (() => {
     const root = document.getElementById('root');
     const reading = root.querySelector('[data-project-reading]');
+    const quickInquiry = root.querySelector('[data-project-quick-inquiry]');
     const faq = root.querySelector('[data-project-faq]');
     function sync() {
       const main = root.querySelector('main.site-shell');
       if (!main) return;
+      if (quickInquiry && !main.contains(quickInquiry)) {
+        const end = main.querySelector(':scope > .secondary-scope') || main.querySelector(':scope > .qualification-band, :scope > footer');
+        main.insertBefore(quickInquiry, end);
+      }
       if (!/^en(?:-|$)/i.test(document.documentElement.lang)) {
         reading.remove();
         faq.remove();
         return;
       }
-      if (!main.contains(reading)) main.querySelector('.secondary-scope')?.before(reading);
+      if (!main.contains(reading)) (quickInquiry || main.querySelector('.secondary-scope'))?.before(reading);
       if (!main.contains(faq)) main.querySelector('.seo-faq-visible')?.before(faq);
     }
     const observer = new MutationObserver(sync);
