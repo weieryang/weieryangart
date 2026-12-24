@@ -39,17 +39,26 @@
     });
   };
 
-  // Reuse the static channel link when the app replaces the initial footer.
+  // Reuse the static social channel links when the app replaces the initial footer.
   document.addEventListener("readystatechange", () => {
     const root = document.getElementById("root");
-    const channel = root?.querySelector('footer.wy-footer a[href="https://www.youtube.com/@weieryang"]');
-    if (!channel) return;
-    function syncChannel() {
+    const channels = Array.from(root?.querySelectorAll(
+      'footer.wy-footer a[href="https://www.youtube.com/@weieryang"], ' +
+      'footer.wy-footer a[href="https://www.youtube.com/@Jennifer-weieryang"], ' +
+      'footer.wy-footer a[href="https://www.facebook.com/profile.php?id=61595938306017"]'
+    ) || []);
+    if (!channels.length) return;
+    function syncChannels() {
       const contact = root.querySelector('footer.site-footer .footer-links a[href^="mailto:"]');
-      if (contact && !contact.parentElement.contains(channel)) contact.after(channel);
+      if (!contact) return;
+      let anchor = contact;
+      for (const link of channels) {
+        if (!contact.parentElement.contains(link)) anchor.after(link);
+        anchor = link;
+      }
     }
-    new MutationObserver(syncChannel).observe(root, { childList: true });
-    syncChannel();
+    new MutationObserver(syncChannels).observe(root, { childList: true });
+    syncChannels();
   }, { once: true });
 
   // These routes supply their English copy in HTML. Read it before the
