@@ -335,6 +335,15 @@
         .wy-page .wy-hero h1 { margin-top: 0; }
         .wy-hero .wy-button:not(.secondary) { width: 100%; }
       }
+      .wy-client-feedback-grid { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: clamp(20px, 4vw, 44px); align-items: center; margin-top: 22px; }
+      .wy-client-feedback-figure { margin: 0; border: 1px solid var(--line); background: #070706; max-width: 440px; width: 100%; }
+      .wy-client-feedback-figure img { display: block; width: 100%; height: auto; }
+      .wy-client-feedback-quote { margin: 0; padding: 18px 22px; border-left: 3px solid #d47655; background: #151512; color: var(--ink-strong); font-size: clamp(20px, 2.4vw, 28px); font-weight: 700; line-height: 1.35; }
+      .wy-client-feedback-note { margin-top: 16px; color: var(--muted); font-size: 15px; line-height: 1.75; }
+      @media (max-width: 760px) {
+        .wy-client-feedback-grid { grid-template-columns: 1fr; }
+        .wy-client-feedback-figure { margin: 0 auto; }
+      }
     </style>
 </head>
 <body>
@@ -476,6 +485,20 @@
           <img src="/seo-media/stainless-steel-wing-slat-installation.webp" alt="Verified construction-phase record of parallel stainless steel wing slats being aligned during large landmark sculpture assembly" width="2000" height="1290" loading="lazy" decoding="async" srcset="/seo-media/stainless-steel-wing-slat-installation-640w.webp 640w, /seo-media/stainless-steel-wing-slat-installation-960w.webp 960w, /seo-media/stainless-steel-wing-slat-installation.webp 2000w" sizes="(max-width: 820px) calc(100vw - 36px), 880px" />
           <figcaption>Verified construction-phase record: repeated stainless steel wing members aligned during site assembly.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="wy-section" id="client-installation-feedback" aria-labelledby="client-feedback-title">
+      <span class="wy-kicker">Client photo · USA</span>
+      <h2 id="client-feedback-title">Client Installation Feedback</h2>
+      <div class="wy-client-feedback-grid">
+        <figure class="wy-client-feedback-figure">
+          <img src="/seo-media/client-installed-led-sculpture-usa.webp" alt="Illuminated custom lettering sculpture with a red heart, installed in a commercial interior (client photo, USA)" width="722" height="928" loading="lazy" decoding="async" />
+        </figure>
+        <div>
+          <blockquote class="wy-client-feedback-quote">“It's work now 😍”</blockquote>
+          <p class="wy-client-feedback-note">Client installation photo (USA): "It's work now 😍" — a custom illuminated lettering sculpture after installation.</p>
+        </div>
       </div>
     </section>
 
