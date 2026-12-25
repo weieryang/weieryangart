@@ -149,6 +149,7 @@ The [buyer guide index](https://weieryangart.com/insights/) groups technical que
 
 ### Fabrication and site coordination
 
+- [Outdoor sculpture lighting](https://weieryangart.com/insights/outdoor-sculpture-lighting-guide/) — Compare uplighting, floodlighting, grazing, integrated LEDs and backlighting for hotels and plazas. Check finish samples after dark, coordinate conduits with anchors and assign electrical work and service access using the sample RFQ.
 - [Outdoor sculpture structural submittals](https://weieryangart.com/insights/outdoor-sculpture-structural-submittals/) — Assign site wind criteria, calculations and drawing review among the project team. Match support IDs, axes, reporting levels and load combinations to the current plan. The guide includes sample RFQ wording and a drawing of an orientation change.
 - [Large stainless steel work](https://weieryangart.com/insights/large-stainless-steel-sculpture-fabrication-checklist/) — Review grade, weld finish, assembly drawings and the proposed trial fit before crating.
 - [Foundations and anchors](https://weieryangart.com/insights/large-outdoor-sculpture-foundation-anchor-checklist/) — Give the site engineer the base layout, support information, proposed anchor locations and installer access requirements.

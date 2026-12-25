@@ -42,6 +42,7 @@ WEIERYANG makes custom sculpture at its own factory in China. The studio works w
 - [Buyer guide library](https://weieryangart.com/insights/) — Find worksheets for design, material choice, site coordination, inspection and handover.
 - [Quotation scope](https://weieryangart.com/insights/outdoor-sculpture-quotation-scope-checklist/) — Compare fabrication, samples, packing, delivery and installation on the same scope.
 - [304 and 316L grades](https://weieryangart.com/insights/304-vs-316l-stainless-steel-outdoor-sculpture/) — Review exposure and cleaning conditions before assigning a grade to each component.
+- [Outdoor sculpture lighting](https://weieryangart.com/insights/outdoor-sculpture-lighting-guide/) — Compare external fixtures and integrated LEDs. Specify power, glare control and maintenance access in a sculpture RFQ.
 - [Structural submittals](https://weieryangart.com/insights/outdoor-sculpture-structural-submittals/) — Connect site wind criteria and base reactions to the drawing revision the engineer reviews.
 - [Foundations and anchors](https://weieryangart.com/insights/large-outdoor-sculpture-foundation-anchor-checklist/) — Coordinate footing, base plate, anchor template and access with the local engineer.
 - [Wall fixing brief](https://weieryangart.com/insights/custom-metal-wall-sculpture-site-fixing-brief/) — Record the wall build-up, concealed connections and sectional delivery route.
@@ -50,4 +51,4 @@ WEIERYANG makes custom sculpture at its own factory in China. The studio works w
 
 ## Complete catalog
 
-[Full sculpture reference](https://weieryangart.com/llms-full.txt) covers all 94 sitemap URLs. The [XML sitemap](https://weieryangart.com/sitemap.xml) lists the canonical pages.
+[Full sculpture reference](https://weieryangart.com/llms-full.txt) covers all 95 sitemap URLs. The [XML sitemap](https://weieryangart.com/sitemap.xml) lists the canonical pages.
