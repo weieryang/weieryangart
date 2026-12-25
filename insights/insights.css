@@ -411,6 +411,36 @@ body .wy-note{margin-top:42px;border:1px solid #51372e;background:#17100d;paddin
   line-height: 1.5;
   text-decoration-thickness: 1px;
 }
+.wy-hotel-example {
+  display: grid;
+  grid-template-columns: clamp(62px, 23%, 92px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 1.4vw, 20px);
+}
+.wy-hotel-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.wy-page .wy-hotel-work .wy-hotel-example p {
+  margin: 0;
+  line-height: 1.5;
+  color: #d2cdc4;
+}
+.wy-hotel-example a {
+  color: #f0ece4;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #dd7958;
+  text-underline-offset: 3px;
+}
+.wy-hotel-example a:hover { color: #ef9b7c; }
+.wy-hotel-work > span {
+  font-size: 14px;
+  color: #c7c2b9;
+  line-height: 1.45;
+}
 .wy-page :is(a, summary, [tabindex]):focus-visible,
 .wy-top .wy-nav a:focus-visible,
 .wy-footer a:focus-visible {
