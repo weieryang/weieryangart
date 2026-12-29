@@ -1,11 +1,16 @@
-import {
-  appendToFormData, attributionStorageKey, inquirySource, pushInquirySubmitSuccess,
-  readAttribution, syncFormHiddenFields,
-} from "./attribution.js";
+import * as attribution from "./attribution.js";
 import {
   attachmentAccept, attachmentError, inquiryEndpoint, sendConfirmedInquiry,
   turnstileScriptId, turnstileScriptUrl, turnstileSiteKey,
 } from "./inquiry-client.js";
+
+const {
+  appendToFormData, attributionStorageKey, inquirySource, readAttribution,
+  safeInterestRoute, safePagePath, syncFormHiddenFields,
+} = attribution;
+// product-role-v2 requires an allowlisted role even when the quick form asks for none.
+const unspecifiedRole = "other";
+const customerRoles = new Set(["designer", "contractor", "supplier", "developer-procurement", "private-owner", unspecifiedRole]);
 
 const settings = {
   "ru-interior-sculpture": {
@@ -78,7 +83,7 @@ const copy = {
     files: "Drawing or Site Photo (Optional)", fileHint: "Up to 5 files · PDF/JPG/PNG/WEBP/DWG · 10 MB/file, 15 MB total",
     chooseFiles: "Choose files", noFiles: "No files chosen", clearFiles: "Remove attachments", submit: "Request project review", website: "Website",
     help: "Contact the studio by", emailLink: "email", or: "or", panel: "Contact the project team",
-    promise: "Preliminary fabrication & scope review within 24 hours · NDA available before sharing drawings",
+    promise: "Preliminary fabrication & scope review within 1 business day · NDA available before sharing drawings",
     whatsapp: "Chat on WhatsApp", telegram: "Chat on Telegram", fullBrief: "Need full engineering specs? Open the full project brief",
     invalidName: "Enter your name.", invalidEmail: "Enter a valid business email address.",
     invalidBrief: "Enter your city or country and a short project brief.", invalidScope: "Choose a project setting.",
@@ -92,7 +97,7 @@ const copy = {
     files: "Чертёж или фото площадки (по желанию)", fileHint: "До 5 файлов в формате PDF, JPG, PNG, WEBP или DWG. До 10 МБ каждый и до 15 МБ в сумме.",
     chooseFiles: "Выбрать файлы", noFiles: "Файлы не выбраны", clearFiles: "Удалить вложения", submit: "Отправить заявку", website: "Сайт",
     help: "Свяжитесь со студией по", emailLink: "электронной почте", or: "или в", panel: "Связаться с проектной командой",
-    promise: "В течение 24 часов обсудим возможность изготовления и состав работ. Перед передачей чертежей можем подписать соглашение о конфиденциальности (NDA).",
+    promise: "Первичная оценка изготовления и объёма работ в течение 1 рабочего дня. Перед передачей чертежей можем подписать соглашение о конфиденциальности (NDA).",
     whatsapp: "Написать в WhatsApp", telegram: "Написать в Telegram", fullBrief: "Заполнить подробное техническое задание",
     invalidName: "Укажите ваше имя.", invalidEmail: "Укажите действительный адрес рабочей почты.",
     invalidBrief: "Укажите город или страну и кратко опишите проект.", invalidScope: "Выберите тип проекта.",
@@ -163,37 +168,60 @@ function placeProjectControls(host, signal) {
   }, { once: true });
 }
 
-// A confirmed receipt can be seen more than once. GTM also uses this reference
-// as the Ads transaction ID, so a replay cannot become a second conversion.
-const reportedInquiries = new Set();
-function reportConfirmedInquiry(reference, projectType, language, route, email) {
-  if (reportedInquiries.has(reference)) return;
-  reportedInquiries.add(reference);
+// During a Pages cache rollover the old module has no tab record. Keep a
+// minimal entry for the quick form until both scripts are current.
+function cachedTabEntry() {
+  const key = "weieryang-inquiry-entry-v1";
   try {
-    if (window.location.origin === "https://weieryangart.com" &&
-        window.wyAdsConsent?.getState?.().allowed === true) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: "generate_lead",
-        event_id: reference,
-        form_name: "landing_quick",
-        project_type: projectType,
-        language,
-        user_data: null, // Clear contact details left by an earlier data-layer event.
-      });
-    }
-  } catch {
-    // A blocked analytics script must not change the delivery result.
-  }
+    const saved = JSON.parse(window.sessionStorage.getItem(key));
+    if (safePagePath(saved?.path) && typeof saved.channel === "string" && /^[a-z_]{1,24}$/.test(saved.channel)) return saved;
+  } catch { /* Start from this document. */ }
   try {
-    pushInquirySubmitSuccess({
-      formType: "landing_quick", pagePath: window.location.pathname,
-      route: new URLSearchParams(window.location.search).get("route") || route,
-      projectType, email,
+    const entry = attribution.captureAttribution(window.location.href, document.referrer);
+    const channel = entry.fbclid || /^paid[-_]social$/i.test(entry.utmMedium) ? "paid_social" :
+      entry.gclid || entry.gbraid || entry.wbraid || /^cpc$/i.test(entry.utmMedium) ? "paid_search" :
+      entry.utmSource || entry.utmMedium || entry.utmCampaign ? "campaign" : entry.referrerHost ? "referral" : "direct";
+    const tab = { path: safePagePath(entry.landingPath), host: entry.referrerHost, channel };
+    try { window.sessionStorage.setItem(key, JSON.stringify(tab)); } catch { /* Keep the in-memory entry. */ }
+    return tab;
+  } catch { return {}; }
+}
+const cachedEntry = attribution.pushInquiryConversion ? null : cachedTabEntry();
+
+// Bypass the old success helper (which would send contact details) and use
+// the same per-event receipt keys as the current module.
+const cachedReports = new Set();
+function pushWithCachedAttribution(entry) {
+  try {
+    if (window.wyAdsConsent?.getState?.()?.allowed !== true) return;
+    if (entry.event === "generate_lead" && window.location.origin !== "https://weieryangart.com") return;
+    const key = "weieryang-reported-" + entry.event + "-v1";
+    const id = entry.event_id;
+    if (cachedReports.has(key + id)) return;
+    let recent;
+    try { recent = JSON.parse(window.localStorage.getItem(key)); } catch { /* Storage can be blocked. */ }
+    if (!Array.isArray(recent)) recent = [];
+    if (recent.includes(id)) return;
+    cachedReports.add(key + id);
+    if (cachedReports.size > 200) cachedReports.delete(cachedReports.values().next().value);
+    try { window.localStorage.setItem(key, JSON.stringify([...recent, id].slice(-100))); } catch { /* Use memory. */ }
+    (window.dataLayer ||= []).push(entry);
+  } catch { /* A listener cannot change a confirmed delivery. */ }
+}
+
+function reportConfirmedInquiry(reference, projectType, language, route, pagePath) {
+  try {
+    const push = attribution.pushInquiryConversion || pushWithCachedAttribution;
+    const page = safePagePath(pagePath) || safePagePath(window.location.pathname) || "/";
+    const project = scopes.some(([slug]) => slug === projectType) ? projectType : "unspecified";
+    const common = { event_id: reference, project_type: project, user_data: null };
+    push({ event: "generate_lead", ...common, form_name: "landing_quick", language });
+    push({
+      event: "wy_inquiry_submit_success", ...common, inquiry_id: reference, form_type: "landing_quick",
+      page_path: page, inquiry_page: page,
+      route: safeInterestRoute(new URLSearchParams(window.location.search).get("route")) || safeInterestRoute(route),
     });
-  } catch {
-    // Keep the confirmed reference visible even if another listener throws.
-  }
+  } catch { /* Keep the confirmed reference visible if analytics is unavailable. */ }
 }
 
 function mountQuickInquiry(host) {
@@ -311,9 +339,11 @@ function mountQuickInquiry(host) {
   const languageObserver = new MutationObserver(localize);
   languageObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   function refreshAttribution() {
-    const attr = readAttribution();
-    syncFormHiddenFields(form, attr);
-    return attr;
+    try {
+      const attr = readAttribution();
+      syncFormHiddenFields(form, attr);
+      return attr;
+    } catch { return {}; }
   }
   refreshAttribution();
   window.addEventListener("storage", event => {
@@ -356,6 +386,10 @@ function mountQuickInquiry(host) {
   }, { rootMargin: "300px" });
   observer.observe(form);
   form.addEventListener("focusin", ensureChallenge, { signal });
+  let roleControl;
+  form.addEventListener("change", event => {
+    if (event.target.name === "customerRole") roleControl = event.target;
+  }, { signal });
   form.addEventListener("input", event => {
     event.target.setCustomValidity?.("");
     if (message.dataset.kind !== "security") status("");
@@ -392,29 +426,59 @@ function mountQuickInquiry(host) {
     }
 
     const selected = projectType.selectedOptions[0];
-    const emailValue = email.value.trim();
     const body = brief.value.trim();
+    const pagePath = safePagePath(window.location.pathname) || config.path;
+    const role = roleControl?.form === form && !roleControl.closest("[hidden]") &&
+      roleControl.matches("select:enabled, input:enabled:checked, input[type=text]:enabled") &&
+      customerRoles.has(roleControl.value) ? roleControl.value : "";
     const data = new FormData();
     const payload = {
-      name: name.value.trim(), email: emailValue, projectType: selected.value,
+      name: name.value.trim(), email: email.value.trim(), projectType: selected.value,
       message: body, location: body.split(/\r?\n/, 1)[0].slice(0, 240),
-      formVariant: "product-role-v2", customerRole: "developer-procurement",
+      formVariant: "product-role-v2", customerRole: role || unspecifiedRole,
+      customer_role_status: role ? "provided" : "unspecified",
       company: "", phone: "", budget: "", timeline: "", website: website.value,
       language: document.documentElement.lang || "en",
-      source: inquirySource(window.location.href, config.path), interestRoute: route,
+      source: inquirySource(window.location.href, pagePath), interestRoute: route, interest_route: route,
       "cf-turnstile-response": token,
     };
     for (const [key, value] of Object.entries(payload)) data.set(key, value);
     for (const file of files.files) data.append("files", file, file.name);
-    appendToFormData(data, attr);
+    try {
+      appendToFormData(data, attr);
+      if (cachedEntry) {
+        // The cached writer predates the Worker's shorter camelCase limits.
+        for (const name of attribution.inquiryAttributionFieldNames) {
+          const limit = /LandingPath$/i.test(name) ? 300 : /ReferrerHost$/i.test(name) ? 120 :
+            /^(firstUtm|utm[A-Z])/.test(name) ? 80 : 500;
+          const value = data.get(name);
+          if (value?.length > limit) data.set(name, value.slice(0, limit));
+        }
+        data.set("inquiry_page", pagePath);
+        data.set("form_type", "landing_quick");
+        data.set("first_landing_page", safePagePath(data.get("firstLandingPath")));
+        data.set("first_referrer_host", data.get("firstReferrerHost") || "");
+        data.set("session_landing_page", cachedEntry.path || pagePath);
+        data.set("session_referrer_host", cachedEntry.host || "");
+        data.set("channel", cachedEntry.channel || "");
+      }
+    } catch { /* Older cached attribution is optional too. */ }
+    if (!role) {
+      const entry = safePagePath(data.get("session_landing_page")) || pagePath;
+      const withContext = body + "\n\n---\n[Form context] Customer role: not provided (quick form). Submitted from: " +
+        pagePath + ". Session entry: " + entry + ".";
+      // Multipart serialization expands textarea newlines to CRLF on the wire.
+      if (withContext.replace(/\r\n?|\n/g, "\r\n").length <= 5000) data.set("message", withContext);
+    }
 
     submitting = fields.disabled = button.disabled = true;
     form.setAttribute("aria-busy", "true");
     status("sending");
     try {
       const confirmed = await sendConfirmedInquiry(inquiryEndpoint, data);
-      reportConfirmedInquiry(confirmed.reference, selected.dataset.slug, language, route, emailValue);
+      reportConfirmedInquiry(confirmed.reference, selected.dataset.slug, language, route, pagePath);
       form.reset();
+      roleControl = undefined;
       showScope();
       showFiles();
       clearFiles.hidden = true;
