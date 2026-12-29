@@ -121,6 +121,37 @@ function readStored(store, key) {
   try { return JSON.parse(store?.getItem(key) || "null"); } catch { return null; }
 }
 
+// The tab's entry is independent of the 90-day campaign shared across tabs.
+const tabEntryKey = "weieryang-inquiry-entry-v1";
+const channels = new Set(["paid_search", "paid_social", "organic_search", "ai_referral", "social", "referral", "campaign", "direct"]);
+function entryChannel(entry) {
+  const source = (entry.utmSource || entry.referrerHost).toLowerCase();
+  const medium = entry.utmMedium.toLowerCase().replace(/[- ]/g, "_");
+  const social = /(^|\.)(facebook|instagram|meta|linkedin|reddit|youtube|twitter|tiktok|pinterest|vk|x)(\.|$)|^t\.co$/.test(source);
+  if (entry.gclid || entry.gbraid || entry.wbraid) return "paid_search";
+  if (entry.fbclid || medium === "paid_social") return "paid_social";
+  if (["cpc", "ppc", "paid", "paid_search"].includes(medium)) return social ? "paid_social" : "paid_search";
+  if (/(^|\.)(chatgpt|openai|perplexity|claude|gemini|copilot|deepseek)(\.|$)/.test(source)) return "ai_referral";
+  if (social || medium === "social") return "social";
+  if (medium === "organic" || /(^|\.)(google|bing|yahoo|duckduckgo|yandex|baidu)(\.|$)/.test(source)) return "organic_search";
+  if (entry.utmSource || medium || entry.utmCampaign || entry.utmId || entry.utmContent || entry.utmTerm) return "campaign";
+  return entry.referrerHost ? "referral" : "direct";
+}
+
+function readTabEntry() {
+  const store = browserStorage("sessionStorage");
+  const saved = readStored(store, tabEntryKey);
+  if (safePagePath(saved?.path) && channels.has(saved.channel)) {
+    return { path: saved.path, host: sanitizeAttribution({ referrerHost: saved.host }).referrerHost, channel: saved.channel };
+  }
+  const entry = captureAttribution(globalThis.window?.location?.href, globalThis.document?.referrer);
+  const tab = { path: safePagePath(entry.landingPath), host: entry.referrerHost, channel: entryChannel(entry) };
+  try { store?.setItem(tabEntryKey, JSON.stringify(tab)); } catch { /* Keep the in-memory entry. */ }
+  return tab;
+}
+
+const tabEntry = readTabEntry();
+
 function persist(store, serialized, migrated) {
   try {
     if (store && store.getItem(attributionStorageKey) !== serialized) store.setItem(attributionStorageKey, serialized);
@@ -239,28 +270,171 @@ export function syncFormHiddenFields(formEl, value) {
 }
 
 export function appendToFormData(formData, value = readAttribution()) {
-  const fields = inquiryAttributionFields(value);
-  for (const name of inquiryAttributionFieldNames) formData.set(name, fields[name]);
+  try {
+    const fields = inquiryAttributionFields(value);
+    for (const name of inquiryAttributionFieldNames) {
+      // Only the Worker's camelCase fields have these shorter limits.
+      const limit = /LandingPath$/i.test(name) ? 300 : /ReferrerHost$/i.test(name) ? 120 :
+        /^(firstUtm|utm[A-Z])/.test(name) ? 80 : 500;
+      formData.set(name, fields[name].slice(0, limit));
+    }
+    const location = globalThis.window?.location;
+    const sourcePath = safePagePath(httpUrl(formData.get("source"))?.pathname);
+    const page = safePagePath(location?.pathname) || sourcePath || "/";
+    const product = formData.get("formVariant") === "product-role-v2";
+    // React appends interestRoute immediately after this call. Mirror its two
+    // sources here. A quick form already has the explicit route in FormData.
+    const route = formData.get("interestRoute") ?? (product ? analyticsProductSlug(sourcePath || page) :
+      safeInterestRoute(new URLSearchParams(location?.search).get("route")));
+    formData.set("inquiry_page", page);
+    formData.set("first_landing_page", safePagePath(fields.firstLandingPath));
+    formData.set("first_referrer_host", fields.firstReferrerHost);
+    formData.set("session_landing_page", tabEntry.path || page);
+    formData.set("session_referrer_host", tabEntry.host);
+    formData.set("channel", tabEntry.channel);
+    formData.set("form_type", product ? "landing_quick" : "commission_full");
+    formData.set("interest_route", route);
+  } catch { /* Optional attribution must never prevent a submission. */ }
   return formData;
 }
 
-function normalizedPhone(phone) {
-  const number = (phone || "").trim().replace(/\s*(?:ext\.?|x|#)\s*\d+$/i, "");
-  const digits = number.replace(/^00/, "").replace(/\D/g, "");
-  return digits ? (/^(?:\+|00)/.test(number) ? "+" : "") + digits : undefined;
+const leadEvent = "generate_lead";
+const successEvent = "wy_inquiry_submit_success";
+const inquiryId = /^WY-[0-9]{8}-[A-F0-9]{8}$/;
+const reported = new Map();
+
+// Keep independent receipt lists so reporting one event never consumes the other.
+// Reserve before calling vendor code, which can throw after accepting an event.
+function firstReport(event, reference) {
+  const key = "weieryang-reported-" + event + "-v1";
+  const stores = [browserStorage("localStorage"), browserStorage("sessionStorage")];
+  const seen = new Set(reported.get(event));
+  for (const store of stores) {
+    const saved = readStored(store, key);
+    if (Array.isArray(saved)) {
+      for (const id of saved.slice(-100)) if (typeof id === "string" && inquiryId.test(id)) seen.add(id);
+    }
+  }
+  if (seen.has(reference)) return false;
+  const recent = [...seen, reference].slice(-100);
+  reported.set(event, recent);
+  for (const store of stores) {
+    try { store?.setItem(key, JSON.stringify(recent)); } catch { /* Memory still covers this page. */ }
+  }
+  return true;
 }
 
-export function pushInquirySubmitSuccess({ formType, pagePath, route, projectType, email, phone } = {}) {
-  if (formType !== "commission_full" && formType !== "landing_quick") return;
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-    event: "wy_inquiry_submit_success",
-    form_type: formType,
-    page_path: pagePath || window.location.pathname,
-    route: cleanText(route || new URLSearchParams(window.location.search).get("route"), 256),
-    project_type: projectType || "",
-    user_data: { email: (email || "").trim().toLowerCase(), phone_number: normalizedPhone(phone) },
-  });
+function campaignText(value) {
+  const text = cleanText(value, 256);
+  return /@|%(?:25)*40|\+\d(?:[ ().-]*\d){6,}/.test(text) ? "" : text;
+}
+
+function eventProjectType(value) {
+  return analyticsProjectTypes.includes(value) || value === "custom-outdoor-sculpture" ? value : "unspecified";
+}
+
+// Build from allowed fields only. React's legacy arguments can include contact
+// details and an arbitrary project label from an old draft.
+function conversionPayload(entry) {
+  if (window.wyAdsConsent?.getState?.()?.allowed !== true) return;
+  const { event, event_id: id, form_name: name, project_type: project } = entry;
+  if (typeof id !== "string" || !inquiryId.test(id)) return;
+  const payload = { event, event_id: id, project_type: eventProjectType(project), user_data: null };
+  if (event === leadEvent) {
+    if (!["private_commission_brief", "product_inquiry", "landing_quick"].includes(name)) return;
+    if (name === "landing_quick" && window.location.origin !== "https://weieryangart.com") return;
+    payload.form_name = name;
+    payload.language = typeof entry.language === "string" && /^[a-z]{2}$/.test(entry.language) ? entry.language : "";
+    if (name !== "landing_quick") {
+      for (const key of ["lead_source", "campaign_name", "ad_code", "creative_variant"]) {
+        payload[key] = campaignText(entry[key]);
+      }
+      payload.has_attachments = entry.has_attachments === true;
+      if (name === "product_inquiry" && analyticsProductSlugs.includes(entry.product_slug)) payload.product_slug = entry.product_slug;
+    }
+  } else {
+    if (!["commission_full", "landing_quick"].includes(entry.form_type)) return;
+    payload.inquiry_id = id;
+    payload.form_type = entry.form_type;
+    payload.inquiry_page = payload.page_path = safePagePath(entry.page_path) || safePagePath(window.location.pathname) || "/";
+    payload.route = safeInterestRoute(entry.route);
+  }
+  return firstReport(event, id) ? payload : undefined;
+}
+
+// Cache-key variants of this module can share a layer. Keep a single active
+// filter on that layer even when a vendor wraps push after the first receipt.
+const guardKey = Symbol.for("weieryang.inquiryGuard");
+function guardInquiryLayer() {
+  let layer = window.dataLayer ||= [];
+  const guard = { push: guardedPush };
+  let push = Array.prototype.push;
+  try {
+    if (typeof layer.push === "function") push = layer.push;
+    if (layer[guardKey]?.push === push) return layer;
+    layer[guardKey] = guard;
+    layer.push = guardedPush;
+  } catch {
+    // React still calls push even on a frozen queue. Preserve queued entries.
+    layer = window.dataLayer = Array.isArray(layer) ? layer.slice() : [];
+    layer[guardKey] = guard;
+    layer.push = guardedPush;
+  }
+  return layer;
+
+  function guardedPush(...entries) {
+    if (layer[guardKey] !== guard) return push.apply(this, entries);
+    const forwarded = [];
+    let handled = false;
+    let success;
+    for (const entry of entries) {
+      if (entry?.event !== leadEvent && entry?.event !== successEvent) {
+        forwarded.push(entry);
+        continue;
+      }
+      handled = true;
+      try {
+        if (entry.event === leadEvent && guard.pending && entry.form_name === guard.expectedForm) {
+          success = { ...guard.pending, event_id: entry.event_id };
+          guard.pending = undefined;
+        }
+        const payload = conversionPayload(entry);
+        if (payload) forwarded.push(payload);
+      } catch { /* Missing consent or broken analytics must fail closed. */ }
+    }
+    if (!handled) return push.apply(this, entries);
+    let result = layer.length;
+    try {
+      if (forwarded.length) result = push.apply(this, forwarded);
+    } catch { /* A vendor can throw after delivery was confirmed. */ }
+    if (success) pushInquiryConversion(success);
+    return result;
+  }
+}
+
+export function pushInquiryConversion(entry) {
+  try { guardInquiryLayer().push(entry); } catch { /* Reporting is optional. */ }
+}
+
+export function pushInquirySubmitSuccess({ formType, pagePath, route, projectType, reference } = {}) {
+  try {
+    if (formType !== "commission_full" && formType !== "landing_quick") return;
+    const layer = guardInquiryLayer();
+    const success = {
+      event: successEvent, form_type: formType, page_path: safePagePath(pagePath),
+      route: safeInterestRoute(route || new URLSearchParams(window.location.search).get("route")),
+      project_type: eventProjectType(projectType),
+    };
+    if (reference) {
+      layer.push({ ...success, event_id: reference });
+      return;
+    }
+    // React supplies the WY reference only on its next, synchronous lead push.
+    const guard = layer[guardKey];
+    guard.expectedForm = formType === "commission_full" ? "private_commission_brief" : "product_inquiry";
+    guard.pending = success;
+    queueMicrotask(() => { if (guard.pending === success) guard.pending = undefined; });
+  } catch { /* A confirmed delivery stays successful even without analytics. */ }
 }
 
 if (typeof window !== "undefined") {
@@ -273,16 +447,15 @@ if (typeof window !== "undefined") {
 export function analyticsAttribution(value) {
   const safe = effectiveAttribution(value);
   return {
-    lead_source: safe.utmSource || (safe.fbclid ? "facebook" : "website"),
-    campaign_name: safe.utmCampaign,
-    ad_code: safe.utmId,
-    creative_variant: safe.utmContent,
+    lead_source: campaignText(safe.utmSource) || (safe.fbclid ? "facebook" : "website"),
+    campaign_name: campaignText(safe.utmCampaign),
+    ad_code: campaignText(safe.utmId),
+    creative_variant: campaignText(safe.utmContent),
   };
 }
 
 export function inquirySource(href, canonicalPath = "/commission/") {
-  // Callers obtain product paths from the static product registry, never query
-  // parameters. The original full brief retains its canonical default.
+  // Accept only site paths. The full brief retains its canonical default.
   const path = safePagePath(canonicalPath);
   if (!path) return "";
   try { return new URL(path, new URL(href).origin).href; } catch { return ""; }
