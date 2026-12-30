@@ -42,6 +42,7 @@ WEIERYANG makes custom sculpture at its own factory in China. The studio works w
 - [Buyer guide library](https://weieryangart.com/insights/) — Find worksheets for design, material choice, site coordination, inspection and handover.
 - [Quotation scope](https://weieryangart.com/insights/outdoor-sculpture-quotation-scope-checklist/) — Compare fabrication, samples, packing, delivery and installation on the same scope.
 - [304 and 316L grades](https://weieryangart.com/insights/304-vs-316l-stainless-steel-outdoor-sculpture/) — Review exposure and cleaning conditions before assigning a grade to each component.
+- [Stainless steel sculpture passivation](https://weieryangart.com/insights/stainless-steel-sculpture-passivation/) — Specify weld heat tint removal, free-iron checks and finish approval before packing.
 - [Thermal expansion in outdoor metal sculpture](https://weieryangart.com/insights/outdoor-metal-sculpture-thermal-expansion/) — Estimate differential movement between a sunlit skin and its frame. Check sliding clips, slotted holes and panel joint clearances.
 - [Galvanic corrosion in stainless steel sculptures](https://weieryangart.com/insights/stainless-steel-sculpture-galvanic-corrosion/) — Check wet joints at frames, base plates and bronze trim. Specify compatible fasteners, insulating washers, sleeves and drainage.
 - [Outdoor sculpture lighting](https://weieryangart.com/insights/outdoor-sculpture-lighting-guide/) — Compare external fixtures and integrated LEDs. Specify power, glare control and maintenance access in a sculpture RFQ.
@@ -53,4 +54,4 @@ WEIERYANG makes custom sculpture at its own factory in China. The studio works w
 
 ## Complete catalog
 
-[Full sculpture reference](https://weieryangart.com/llms-full.txt) covers all 97 sitemap URLs. The [XML sitemap](https://weieryangart.com/sitemap.xml) lists the canonical pages.
+[Full sculpture reference](https://weieryangart.com/llms-full.txt) covers all 98 sitemap URLs. The [XML sitemap](https://weieryangart.com/sitemap.xml) lists the canonical pages.

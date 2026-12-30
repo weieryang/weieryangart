@@ -149,6 +149,7 @@ The [buyer guide index](https://weieryangart.com/insights/) groups technical que
 
 ### Fabrication and site coordination
 
+- [Stainless steel sculpture passivation](https://weieryangart.com/insights/stainless-steel-sculpture-passivation/) — Use the surface comparison table to trace iron transfer and weld discoloration. The RFQ wording and workshop checklist cover mechanical cleaning, pickling, passivation, rinsing, sample approval and site repairs.
 - [Thermal expansion in outdoor metal sculpture](https://weieryangart.com/insights/outdoor-metal-sculpture-thermal-expansion/) — A worked example distinguishes skin movement at a sliding clip from gap closure at a door jamb. The field checklist covers fixed points, sleeve clearance, panel joints, installation temperatures and handover measurements.
 - [Galvanic corrosion in stainless steel sculptures](https://weieryangart.com/insights/stainless-steel-sculpture-galvanic-corrosion/) — Trace water and electrical contact at six joints, from the internal frame to the anchor bolts and bronze trim. The field checklist covers washer and sleeve fit, coating repairs, drainage and inspection records from design to handover.
 - [Outdoor sculpture lighting](https://weieryangart.com/insights/outdoor-sculpture-lighting-guide/) — Compare uplighting, floodlighting, grazing, integrated LEDs and backlighting for hotels and plazas. Check finish samples after dark, coordinate conduits with anchors and assign electrical work and service access using the sample RFQ.
